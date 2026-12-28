@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "stationery_supplies_eraser",
+  "displayName": "Eraser",
+  "source": "polyhaven:stationery_supplies",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Plastic",
+  "realMaterial": "HDPE",
+  "massKg": 0.00667,
+  "massRange": [
+    0.00667,
+    0.015
+  ],
+  "boundsMin": {
+    "x": -0.022274956107139587,
+    "y": 0,
+    "z": -0.009304434061050415
+  },
+  "boundsMax": {
+    "x": 0.022274956107139587,
+    "y": 0.010497968643903732,
+    "z": 0.009304434061050415
+  },
+  "bodyClass": "SmallDebris",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.000497,
+  "flutters": false,
+  "shell": [
+    "stationery_supplies_eraser_Shell"
+  ],
+  "pieces": "stationery_supplies_eraser_Fractured.fbx",
+  "graph": "stationery_supplies_eraser.break.json",
+  "interior": "plastic",
+  "anchor": "none",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

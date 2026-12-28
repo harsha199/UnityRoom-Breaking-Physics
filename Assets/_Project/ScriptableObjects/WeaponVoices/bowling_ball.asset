@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a763026a1b8c584da092a55e670cd5c, type: 3}
+  m_Name: bowling_ball
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.WeaponVoice
+  airBody:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  airBright:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  fullSpeed: 20
+  brightShare: 0.4
+  hit:
+    light:
+      clips: []
+      volume: 1
+      pitchRange: {x: 0.94, y: 1.06}
+    medium:
+      clips: []
+      volume: 1
+      pitchRange: {x: 0.94, y: 1.06}
+    heavy:
+      clips: []
+      volume: 1
+      pitchRange: {x: 0.94, y: 1.06}
+    mediumAt: 0.25
+    heavyAt: 1
+    referenceSize: 0.3
+    thud:
+      clips: []
+      volume: 1
+      pitchRange: {x: 0.94, y: 1.06}
+  slice:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  chop:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  release:
+    clips:
+    - {fileID: 8300000, guid: ca5241caa284f7f4aa9fb7246bfff22f, type: 3}
+    volume: 1
+    pitchRange: {x: 0.96, y: 1.04}
+  flight:
+    clips:
+    - {fileID: 8300000, guid: bb06da9488e02e1459a14a4f85fff992, type: 3}
+    volume: 1
+    pitchRange: {x: 1, y: 1}
+  flightSpeed: 4
+  land:
+    clips:
+    - {fileID: 8300000, guid: 30ca325310d7f1a41b04fc3315cb52dd, type: 3}
+    - {fileID: 8300000, guid: 2e5d546265586134dbfce7998dcf579c, type: 3}
+    - {fileID: 8300000, guid: ea754d402a60839438de311491f0c578, type: 3}
+    volume: 1
+    pitchRange: {x: 0.97, y: 1.03}
+  roll:
+    clips:
+    - {fileID: 8300000, guid: c5a80455c902fc546a62572c52b88a78, type: 3}
+    - {fileID: 8300000, guid: c221ac7e7f6e5cc4e81193ac3ed8371a, type: 3}
+    volume: 0.7
+    pitchRange: {x: 1, y: 1}
+  rollThump:
+    clips:
+    - {fileID: 8300000, guid: d7593d40bc1e17646b3fde02e572b19f, type: 3}
+    - {fileID: 8300000, guid: 8d596aa7856dc2941b778237bb60c1b0, type: 3}
+    - {fileID: 8300000, guid: e80ea991fb64ca94d81675571174a222, type: 3}
+    volume: 0.6
+    pitchRange: {x: 0.94, y: 1.06}
+  valveOn:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  hiss:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  sputter:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  valveOff:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}

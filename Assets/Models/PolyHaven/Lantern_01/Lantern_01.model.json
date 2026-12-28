@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "Lantern_01",
+  "displayName": "Lantern",
+  "source": "polyhaven:Lantern_01",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Metal",
+  "realMaterial": "Brass",
+  "massKg": 1.8,
+  "massRange": [
+    0.8,
+    1.8
+  ],
+  "boundsMin": {
+    "x": -0.06116141378879547,
+    "y": 0,
+    "z": -0.04874414950609207
+  },
+  "boundsMax": {
+    "x": 0.06116141378879547,
+    "y": 0.29429367184638977,
+    "z": 0.04874414950609207
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.025538,
+  "flutters": false,
+  "shell": [
+    "Lantern_01_Shell_0",
+    "Lantern_01_Shell_1",
+    "Lantern_01_Shell_2",
+    "Lantern_01_Shell_3",
+    "Lantern_01_Shell_4"
+  ],
+  "pieces": "Lantern_01_Fractured.fbx",
+  "graph": "Lantern_01.break.json",
+  "interior": "metal",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null,
+  "soft": {
+    "kind": "hang",
+    "size": {
+      "x": 0.12232,
+      "y": 0.29429,
+      "z": 0.09749
+    },
+    "kgPerSquareMetre": 0,
+    "fabric": "",
+    "stuffing": "none",
+    "hangPoint": {
+      "x": 0,
+      "y": 0.29429,
+      "z": 0
+    },
+    "surfaceMesh": ""
+  }
+}

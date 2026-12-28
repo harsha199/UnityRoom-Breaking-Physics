@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "id": "machete",
+  "displayName": "Machete",
+  "source": "polyhaven:machete",
+  "licence": "CC0",
+  "kind": "weapon",
+  "material": "Metal",
+  "realMaterial": "Steel",
+  "massKg": 0.684,
+  "massRange": [
+    0.52632,
+    0.684
+  ],
+  "boundsMin": {
+    "x": -0.02096632495522499,
+    "y": 0,
+    "z": -0.030409369617700577
+  },
+  "boundsMax": {
+    "x": 0.02096632495522499,
+    "y": 0.7499318718910217,
+    "z": 0.030409369617700577
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.026536,
+  "flutters": false,
+  "shell": [
+    "machete_Shell_0",
+    "machete_Shell_1",
+    "machete_Shell_2"
+  ],
+  "pieces": null,
+  "graph": null,
+  "interior": null,
+  "anchor": "none",
+  "phoneTextureMax": 2048,
+  "weapon": {
+    "group": "blade",
+    "kind": "blade",
+    "grip": {
+      "x": 0.0002815103798639029,
+      "y": 0.0787428468465805,
+      "z": -0.007813475094735622
+    },
+    "sweetSpot": {
+      "x": 0.00036344537511467934,
+      "y": 0.4952307343482971,
+      "z": -0.010929565876722336
+    },
+    "edgeFrom": {
+      "x": 0.00029679638100787997,
+      "y": 0.2671632170677185,
+      "z": 0.007735415827482939
+    },
+    "edgeTo": {
+      "x": 0.00031701309490017593,
+      "y": 0.6233808398246765,
+      "z": 0.012539036571979523
+    },
+    "edgeDirection": {
+      "x": 0,
+      "y": 0,
+      "z": 1
+    },
+    "thumbnail": "machete_thumb.png"
+  },
+  "massParts": [
+    {
+      "name": "machete_Mass_head",
+      "material": "Steel",
+      "boundsMin": {
+        "x": -0.0023502171970903873,
+        "y": 0.2624761462211609,
+        "z": -0.030409369617700577
+      },
+      "boundsMax": {
+        "x": 0.0030681972857564688,
+        "y": 0.7499318718910217,
+        "z": 0.014664335176348686
+      }
+    },
+    {
+      "name": "machete_Mass_handle",
+      "material": "Oak",
+      "boundsMin": {
+        "x": -0.02096632495522499,
+        "y": 0,
+        "z": -0.03002343326807022
+      },
+      "boundsMax": {
+        "x": 0.02096632495522499,
+        "y": 0.2624761462211609,
+        "z": 0.030409369617700577
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "wine_glass",
+  "displayName": "Wine Glass",
+  "source": "modelled:wine_glass",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Glass",
+  "realMaterial": "Glass",
+  "massKg": 0.16381,
+  "massRange": [
+    0.1,
+    0.225
+  ],
+  "boundsMin": {
+    "x": -0.04000001400709152,
+    "y": 0,
+    "z": -0.040000032633543015
+  },
+  "boundsMax": {
+    "x": 0.04000001400709152,
+    "y": 0.20999999344348907,
+    "z": 0.040000032633543015
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.013333,
+  "flutters": false,
+  "shell": [
+    "wine_glass_Shell"
+  ],
+  "pieces": "wine_glass_Fractured.fbx",
+  "graph": "wine_glass.break.json",
+  "interior": "glass",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

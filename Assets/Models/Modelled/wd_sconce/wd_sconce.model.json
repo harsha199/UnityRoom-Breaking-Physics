@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "wd_sconce",
+  "displayName": "Wall Lamp",
+  "source": "modelled:wd_sconce",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Metal",
+  "realMaterial": "Steel",
+  "massKg": 2.25,
+  "massRange": [
+    1,
+    2.25
+  ],
+  "boundsMin": {
+    "x": -0.12683320045471191,
+    "y": 0,
+    "z": -0.07541394233703613
+  },
+  "boundsMax": {
+    "x": 0.12683320045471191,
+    "y": 0.34243297576904297,
+    "z": 0.07541394233703613
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.058924,
+  "flutters": false,
+  "shell": [
+    "wd_sconce_Shell_0",
+    "wd_sconce_Shell_1",
+    "wd_sconce_Shell_2",
+    "wd_sconce_Shell_3"
+  ],
+  "pieces": "wd_sconce_Fractured.fbx",
+  "graph": "wd_sconce.break.json",
+  "interior": "metal",
+  "anchor": "wall",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

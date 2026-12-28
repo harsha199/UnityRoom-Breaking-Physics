@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "wd_clock",
+  "displayName": "Mantel Clock",
+  "source": "modelled:wd_clock",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Wood_Light",
+  "realMaterial": "Pine",
+  "massKg": 2.85831,
+  "massRange": [
+    1.66667,
+    3.75
+  ],
+  "boundsMin": {
+    "x": -0.07607650756835938,
+    "y": 0,
+    "z": -0.2060854434967041
+  },
+  "boundsMax": {
+    "x": 0.07607650756835938,
+    "y": 0.19624567031860352,
+    "z": 0.2060854434967041
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.05782,
+  "flutters": false,
+  "shell": [
+    "wd_clock_Shell_0",
+    "wd_clock_Shell_1",
+    "wd_clock_Shell_2",
+    "wd_clock_Shell_3",
+    "wd_clock_Shell_4"
+  ],
+  "pieces": "wd_clock_Fractured.fbx",
+  "graph": "wd_clock.break.json",
+  "interior": "wood",
+  "anchor": "none",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

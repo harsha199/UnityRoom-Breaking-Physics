@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "suv_rear_glass",
+  "displayName": "SUV Rear Glass",
+  "source": "modelled:suv_rear_glass",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Tempered_Glass",
+  "realMaterial": "Glass",
+  "massKg": 12,
+  "massRange": [
+    5.33333,
+    12
+  ],
+  "boundsMin": {
+    "x": -0.8399999737739563,
+    "y": 0,
+    "z": -0.009999990463256836
+  },
+  "boundsMax": {
+    "x": 0.8399999737739563,
+    "y": 0.5740000009536743,
+    "z": 0.009999990463256836
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.336467,
+  "flutters": false,
+  "shell": [
+    "suv_rear_glass_Shell"
+  ],
+  "pieces": "suv_rear_glass_Fractured.fbx",
+  "graph": "suv_rear_glass.break.json",
+  "interior": "glass",
+  "anchor": "car",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

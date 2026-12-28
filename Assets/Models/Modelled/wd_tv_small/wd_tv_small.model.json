@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "wd_tv_small",
+  "displayName": "Portable Television",
+  "source": "modelled:wd_tv_small",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Electronics",
+  "realMaterial": "Electronics",
+  "massKg": 12,
+  "massRange": [
+    5.33333,
+    12
+  ],
+  "boundsMin": {
+    "x": -0.17759394645690918,
+    "y": 0,
+    "z": -0.1954500675201416
+  },
+  "boundsMax": {
+    "x": 0.17759394645690918,
+    "y": 0.3908439874649048,
+    "z": 0.1954500675201416
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.143482,
+  "flutters": false,
+  "shell": [
+    "wd_tv_small_Shell"
+  ],
+  "pieces": "wd_tv_small_Fractured.fbx",
+  "graph": "wd_tv_small.break.json",
+  "interior": "electronics",
+  "anchor": "none",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

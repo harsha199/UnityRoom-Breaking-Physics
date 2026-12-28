@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Calm sounds</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:dark;--bg:#5a0f15;--deep:#2b070b;--tile:#8b2a2b;--ink:#fff3ee;--soft:#f3c4bb;--hot:#ff3d3d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Helvetica Neue",Arial,sans-serif}
+main{max-width:640px;margin:auto;padding:24px 16px 48px}
+h1{font-size:32px;line-height:1.1;margin:0}h2{font-size:20px;margin:0}
+p{margin:.6em 0}.soft{color:var(--soft)}
+button{font:inherit;color:inherit;min-height:48px;border:0;border-radius:10px;background:var(--tile);padding:8px 14px;cursor:pointer;touch-action:manipulation}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--deep);font-weight:700}
+.bar{position:sticky;top:0;background:var(--deep);border-radius:0 0 12px 12px;padding:12px;margin:18px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;z-index:1}
+.bar label,.bar p{grid-column:1/-1;margin:0;display:flex;gap:12px;align-items:center}
+.bar input{flex:1;accent-color:var(--hot);min-height:32px}
+.card{border-top:1.5px solid #a4524f;padding:16px 0;display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center}
+.card p{margin:0;grid-column:1/-1}
+.card .play{background:var(--hot);color:#1d0306;font-weight:700;min-width:96px}
+.marks{display:flex;gap:8px;grid-column:1/-1}
+.marks button{flex:1}
+textarea{width:100%;min-height:230px;margin:10px 0;background:#170306;color:inherit;border:1.5px solid #a4524f;border-radius:10px;padding:10px;font-size:16px;font-family:inherit}
+small{color:var(--soft);display:block;margin-top:32px}
+</style>
+</head>
+<body>
+<main>
+<h1>Calm sounds</h1>
+<p>Set your volume so the hits sound right first (switch them on below). Then play each sound, and mark it Good or Change. The calm sound is meant to stay well behind the hits.</p>
+<div class="bar" role="group" aria-label="How you play">
+ <button id="calm" aria-pressed="true">Calm play</button><button id="hard" aria-pressed="false">Hard play</button><button id="hits" aria-pressed="false">Hits</button>
+ <label>Ambience volume <input id="volume" type="range" min="0" max="100" step="10" value="70"><span id="percent">70%</span></label>
+ <p class="soft" id="say" aria-live="polite">Nothing plays.</p>
+</div>
+<div id="list"></div>
+<h2 style="margin-top:32px">Send your answer</h2>
+<textarea id="report" aria-label="Your answer"></textarea>
+<button id="copy">Copy my answer</button> <span id="copied" aria-live="polite"></span>
+<small id="credits"></small>
+</main>
+<script>
+{
+const D = /*DATA*/null, $ = id => document.getElementById(id);
+const BLEND = 5, FOLLOW = 2.2, OPEN = 16000, SOFTEST = .63;         // CalmSound.cs
+const marks = {}, playing = {};                                     // playing: id -> {source, filter, gain, share}
+let audio, wanted = null, target = 0, depth = 0, speed = 0, last = 0, hitting = false, nextHit = 0, blows = [], asked = 0;
+const bytes = s => Uint8Array.from(atob(s), c => c.charCodeAt(0)).buffer;
+const buffers = {};
+const load = (key, data) => buffers[key] ||= audio.decodeAudioData(bytes(data));
+async function wake() {
+  audio ||= new (window.AudioContext || window.webkitAudioContext)({ sampleRate: 44100 });
+  if (audio.state !== 'running') await audio.resume();
+  if (!last) { last = audio.currentTime; setInterval(tick, 30); }
+}
+async function choose(sound) {
+  const mine = ++asked;
+  await wake();
+  if (!sound || wanted === sound.id) { wanted = null; return show(); }
+  $('say').textContent = 'Loading ' + sound.name + '.';
+  const buffer = await load(sound.id, sound.data);
+  if (mine !== asked) return;
+  wanted = sound.id;
+  if (!playing[sound.id]) {
+    const source = audio.createBufferSource(), filter = audio.createBiquadFilter(), gain = audio.createGain();
+    source.buffer = buffer; source.loop = true;
+    source.loopStart = D.edge / 2; source.loopEnd = D.edge / 2 + sound.seconds;
+    filter.type = 'lowpass'; filter.Q.value = 0; filter.frequency.value = cutoff(sound);
+    gain.gain.value = 0;
+    source.connect(filter).connect(gain).connect(audio.destination);
+    source.start(0, D.edge);
+    playing[sound.id] = { sound, source, filter, gain, share: 0 };
+  }
+  show();
+}
+const cutoff = s => OPEN * Math.pow(s.deep / OPEN, depth);
+function tick() {
+  const now = audio.currentTime, dt = Math.min(now - last, .1);
+  if (dt <= 0) return;
+  last = now;
+  const omega = 2 / FOLLOW, x = omega * dt, e = Math.exp(-x), change = depth - target, temp = (speed + omega * change) * dt;
+  speed = (speed - omega * temp) * e; depth = Math.min(1, Math.max(0, target + (change + temp) * e));
+  const bus = $('volume').value / 100 * (1 + (SOFTEST - 1) * depth);
+  for (const [id, p] of Object.entries(playing)) {
+    p.share = Math.min(1, Math.max(0, p.share + (id === wanted ? dt : -dt) / BLEND));
+    if (p.share === 0 && id !== wanted) { p.source.stop(); delete playing[id]; continue; }
+    p.gain.gain.setTargetAtTime(p.sound.volume * bus * Math.sin(p.share * Math.PI / 2), now, .02);
+    p.filter.frequency.setTargetAtTime(cutoff(p.sound), now, .02);
+  }
+  if (hitting && blows.length && now > nextHit) {
+    const hit = audio.createBufferSource();
+    hit.buffer = blows[Math.floor(Math.random() * blows.length)];
+    hit.connect(audio.destination); hit.start();
+    nextHit = now + (target ? .55 : 1.8) * (.8 + .4 * Math.random());
+  }
+}
+function show() {
+  for (const s of D.sounds) { const b = $('play ' + s.id); b.textContent = s.id === wanted ? 'Stop' : 'Play'; b.setAttribute('aria-label', b.textContent + ' ' + s.name); }
+  const s = D.sounds.find(s => s.id === wanted);
+  $('say').textContent = s ? `${s.name}, ${target ? 'hard play: deeper and softer over 5 to 7 seconds' : 'calm play: open'}.` : 'Nothing plays.';
+}
+function play(hard) {
+  target = hard ? 1 : 0;
+  $('calm').setAttribute('aria-pressed', !hard); $('hard').setAttribute('aria-pressed', !!hard);
+  show();
+}
+$('calm').onclick = () => play(false);
+$('hard').onclick = () => play(true);
+$('hits').onclick = async () => {
+  hitting = !hitting; $('hits').setAttribute('aria-pressed', hitting);
+  await wake(); blows = await Promise.all(D.hits.map((h, i) => load('hit ' + i, h)));
+};
+$('volume').oninput = () => $('percent').textContent = $('volume').value + '%';
+for (const s of D.sounds) {
+  const card = document.createElement('div');
+  card.className = 'card';
+  card.innerHTML = `<h2></h2><button class="play"></button><p class="soft"></p><div class="marks" role="group"><button data-mark="Good" aria-pressed="false">Good</button><button data-mark="Change" aria-pressed="false">Change</button></div>`;
+  card.querySelector('h2').textContent = s.name;
+  card.querySelector('p').textContent = s.say;
+  card.querySelector('.play').id = 'play ' + s.id;
+  card.querySelector('.play').onclick = () => choose(s).catch(() => $('say').textContent = 'The sound could not start. Tap again.');
+  card.querySelector('.marks').setAttribute('aria-label', 'Your mark for ' + s.name);
+  for (const b of card.querySelectorAll('[data-mark]')) b.onclick = () => {
+    marks[s.name] = marks[s.name] === b.dataset.mark ? undefined : b.dataset.mark;
+    for (const o of card.querySelectorAll('[data-mark]')) o.setAttribute('aria-pressed', marks[s.name] === o.dataset.mark);
+    report();
+  };
+  $('list').append(card);
+}
+function report() {
+  const of = m => D.sounds.filter(s => marks[s.name] === m).map(s => s.name).join(', ');
+  $('report').value = `Calm sounds, my answer\nGood: ${of('Good') || 'none marked'}\nChange: ${of('Change') || 'none marked'}\nNot marked: ${of(undefined) || 'none'}\nWhat to change: `;
+}
+$('credits').textContent = 'Sounds: ' + D.sounds.map(s => `${s.name} (${s.from})`).join('; ') + '. Recordings were looped, filtered and levelled for this game. Hits: Impact Sounds by Kenney (CC0), and sound effects from the Oculus Audio Pack by Meta Platforms, Inc., used under CC BY 4.0.';
+$('copy').onclick = async () => {
+  try { await navigator.clipboard.writeText($('report').value); $('copied').textContent = 'Copied.'; }
+  catch { $('report').focus(); $('report').select(); $('copied').textContent = 'Hold the text and choose Copy.'; }
+};
+report(); show();
+}
+</script>
+</body>
+</html>

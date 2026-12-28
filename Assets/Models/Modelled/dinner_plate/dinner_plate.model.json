@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "dinner_plate",
+  "displayName": "Dinner Plate",
+  "source": "modelled:dinner_plate",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Ceramic",
+  "realMaterial": "Porcelain",
+  "massKg": 0.56316,
+  "massRange": [
+    0.36667,
+    0.825
+  ],
+  "boundsMin": {
+    "x": -0.13500002026557922,
+    "y": 0,
+    "z": -0.1350000500679016
+  },
+  "boundsMax": {
+    "x": 0.13500002026557922,
+    "y": 0.02500000037252903,
+    "z": 0.1350000500679016
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.0288,
+  "flutters": false,
+  "shell": [
+    "dinner_plate_Shell"
+  ],
+  "pieces": "dinner_plate_Fractured.fbx",
+  "graph": "dinner_plate.break.json",
+  "interior": "porcelain",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

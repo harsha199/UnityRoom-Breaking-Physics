@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84cf783cf2dc28d49a54a84c4b6a2282, type: 3}
+  m_Name: suv_step_r_Fractured_Graph
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.BreakGraph
+  material: 14
+  pieces:
+  - name: suv_step_r_piece_00
+    centroid: {x: 0.00013152145, y: 0.04236091, z: 0.8696409}
+    volume: 0.0026163512
+    massFraction: 0.13386333
+    chunk: 0
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_step_r_piece_01
+    centroid: {x: -0.0004366587, y: 0.04261175, z: 0.5414763}
+    volume: 0.0037738862
+    massFraction: 0.19308761
+    chunk: 0
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_step_r_piece_02
+    centroid: {x: 0.0009112701, y: 0.04242891, z: 0.19249366}
+    volume: 0.0030225397
+    massFraction: 0.15464562
+    chunk: 0
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_step_r_piece_03
+    centroid: {x: -0.0013700159, y: 0.042299353, z: -0.08909414}
+    volume: 0.0024597289
+    massFraction: 0.12584989
+    chunk: 0
+    anchor: 1
+    material: 14
+    hasMaterial: 0
+  - name: suv_step_r_piece_04
+    centroid: {x: 0.00082652166, y: 0.042812075, z: -0.32763326}
+    volume: 0.0021870984
+    massFraction: 0.111900985
+    chunk: 0
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_step_r_piece_05
+    centroid: {x: -0.000100744524, y: 0.042372234, z: -0.5040249}
+    volume: 0.0012442083
+    massFraction: 0.06365884
+    chunk: 1
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_step_r_piece_06
+    centroid: {x: -0.007928471, y: 0.044939987, z: -0.6363742}
+    volume: 0.0012446677
+    massFraction: 0.06368234
+    chunk: 1
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_step_r_piece_07
+    centroid: {x: 0.013821225, y: 0.03880165, z: -0.752558}
+    volume: 0.001161597
+    massFraction: 0.0594321
+    chunk: 1
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_step_r_piece_08
+    centroid: {x: -0.0032424622, y: 0.0432554, z: -0.908764}
+    volume: 0.0018348648
+    massFraction: 0.09387926
+    chunk: 1
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  bonds:
+  - a: 0
+    b: 1
+    area: 0.009767362
+    centroid: {x: -0.0000032117107, y: 0.042506315, z: 0.7352686}
+    normal: {x: -0.032089688, y: 0.06313158, z: -0.99748915}
+    betweenChunks: 0
+  - a: 1
+    b: 2
+    area: 0.00981543
+    centroid: {x: 0.0000120951945, y: 0.042499002, z: 0.34771875}
+    normal: {x: 0.1209839, y: -0.009982046, z: -0.99260426}
+    betweenChunks: 0
+  - a: 2
+    b: 3
+    area: 0.009835618
+    centroid: {x: -0.000013435988, y: 0.04250271, z: 0.037285488}
+    normal: {x: -0.13433157, y: 0.027056186, z: -0.990567}
+    betweenChunks: 0
+  - a: 3
+    b: 4
+    area: 0.009959624
+    centroid: {x: 0.00001754893, y: 0.042511072, z: -0.21538053}
+    normal: {x: 0.17552076, y: 0.11068725, z: -0.9782335}
+    betweenChunks: 0
+  - a: 4
+    b: 5
+    area: 0.009743231
+    centroid: {x: -0.0000000039493884, y: 0.0425, z: -0.44006982}
+    normal: {x: 0.010429913, y: -0.005554592, z: -0.9999302}
+    betweenChunks: 1
+  - a: 5
+    b: 6
+    area: 0.009747605
+    centroid: {x: 0.000002210423, y: 0.04250221, z: -0.5679746}
+    normal: {x: 0.022137856, y: 0.022082174, z: -0.999511}
+    betweenChunks: 0
+  - a: 6
+    b: 7
+    area: 0.014281145
+    centroid: {x: 0.00006445093, y: 0.042465474, z: -0.6958951}
+    normal: {x: 0.64449346, y: -0.34526533, z: -0.682217}
+    betweenChunks: 0
+  - a: 7
+    b: 8
+    area: 0.011393145
+    centroid: {x: -0.000047560323, y: 0.042520612, z: -0.8154313}
+    normal: {x: -0.47563133, y: 0.20614235, z: -0.8551492}
+    betweenChunks: 0
+  size: {x: 0.11599994, y: 0.08500001, z: 2.01}

@@ -1,0 +1,52 @@
+# Turns the Xcode project exported on the PC into an unsigned .ipa for Sideloadly. Started by hand only: every run
+# spends the private repository's monthly allowance (a Mac minute costs about ten Linux minutes).
+# Before running: upload the zipped Builds/ios folder as "ios.zip" on a release with the tag given below.
+name: iPhone app
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag that holds ios.zip
+        required: true
+        default: ios-export
+
+permissions:
+  contents: read
+
+jobs:
+  ipa:
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - name: Fetch the export
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern ios.zip
+          unzip -q ios.zip -d export
+      - name: Compile without signing
+        run: |
+          cd "$(dirname "$(find export -name Unity-iPhone.xcodeproj -maxdepth 4 | head -1)")"
+          # Windows does not keep the "can be run" mark these need
+          find . -type f \( -name '*.sh' -o -name 'il2cpp*' -o -name 'usymtool*' -o -name 'bee_backend*' \) -exec chmod +x {} +
+          xcodebuild -project Unity-iPhone.xcodeproj -scheme Unity-iPhone -configuration Release -sdk iphoneos \
+            -derivedDataPath "$GITHUB_WORKSPACE/derived" CODE_SIGNING_ALLOWED=NO -quiet
+      - name: Check every level is inside
+        run: |
+          for n in 0 1 2; do
+            found=$(find derived/Build/Products -path "*.app/*Data/level$n" -print -quit)
+            [ -n "$found" ] || { echo "level$n is missing from the app"; exit 1; }
+            echo "$found"
+          done
+      - name: Pack the .ipa
+        run: |
+          mkdir Payload
+          cp -R derived/Build/Products/Release*-iphoneos/*.app Payload/
+          zip -qry Rgeroom.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Rgeroom-ipa
+          path: Rgeroom.ipa
+          retention-days: 1

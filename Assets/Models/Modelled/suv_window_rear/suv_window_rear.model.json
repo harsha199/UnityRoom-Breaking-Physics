@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "suv_window_rear",
+  "displayName": "SUV Rear Window",
+  "source": "modelled:suv_window_rear",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Tempered_Glass",
+  "realMaterial": "Glass",
+  "massKg": 5.25,
+  "massRange": [
+    2.33333,
+    5.25
+  ],
+  "boundsMin": {
+    "x": -0.009999990463256836,
+    "y": 0,
+    "z": -0.4050000309944153
+  },
+  "boundsMax": {
+    "x": 0.009999990463256836,
+    "y": 0.5740000009536743,
+    "z": 0.4050000309944153
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.164207,
+  "flutters": false,
+  "shell": [
+    "suv_window_rear_Shell"
+  ],
+  "pieces": "suv_window_rear_Fractured.fbx",
+  "graph": "suv_window_rear.break.json",
+  "interior": "glass",
+  "anchor": "car",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

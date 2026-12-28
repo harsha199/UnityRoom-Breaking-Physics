@@ -1,0 +1,350 @@
+{
+ "engine": "bullet",
+ "engineVersion": "pybullet 3.2.7 (API 202010061)",
+ "timeStep": 0.004166666666666667,
+ "cases": {
+  "drop_bottle_0.3m": {
+   "target": "wine_bottle_a",
+   "peakImpulse": 1.3008413520772528,
+   "contactPointLocal": [
+    -0.028966017695805375,
+    0.20724830360780053,
+    0.006638668218400476
+   ],
+   "impactSpeed": 1.4728982895268943,
+   "distance": 0.021124620487470464,
+   "maxDisplacement": 0.3282980735048189,
+   "fell": true,
+   "dropHeight": 0.3
+  },
+  "drop_bottle_1m": {
+   "target": "wine_bottle_a",
+   "peakImpulse": 2.2574021732665983,
+   "contactPointLocal": [
+    -0.028300947456134193,
+    0.21273829379240047,
+    0.006344322259931918
+   ],
+   "impactSpeed": 2.4838493371517223,
+   "distance": 0.17224441361527149,
+   "maxDisplacement": 1.0418067363346042,
+   "fell": true,
+   "dropHeight": 1.0
+  },
+  "tumbler_off_table": {
+   "target": "tumbler",
+   "peakImpulse": 1.194533759449624,
+   "contactPointLocal": [
+    0.03910278528928757,
+    0.001211419701576233,
+    2.6894122129306197e-07
+   ],
+   "impactSpeed": 3.8746464435481154,
+   "distance": 0.07259903369839699,
+   "maxDisplacement": 0.7852564980614091,
+   "fell": true,
+   "dropHeight": 0.75
+  },
+  "plate_flat_1m_tile": {
+   "target": "dinner_plate",
+   "peakImpulse": 2.841861747196288,
+   "contactPointLocal": [
+    -0.008370912827244241,
+    0.0028397343594615604,
+    0.007738470918953958
+   ],
+   "impactSpeed": 4.414500000000008,
+   "distance": 0.01509601505987374,
+   "maxDisplacement": 1.0098509740569195,
+   "fell": false,
+   "dropHeight": 1.0
+  },
+  "watermelon_1m": {
+   "target": "watermelon",
+   "peakImpulse": 28.864261188269452,
+   "contactPointLocal": [
+    0.015524720773100853,
+    -0.0001245944295078516,
+    -0.007937561720609665
+   ],
+   "impactSpeed": 4.414500000000008,
+   "distance": 0.2494709129815474,
+   "maxDisplacement": 1.0267577522829705,
+   "fell": true,
+   "dropHeight": 1.0
+  },
+  "watermelon_2m": {
+   "target": "watermelon",
+   "peakImpulse": 41.068218904976874,
+   "contactPointLocal": [
+    0.015524720773100851,
+    -0.0001245969906449318,
+    -0.007937561720609665
+   ],
+   "impactSpeed": 6.253874999999998,
+   "distance": 0.4317094275886403,
+   "maxDisplacement": 2.0381394979374683,
+   "fell": true,
+   "dropHeight": 2.0
+  },
+  "stone_pane_15": {
+   "target": "window_pane",
+   "peakImpulse": 6.386721531831585,
+   "contactPointLocal": [
+    0.024552922695875168,
+    0.1390373706817627,
+    -0.0030000000260770325
+   ],
+   "impactSpeed": 15.000055692084112,
+   "distance": 0.0,
+   "maxDisplacement": 0.0,
+   "fell": false,
+   "throwerMass": 0.4,
+   "paneMass": 1.489183
+  },
+  "stone_pane_5": {
+   "target": "window_pane",
+   "peakImpulse": 2.1948730785846466,
+   "contactPointLocal": [
+    0.024552922695875168,
+    0.13818585872650146,
+    -0.003000000026077032
+   ],
+   "impactSpeed": 5.001503463022394,
+   "distance": 0.0,
+   "maxDisplacement": 0.0,
+   "fell": false,
+   "throwerMass": 0.4,
+   "paneMass": 1.489183
+  },
+  "football_pane_15": {
+   "target": "window_pane",
+   "peakImpulse": 8.204775525831915,
+   "contactPointLocal": [
+    -7.450582373280668e-09,
+    0.14982962608337402,
+    -0.003000000026077032
+   ],
+   "impactSpeed": 15.000055692084112,
+   "distance": 0.0,
+   "maxDisplacement": 0.0,
+   "fell": false,
+   "throwerMass": 0.4316533,
+   "paneMass": 1.489183
+  },
+  "football_wine_glass_15": {
+   "target": "wine_glass",
+   "peakImpulse": 2.8972798487493927,
+   "contactPointLocal": [
+    -0.00038611082060829535,
+    0.12715329702100467,
+    -0.038982912082640195
+   ],
+   "impactSpeed": 15.000222767095828,
+   "distance": 19.575624674175042,
+   "maxDisplacement": 19.592481220545576,
+   "fell": true
+  },
+  "bounce_football_1m": {
+   "target": "football",
+   "peakImpulse": 3.4820189083212476,
+   "contactPointLocal": [
+    -8.830228992451339e-09,
+    0.0007123074028640985,
+    2.2886893769058503e-10
+   ],
+   "impactSpeed": 4.414500000000008,
+   "distance": 1.1322955923966143e-06,
+   "maxDisplacement": 1.0069906935971662,
+   "fell": false,
+   "dropHeight": 1.0,
+   "reboundHeight": 0.6697976279449462
+  },
+  "bounce_baseball_1m": {
+   "target": "baseball_01",
+   "peakImpulse": 1.077686225701635,
+   "contactPointLocal": [
+    1.674020644326646e-11,
+    0.000493320170789957,
+    5.953834092409238e-10
+   ],
+   "impactSpeed": 4.414499999999986,
+   "distance": 0.000609171346000478,
+   "maxDisplacement": 1.0058366230866276,
+   "fell": false,
+   "dropHeight": 1.0,
+   "reboundHeight": 0.28727128394126894
+  },
+  "roll_bowling_oak_7": {
+   "target": "bowling_ball",
+   "peakImpulse": 1.5733035827124262,
+   "contactPointLocal": [
+    0.053298048138731735,
+    0.02245224021346234,
+    -3.2437717631422566e-06
+   ],
+   "impactSpeed": 0.0,
+   "distance": 10.015993624899423,
+   "maxDisplacement": 10.015993654710499,
+   "fell": true,
+   "startSpeed": 7.0,
+   "speedKept": 0.9856465706276862
+  },
+  "roll_bottle_concrete": {
+   "target": "wine_bottle_a",
+   "peakImpulse": 0.7719578375316823,
+   "contactPointLocal": [
+    -0.03526832163333893,
+    0.15001696348190308,
+    -0.009662419557571411
+   ],
+   "impactSpeed": 1.5087179302953428,
+   "distance": 0.6015239507443194,
+   "maxDisplacement": 0.6026611768384249,
+   "fell": true,
+   "startSpeed": 2.0
+  },
+  "swing_vase_terracotta": {
+   "target": "ceramic_vase_01",
+   "peakImpulse": 11.742555269581164,
+   "contactPointLocal": [
+    -0.002135099843144417,
+    0.16099339723587036,
+    -0.08598413318395615
+   ],
+   "impactSpeed": 16.94900000113994,
+   "distance": 1.483676562077427,
+   "maxDisplacement": 1.5044397086295793,
+   "fell": false,
+   "batEffectiveMass": 0.8646687725838641
+  },
+  "swing_vase_porcelain": {
+   "target": "antique_ceramic_vase_01",
+   "peakImpulse": 14.06369624083413,
+   "contactPointLocal": [
+    0.008059513755142689,
+    0.17376595735549927,
+    -0.12543652951717377
+   ],
+   "impactSpeed": 16.94900000113994,
+   "distance": 1.3041962215604712,
+   "maxDisplacement": 1.3173368302386235,
+   "fell": false,
+   "batEffectiveMass": 0.8646687725838641
+  },
+  "tower_3": {
+   "target": "coupe",
+   "peakImpulse": 9.862400838066472,
+   "contactPointLocal": [
+    0.03914790600538254,
+    0.11666935682296754,
+    -0.03870119899511337
+   ],
+   "impactSpeed": 16.94900000113994,
+   "distance": 0.0,
+   "maxDisplacement": 0.0001561193984164926,
+   "fell": true,
+   "coupes": 14,
+   "fallen": 14,
+   "fallenFraction": 1.0
+  },
+  "tower_4": {
+   "target": "coupe",
+   "peakImpulse": 27.320811228457234,
+   "contactPointLocal": [
+    0.02960040052893299,
+    0.10671713756250564,
+    -0.028375386453466638
+   ],
+   "impactSpeed": 16.94900000113994,
+   "distance": 0.0,
+   "maxDisplacement": 0.0003883903481427452,
+   "fell": true,
+   "coupes": 30,
+   "fallen": 27,
+   "fallenFraction": 0.9
+  },
+  "tower_5": {
+   "target": "coupe",
+   "peakImpulse": 28.132255079466752,
+   "contactPointLocal": [
+    0.03843369980597657,
+    0.11225429233282774,
+    -0.03140742400797984
+   ],
+   "impactSpeed": 16.94900000113994,
+   "distance": 0.0,
+   "maxDisplacement": 0.0003867479059960742,
+   "fell": true,
+   "coupes": 55,
+   "fallen": 55,
+   "fallenFraction": 1.0
+  },
+  "hang_bottle_tap": {
+   "target": "wine_bottle_a",
+   "peakImpulse": 0.9406206829311328,
+   "contactPointLocal": [
+    0.00891457311809063,
+    0.13225805759429932,
+    -0.03570657595992088
+   ],
+   "impactSpeed": 0.0007475711135350835,
+   "distance": 0.41193018073074833,
+   "maxDisplacement": 0.5545373551213826,
+   "fell": false,
+   "ropeLength": 0.6,
+   "headMass": 1.5,
+   "headSpeed": 2.5,
+   "peakAngle": 41.80982203036892,
+   "backThroughRest": 0.995833333333331,
+   "pivotToCentre": 0.7746042
+  },
+  "hang_bag_swing": {
+   "target": null,
+   "peakImpulse": 13.922005551981533,
+   "contactPointLocal": [
+    1.0109305321748252e-06,
+    0.00034451484680175787,
+    -0.17499999701976776
+   ],
+   "impactSpeed": 0.03162200589772397,
+   "distance": 0.07899913749983904,
+   "maxDisplacement": 0.13558945027521332,
+   "fell": false,
+   "chainLength": 0.3,
+   "mass": 30.0,
+   "pivotToCentre": 0.8999999999999999,
+   "inertiaAboutPivot": 28.129687499999992,
+   "peakAngle": 8.638196239534796,
+   "firstBackThroughRest": 1.0499999999999976,
+   "period": 2.066666666666719
+  },
+  "punching_bag_swing": {
+   "target": null,
+   "peakImpulse": 13.921991095729009,
+   "contactPointLocal": [
+    1.0109312142958515e-06,
+    0.00034451484680175776,
+    -0.17499999701976776
+   ],
+   "impactSpeed": 0.031626154450407055,
+   "distance": 0.08915630361248318,
+   "maxDisplacement": 0.16034936509896464,
+   "fell": false,
+   "chainLength": 0.6,
+   "mass": 30.0,
+   "pivotToCentre": 1.2,
+   "inertiaAboutPivot": 47.029687499999994,
+   "peakAngle": 7.660285827541851,
+   "firstBackThroughRest": 1.1583333333333306,
+   "period": 2.316666666666737
+  },
+  "candy_spill": {
+   "candies": 60,
+   "spreadRadius90": 2.5204609912142066,
+   "settleTime": 2.066666666666664,
+   "onTableShare": 0.45,
+   "furthest": 3.113175254793697
+  }
+ }
+}

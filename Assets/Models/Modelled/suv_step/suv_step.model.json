@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "suv_step",
+  "displayName": "SUV Side Step",
+  "source": "modelled:suv_step",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Plastic",
+  "realMaterial": "ABS",
+  "massKg": 9,
+  "massRange": [
+    4,
+    9
+  ],
+  "boundsMin": {
+    "x": -0.05799996852874756,
+    "y": 0,
+    "z": -1.0049999952316284
+  },
+  "boundsMax": {
+    "x": 0.05799996852874756,
+    "y": 0.08500000834465027,
+    "z": 1.0049999952316284
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.137957,
+  "flutters": false,
+  "shell": [
+    "suv_step_Shell"
+  ],
+  "pieces": "suv_step_Fractured.fbx",
+  "graph": "suv_step.break.json",
+  "interior": "plastic",
+  "anchor": "car",
+  "phoneTextureMax": 256,
+  "weapon": null,
+  "strength": 0.015
+}

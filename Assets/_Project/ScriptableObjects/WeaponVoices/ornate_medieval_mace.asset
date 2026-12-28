@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a763026a1b8c584da092a55e670cd5c, type: 3}
+  m_Name: ornate_medieval_mace
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.WeaponVoice
+  airBody:
+    clips:
+    - {fileID: 8300000, guid: 0f4e60b0f1d69484f81e88f4d44d37af, type: 3}
+    volume: 1
+    pitchRange: {x: 1, y: 1}
+  airBright:
+    clips:
+    - {fileID: 8300000, guid: 13a781d8e30c9844190f152a19cde391, type: 3}
+    volume: 1
+    pitchRange: {x: 1, y: 1}
+  fullSpeed: 22.28
+  brightShare: 0.45
+  hit:
+    light:
+      clips:
+      - {fileID: 8300000, guid: d1ae24067973f83438d06a39f0858bac, type: 3}
+      - {fileID: 8300000, guid: eeefa4d9d6048c249aeb510aeb0cae8f, type: 3}
+      - {fileID: 8300000, guid: ed642042555a34d43b91f10cdad59fd4, type: 3}
+      volume: 0.9
+      pitchRange: {x: 0.98, y: 1.02}
+    medium:
+      clips:
+      - {fileID: 8300000, guid: 56adc48b11652c14d9eee18eb9dd0e14, type: 3}
+      - {fileID: 8300000, guid: 2e059e06a8ace804b818b01cfa6df870, type: 3}
+      - {fileID: 8300000, guid: 611ec6bab3618344fbac65dcef74d339, type: 3}
+      volume: 0.9
+      pitchRange: {x: 0.98, y: 1.02}
+    heavy:
+      clips:
+      - {fileID: 8300000, guid: 4ce007cfcce6cd74ba7c66797dd3e9cc, type: 3}
+      - {fileID: 8300000, guid: a0652ef0b509fd3478fcc51b8c6cac08, type: 3}
+      - {fileID: 8300000, guid: a0744928fe70fb94c90f8c94d6a7745d, type: 3}
+      volume: 0.9
+      pitchRange: {x: 0.98, y: 1.02}
+    mediumAt: 0.25
+    heavyAt: 1
+    referenceSize: 0.3
+    thud:
+      clips: []
+      volume: 1
+      pitchRange: {x: 0.94, y: 1.06}
+  slice:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  chop:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  release:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  flight:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  flightSpeed: 20
+  land:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  roll:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  rollThump:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  valveOn:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  hiss:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  sputter:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  valveOff:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}

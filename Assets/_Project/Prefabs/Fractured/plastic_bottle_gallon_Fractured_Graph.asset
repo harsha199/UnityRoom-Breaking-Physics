@@ -1,0 +1,178 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84cf783cf2dc28d49a54a84c4b6a2282, type: 3}
+  m_Name: plastic_bottle_gallon_Fractured_Graph
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.BreakGraph
+  material: 15
+  pieces:
+  - name: plastic_bottle_gallon_piece_00
+    centroid: {x: 0.04259031, y: 0.2394699, z: 0.0023994986}
+    volume: 0.00006935672
+    massFraction: 0.018692624
+    chunk: 0
+    anchor: 0
+    material: 15
+    hasMaterial: 0
+  - name: plastic_bottle_gallon_piece_01
+    centroid: {x: -0.02768823, y: 0.19264628, z: 0.00048307824}
+    volume: 0.00090232264
+    massFraction: 0.24318881
+    chunk: 0
+    anchor: 0
+    material: 15
+    hasMaterial: 0
+  - name: plastic_bottle_gallon_piece_02
+    centroid: {x: 0.046485152, y: 0.14760561, z: -0.023889547}
+    volume: 0.00021211506
+    massFraction: 0.057168033
+    chunk: 0
+    anchor: 0
+    material: 15
+    hasMaterial: 0
+  - name: plastic_bottle_gallon_piece_03
+    centroid: {x: 0.035566103, y: 0.14287406, z: 0.02950053}
+    volume: 0.00021566829
+    massFraction: 0.05812568
+    chunk: 0
+    anchor: 0
+    material: 15
+    hasMaterial: 0
+  - name: plastic_bottle_gallon_piece_04
+    centroid: {x: -0.04663831, y: 0.08893979, z: 0.0077646365}
+    volume: 0.00085515215
+    massFraction: 0.23047571
+    chunk: 1
+    anchor: 0
+    material: 15
+    hasMaterial: 0
+  - name: plastic_bottle_gallon_piece_05
+    centroid: {x: 0.032389734, y: 0.0849168, z: -0.01345836}
+    volume: 0.000654993
+    massFraction: 0.17652994
+    chunk: 1
+    anchor: 0
+    material: 15
+    hasMaterial: 0
+  - name: plastic_bottle_gallon_piece_06
+    centroid: {x: 0.02515503, y: 0.03457495, z: 0.027581025}
+    volume: 0.0004707807
+    massFraction: 0.1268821
+    chunk: 1
+    anchor: 0
+    material: 15
+    hasMaterial: 0
+  - name: plastic_bottle_gallon_piece_07
+    centroid: {x: -0.01630289, y: 0.027040929, z: -0.0323659}
+    volume: 0.0003299905
+    massFraction: 0.08893714
+    chunk: 1
+    anchor: 0
+    material: 15
+    hasMaterial: 0
+  bonds:
+  - a: 0
+    b: 1
+    area: 0.0015335467
+    centroid: {x: 0.0059804497, y: 0.24396032, z: 0.00879651}
+    normal: {x: -0.8224399, y: -0.5519868, z: -0.13748881}
+    betweenChunks: 0
+  - a: 0
+    b: 2
+    area: 0.0006393593
+    centroid: {x: 0.06670887, y: 0.18877886, z: 0.0012477473}
+    normal: {x: 0.014668697, y: -0.87476766, z: -0.4843205}
+    betweenChunks: 0
+  - a: 1
+    b: 2
+    area: 0.0035035992
+    centroid: {x: 0.013664625, y: 0.15969299, z: -0.028782448}
+    normal: {x: 0.80216676, y: -0.43961805, z: -0.40406}
+    betweenChunks: 0
+  - a: 1
+    b: 3
+    area: 0.004466428
+    centroid: {x: 0.0029127968, y: 0.15746902, z: 0.028757162}
+    normal: {x: 0.51840997, y: -0.71474504, z: 0.46945775}
+    betweenChunks: 0
+  - a: 1
+    b: 4
+    area: 0.0067460276
+    centroid: {x: -0.048456986, y: 0.14891343, z: -0.0004656773}
+    normal: {x: -0.31392816, y: -0.94941175, z: -0.008154395}
+    betweenChunks: 1
+  - a: 1
+    b: 5
+    area: 0.00096896826
+    centroid: {x: -0.010594396, y: 0.13664573, z: -0.029780714}
+    normal: {x: -0.31392816, y: -0.94941175, z: -0.008154395}
+    betweenChunks: 1
+  - a: 2
+    b: 3
+    area: 0.0038102402
+    centroid: {x: 0.0528913, y: 0.14255507, z: 0.002676832}
+    normal: {x: -0.24191326, y: -0.3328289, z: 0.91142905}
+    betweenChunks: 0
+  - a: 2
+    b: 5
+    area: 0.0038819923
+    centroid: {x: 0.036522925, y: 0.121087365, z: -0.03225222}
+    normal: {x: -0.31392816, y: -0.94941175, z: -0.008154395}
+    betweenChunks: 1
+  - a: 3
+    b: 4
+    area: 0.001480636
+    centroid: {x: -0.011236065, y: 0.13624443, z: 0.04164575}
+    normal: {x: -0.31392816, y: -0.94941175, z: -0.008154395}
+    betweenChunks: 1
+  - a: 3
+    b: 5
+    area: 0.0051495135
+    centroid: {x: 0.037478726, y: 0.12031301, z: 0.021108508}
+    normal: {x: -0.31392816, y: -0.94941175, z: -0.008154395}
+    betweenChunks: 1
+  - a: 4
+    b: 5
+    area: 0.007475783
+    centroid: {x: -0.009854015, y: 0.103938684, z: -0.0043410766}
+    normal: {x: 0.94701445, y: 0.0083743185, z: -0.32108176}
+    betweenChunks: 0
+  - a: 4
+    b: 6
+    area: 0.004907426
+    centroid: {x: -0.021037957, y: 0.0478729, z: 0.037244387}
+    normal: {x: 0.81973994, y: -0.53426516, z: 0.20636652}
+    betweenChunks: 0
+  - a: 4
+    b: 7
+    area: 0.0061669373
+    centroid: {x: -0.04590897, y: 0.040444028, z: -0.018434547}
+    normal: {x: 0.49503306, y: -0.66521347, z: -0.5589574}
+    betweenChunks: 0
+  - a: 5
+    b: 6
+    area: 0.008469426
+    centroid: {x: 0.042130798, y: 0.05905513, z: 0.013181591}
+    normal: {x: -0.10027104, y: -0.72490424, z: 0.68151265}
+    betweenChunks: 0
+  - a: 5
+    b: 7
+    area: 0.004765246
+    centroid: {x: 0.016593764, y: 0.046593305, z: -0.03824974}
+    normal: {x: -0.5906172, y: -0.7686437, z: -0.24567918}
+    betweenChunks: 0
+  - a: 6
+    b: 7
+    area: 0.0038054243
+    centroid: {x: 0.006482562, y: 0.018305242, z: -0.0055111577}
+    normal: {x: -0.47845045, y: -0.06660651, z: -0.8755848}
+    betweenChunks: 0
+  size: {x: 0.16682103, y: 0.27423447, z: 0.12692958}

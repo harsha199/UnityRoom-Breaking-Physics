@@ -1,0 +1,23 @@
+# Runs the kit's offline behaviour tests (Tools/Verification). Started by hand (Actions > Verify scripts > Run
+# workflow): the repository is private, and every run spends the same monthly allowance the iPhone builds need.
+# The full suite is run before each push anyway. Known: here it fails, because Git LFS files aren't downloaded
+# (several tests read the real textures) and the runner is shut down about 10 minutes in.
+name: Verify scripts
+
+on:
+  workflow_dispatch:
+
+jobs:
+  behaviour-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          lfs: false # don't spend Git LFS bandwidth: the tests only need the sounds' and textures' names and sizes,
+                     # which the LFS pointer files in their place still have
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: "10.0.x"
+      - name: Behaviour tests
+        run: dotnet run --project Tools/Verification/Tests

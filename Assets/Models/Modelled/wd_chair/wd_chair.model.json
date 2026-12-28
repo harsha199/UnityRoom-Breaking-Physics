@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "wd_chair",
+  "displayName": "Desk Chair",
+  "source": "modelled:wd_chair",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Wood_Heavy",
+  "realMaterial": "Oak",
+  "massKg": 12,
+  "massRange": [
+    5.33333,
+    12
+  ],
+  "boundsMin": {
+    "x": -0.2798716723918915,
+    "y": 0,
+    "z": -0.3544921875
+  },
+  "boundsMax": {
+    "x": 0.2798716723918915,
+    "y": 1.1284629106521606,
+    "z": 0.3544921875
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.60952,
+  "flutters": false,
+  "shell": [
+    "wd_chair_Shell_0",
+    "wd_chair_Shell_1",
+    "wd_chair_Shell_2"
+  ],
+  "pieces": "wd_chair_Fractured.fbx",
+  "graph": "wd_chair.break.json",
+  "interior": "wood",
+  "anchor": "none",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

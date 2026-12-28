@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "suv_grille",
+  "displayName": "SUV Grille",
+  "source": "modelled:suv_grille",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Plastic",
+  "realMaterial": "ABS",
+  "massKg": 4.5,
+  "massRange": [
+    2,
+    4.5
+  ],
+  "boundsMin": {
+    "x": -0.5,
+    "y": 0,
+    "z": -0.025500059127807617
+  },
+  "boundsMax": {
+    "x": 0.5,
+    "y": 0.34999996423721313,
+    "z": 0.025500059127807617
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.139617,
+  "flutters": false,
+  "shell": [
+    "suv_grille_Shell"
+  ],
+  "pieces": "suv_grille_Fractured.fbx",
+  "graph": "suv_grille.break.json",
+  "interior": "plastic",
+  "anchor": "car",
+  "phoneTextureMax": 512,
+  "weapon": null,
+  "strength": 0.01
+}

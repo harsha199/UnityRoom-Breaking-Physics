@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Weapon sounds</title>
+<meta name="claude:search" content="A listening page for the 18 weapons of a rage room game. Play each weapon's swing, hit and break, mark which ones to change, and take a blind test: a random weapon plays and you tap its picture. Deep red page with a big round play button that fills with liquid. Also known as a sound test, soundboard or audio quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Rajdhani:wght@700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#5a0f15;--deep:#2b070b;--tile:#8b2a2b;--ink:#fff3ee;--soft:#f3c4bb;--hot:#ff3d3d}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.play,.score{font-family:Rajdhani,"Arial Narrow",Arial,sans-serif;font-weight:700;line-height:1.05;margin:0}
+h1{font-size:clamp(38px,9vw,52px)}h2{font-size:34px}h3{font-size:23px}
+p{margin:.5em 0;max-width:62ch}
+.band{padding:28px max(16px,calc((100% - 1160px)/2))}
+.dark{background:var(--deep)}
+.soft{color:var(--soft)}
+button,textarea,input{font:inherit;color:inherit}
+button{min-height:46px;border:0;border-radius:10px;background:var(--tile);padding:8px 10px;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;line-height:1.2}
+a{color:var(--ink)}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--deep)}
+button.on{box-shadow:inset 0 0 0 3px var(--ink)}
+button:disabled{cursor:default}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:420px}
+.test{display:grid;gap:14px;margin-top:18px}
+.test{scroll-margin-top:10px}
+.left{display:grid;grid-template-columns:124px 1fr;gap:4px 16px;align-items:center}
+.left .two{align-self:end;font-size:15px}
+.play{position:relative;width:124px;height:124px;grid-row:span 2;border-radius:50%;background:#170306;border:4px solid var(--hot);overflow:hidden;font-size:25px;padding:0}
+.play::after{content:"";position:absolute;inset:5px;border-radius:50%;border:2px dashed #ff8d85;opacity:.7}
+.play b{position:relative;z-index:1}
+.play i{position:absolute;left:0;top:0;width:200%;height:100%;transform:translateY(calc(100% - var(--fill,16%)));transition:transform .6s}
+.play svg{width:100%;height:100%;display:block;animation:flow 4s linear infinite}
+@keyframes flow{to{transform:translateX(-50%)}}
+.say{min-height:3em;margin:0;line-height:1.3;align-self:center}
+.gone{visibility:hidden}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tiles button{display:grid;justify-items:center;align-content:space-between;gap:0;padding:3px 3px 6px;font-size:14px;line-height:1.1;min-height:78px}
+.tiles img{width:46px;height:46px}
+.tiles .yes{background:var(--ink);color:var(--deep)}
+.tiles .no{opacity:.45;text-decoration:line-through}
+.score{font-size:64px}
+.cards{display:grid;gap:14px;margin:14px 0 30px}
+.card{background:var(--deep);border-radius:16px;padding:14px;display:grid;gap:10px;align-content:start}
+.card header{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:center}
+.card img{width:64px;height:64px;background:var(--tile);border-radius:12px}
+.card p{margin:2px 0 0;font-size:15px;line-height:1.35}
+.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;font-size:15px}
+.keys button{padding:8px 4px}
+.mark{display:grid;grid-template-columns:1fr 1fr;gap:7px;font-size:15px;border-top:1px solid #6d2a2c;padding-top:10px}
+.mark button{background:none;box-shadow:inset 0 0 0 1.5px #a4524f}
+.mark button[aria-pressed=true]{background:var(--ink)}
+input,textarea{width:100%;background:#170306;border:1.5px solid #a4524f;border-radius:10px;padding:10px;font-size:16px}
+.mark input{grid-column:1/-1}
+.pairs{display:grid;gap:22px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+textarea{min-height:190px;margin:10px 0}
+.big{background:var(--hot);color:#1d0306;font-weight:600;padding:12px 22px}
+small{font-size:13.5px;line-height:1.45;color:var(--soft);display:block}
+[hidden]{display:none!important}
+@media(min-width:760px){
+ .test{grid-template-columns:230px 1fr;gap:34px}.left{grid-template-columns:1fr;justify-items:center;text-align:center;align-content:start;gap:12px}.left .two{width:100%}
+ .play{width:176px;height:176px;grid-row:auto;font-size:30px}.tiles button{min-height:104px;font-size:15px}.tiles img{width:62px;height:62px}
+ .tiles{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .cards{grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}.pairs{grid-template-columns:1fr 1fr;gap:40px}
+}
+@media(prefers-reduced-motion:reduce){.play svg{animation:none}.play i{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="band">
+ <h1>Which weapon was that?</h1>
+ <p>Press play, close your eyes and listen. Then tap the weapon you heard. All 18 weapons come once, in a random order. The goal is 16 of 18.</p>
+ <p><a href="#falls">New: hits, breaks and falls</a></p>
+ <p class="soft">New to these sounds? Play the weapons further down first. Listen on the iPhone's own speaker, at half volume or more.</p>
+ <div class="two" role="group" aria-label="What to hear">
+  <button id="mode-both" aria-pressed="true">Swing and hit</button>
+  <button id="mode-swing" aria-pressed="false">Swing only</button>
+ </div>
+ <div class="test" id="test">
+  <div class="left">
+   <button class="play" id="play"><i aria-hidden="true"><svg viewBox="0 0 400 200" preserveAspectRatio="none"><path fill="#ff3d3d" d="M0 12Q25 0 50 12T100 12T150 12T200 12T250 12T300 12T350 12T400 12V200H0Z"/><path fill="#c4161f" d="M0 30Q50 16 100 30T200 30T300 30T400 30V200H0Z"/></svg></i><b id="play-word">Play</b></button>
+   <p class="say" id="say" aria-live="polite">Sound 1 of 18</p>
+   <div class="two"><button id="again">Hear again</button><button id="restart">Start over</button></div>
+  </div>
+  <div id="answers" class="tiles"></div>
+  <div id="result" hidden></div>
+ </div>
+</section>
+
+<section class="band" id="falls">
+ <h2>Hits, breaks and falls</h2>
+ <p>New. Every material has its own sound now, and pieces sound different on each floor. Mark each card.</p>
+ <div class="cards" id="fall-cards"></div>
+</section>
+
+<section class="band" id="wood">
+ <h2>Axe and wood</h2>
+ <p>A chop that sticks and wood that breaks now sound different. The chops are recordings of a real axe in a real log. The breaks are built from pieces of real recordings.</p>
+ <div class="cards" id="wood-cards"></div>
+</section>
+
+<section class="band dark">
+ <h2>Closest pairs</h2>
+ <p class="soft">These are the most alike when a computer compares them. Play one, then the other. If you cannot tell which is which, mark one to change.</p>
+ <div class="pairs"><div><h3>Swings</h3><div id="near-swing"></div></div><div><h3>Hits</h3><div id="near-hit"></div></div></div>
+</section>
+
+<section class="band" id="list">
+ <h2>All 18 weapons</h2>
+ <p>Mark each one. Your marks stay on this phone.</p>
+ <p class="soft">Hits are on a wooden thing. In a break, the weapon plays under breaking glass at half volume. Cuts are through cloth.</p>
+ <div id="groups"></div>
+</section>
+
+<section class="band dark">
+ <h2>Send your answer</h2>
+ <p>Copy this and paste it in the chat.</p>
+ <textarea id="report" readonly aria-label="Your answer"></textarea>
+ <button class="big" id="copy">Copy my answer</button>
+ <p id="copied" aria-live="polite"></p>
+ <small>The weapon sounds are made by our own script. Item sounds: Impact Sounds by Kenney (CC0), and sound effects from the Oculus Audio Pack by Meta Platforms, Inc., used under CC BY 4.0 (creativecommons.org/licenses/by/4.0). Sounds were trimmed, layered and processed for this game.</small>
+</section>
+</main>
+<script>
+{
+const D = /*DATA*/null;
+const $ = id => document.getElementById(id);
+const RATED = [...D.falls, ...D.weapons, ...D.wood];    // what can be marked
+const weapon = Object.fromEntries(RATED.map(w => [w.id, w]));
+const BALLS = ['baseball_01', 'football'];
+const SWUNG = [['both', 'Swing and hit'], ['swing', 'Full swing'], ['tap', 'Tap swing'], ['hit', 'Hard hit'], ['soft', 'Light hit'], ['break', 'Break glass'], ['cut', 'Cut cloth']];
+const THROWN = [['both', 'Full throw'], ['tap', 'Soft throw'], ['swing', 'In the air'], ['hit', 'Landing'], ['break', 'Break glass'], ['roll', 'Roll']];
+const SPRAY = [['both', 'Spray'], ['empty', 'Running empty'], ['throw', 'Thrown'], ['hit', 'Landing'], ['break', 'Break glass']];
+
+// ---- sound: one <audio> element, because a phone's silent switch mutes web audio but not this
+const audio = new Audio();
+const urls = {}, last = {};
+let lit = null;
+const url = (key, i) => urls[key + i] ||= URL.createObjectURL(new Blob([Uint8Array.from(atob(D.sounds[key][i]), c => c.charCodeAt(0))], { type: 'audio/mpeg' }));
+function light(button) { lit?.classList.remove('on'); lit = button; lit?.classList.add('on'); }
+function pick(key) {                       // another take each time
+  const n = D.sounds[key].length;
+  let i = Math.floor(Math.random() * n);
+  if (n > 1 && i === last[key]) i = (i + 1) % n;
+  return last[key] = i;
+}
+function play(key, button, take = pick(key)) {
+  light(button);
+  audio.src = url(key, take);
+  audio.play().catch(e => { if (e.name !== 'AbortError') { light(null); $('say').textContent = 'The sound could not start. Tap again.'; } });
+  return take;
+}
+audio.onended = () => light(null);
+
+// ---- what is kept on this phone
+let kept = { marks: {}, notes: {}, tests: [] };
+try { kept = { ...kept, ...JSON.parse(localStorage.getItem('weapon-sounds') || '{}') }; } catch { }
+const keep = () => { try { localStorage.setItem('weapon-sounds', JSON.stringify(kept)); } catch { } report(); };
+
+// ---- the blind test
+let mode = 'both', order = [], round = 0, wrong = [], heard = null, state = 'ready'; // ready, asked, told, done
+const TOTAL = D.weapons.length;
+const shuffled = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+$('answers').innerHTML = D.weapons.map(w => `<button data-id="${w.id}"><img alt="" src="${w.pic}"><span>${w.name}</span></button>`).join('');
+const tiles = [...$('answers').children];
+
+function show() {
+  const word = { ready: 'Play', asked: 'Again', told: 'Next', done: 'New test' }[state];
+  $('play-word').textContent = word;
+  $('play').style.setProperty('--fill', 16 + 76 * (round + (state === 'told' ? 1 : 0)) / TOTAL + '%');
+  $('again').classList.toggle('gone', state !== 'told');   // keeps its place, so the pictures never move under a thumb
+  $('restart').classList.toggle('gone', state === 'done' || state === 'ready');
+  $('answers').hidden = state === 'done';
+  $('result').hidden = state !== 'done';
+  tiles.forEach(t => t.disabled = state !== 'asked');
+}
+function start() {
+  order = shuffled(D.weapons.map(w => w.id)); round = 0; wrong = []; heard = null; state = 'ready';
+  tiles.forEach(t => t.className = '');
+  $('say').textContent = `Sound 1 of ${TOTAL}`;
+  audio.pause(); light(null); show();
+}
+function ask() {
+  const id = order[round], model = id === 'balls' ? BALLS[Math.floor(Math.random() * 2)] : id;
+  tiles.forEach(t => t.className = '');
+  heard = { id, model, key: `${model}/${mode}` };
+  heard.take = play(heard.key, $('play'));
+  if (round === 0) $('test').scrollIntoView({ block: 'start' });
+  state = 'asked';
+  $('say').textContent = `Sound ${round + 1} of ${TOTAL}. Which weapon?`;
+  show();
+}
+$('play').onclick = () => {
+  if (state === 'done') start();
+  else if (state === 'asked') play(heard.key, $('play'), heard.take);
+  else {
+    if (state === 'told' && ++round === TOTAL) return finish();
+    ask();
+  }
+};
+$('again').onclick = () => play(heard.key, $('again'), heard.take);
+$('restart').onclick = start;
+$('answers').onclick = e => {
+  const t = e.target.closest('button');
+  if (!t || state !== 'asked') return;
+  const said = t.dataset.id, right = said === heard.id;
+  tiles.find(x => x.dataset.id === heard.id).className = 'yes';
+  if (!right) { t.className = 'no'; wrong.push([heard.id, said]); }
+  state = 'told';
+  $('say').textContent = right ? `Right, ${weapon[said].name}.` : `It was ${weapon[heard.id].name}. You said ${weapon[said].name}.`;
+  show();
+  if (round === TOTAL - 1) $('play-word').textContent = 'Result';
+};
+const hear = (model, key) => model === 'balls' ? `baseball_01/${key}` : `${model}/${key}`;
+function finish() {
+  state = 'done';
+  const right = TOTAL - wrong.length;
+  kept.tests.push({ mode, right, wrong });
+  keep();
+  $('say').textContent = right >= 16 ? 'Goal reached.' : `${16 - right} more to reach the goal.`;
+  $('result').innerHTML = `<div class="score">${right} of ${TOTAL}</div><p>${mode === 'both' ? 'Swing and hit' : 'Swing only'}</p>` +
+    (wrong.length ? '<h3>Mixed up</h3>' + wrong.map(p => `<div class="pair">${p.map((id, i) => `<button data-play="${hear(id, mode)}">${weapon[id].name}<small style="color:inherit">${i ? 'you said' : 'it was'}</small></button>`).join('')}</div>`).join('') : '<p>You named every one.</p>');
+  show();
+}
+for (const m of ['both', 'swing']) $('mode-' + m).onclick = () => {
+  mode = m;
+  for (const k of ['both', 'swing']) $('mode-' + k).setAttribute('aria-pressed', k === m);
+  start();
+};
+
+// ---- the closest pairs and all weapons
+for (const k of ['swing', 'hit']) $('near-' + k).innerHTML = D.near[k].map(([a, b]) => `<div class="pair">${[a, b].map(w => `<button data-play="${w}/${k}">${D.names[w]}</button>`).join('')}</div>`).join('');
+const keys = (id, set) => `<div class="keys">${set.filter(([k]) => D.sounds[`${id}/${k}`]).map(([k, n]) => `<button data-play="${id}/${k}">${n}</button>`).join('')}</div>`;
+const buttons = w => w.group === 'Spray' ? keys(w.id, SPRAY) : w.id === 'balls' ? BALLS.map(b => `<strong>${D.names[b]}</strong>${keys(b, THROWN)}`).join('') : keys(w.id, w.group === 'Throw' ? THROWN : SWUNG);
+const mark = w => `<div class="mark" data-id="${w.id}"><button data-mark="good">Good</button><button data-mark="change">Change it</button><input id="note-${w.id}" aria-label="What to change on ${w.name}" placeholder="What to change?" maxlength="200"></div>`;
+for (const part of ['fall', 'wood']) $(part + '-cards').innerHTML = D[part === 'fall' ? 'falls' : part].map(w => `<article class="card"><div><h3>${w.name}</h3><p class="soft">${w.about}</p></div>${keys(w.id, w.keys)}${mark(w)}</article>`).join('');
+$('groups').innerHTML = ['Smash', 'Cut', 'Throw', 'Spray'].map(g => `<h3>${g}</h3><div class="cards">${D.weapons.filter(w => w.group === g).map(w =>
+  `<article class="card"><header><img alt="" src="${w.pic}"><div><h3>${w.name}</h3><p class="soft">${w.about}</p></div></header>${buttons(w)}
+  ${mark(w)}</article>`).join('')}</div>`).join('');
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-play]');
+  if (b) play(b.dataset.play, b);
+});
+document.querySelectorAll('.mark').forEach(m => {
+  const id = m.dataset.id, [good, change, note] = m.children;
+  const draw = () => {
+    good.setAttribute('aria-pressed', kept.marks[id] === 'good');
+    change.setAttribute('aria-pressed', kept.marks[id] === 'change');
+    note.hidden = kept.marks[id] !== 'change';
+  };
+  note.value = kept.notes[id] || '';
+  for (const b of [good, change]) b.onclick = () => { kept.marks[id] = kept.marks[id] === b.dataset.mark ? '' : b.dataset.mark; draw(); keep(); };
+  note.oninput = () => { kept.notes[id] = note.value; keep(); };
+  draw();
+});
+
+// ---- the answer to send
+function report() {
+  const name = id => weapon[id].name, by = m => RATED.filter(w => kept.marks[w.id] === m);
+  const lines = ['Weapon sounds, my answer'];
+  if (!kept.tests.length) lines.push('Blind test: not done yet');
+  kept.tests.slice(-4).forEach(t => lines.push(`Blind test, ${t.mode === 'both' ? 'swing and hit' : 'swing only'}: ${t.right} of ${TOTAL}` + (t.wrong.length ? '. Mixed up: ' + t.wrong.map(([a, b]) => `${name(a)} (said ${name(b)})`).join(', ') : '')));
+  lines.push('Good: ' + (by('good').map(w => w.name).join(', ') || 'none marked'));
+  lines.push('Change: ' + (by('change').map(w => w.name + (kept.notes[w.id] ? ` (${kept.notes[w.id]})` : '')).join(', ') || 'none marked'));
+  $('report').value = lines.join('\n');
+}
+$('copy').onclick = async () => {
+  try { await navigator.clipboard.writeText($('report').value); $('copied').textContent = 'Copied.'; }
+  catch { $('report').focus(); $('report').select(); $('copied').textContent = 'Could not copy by itself. The text is selected: hold it and choose Copy.'; }
+};
+report();
+start();
+}
+</script>
+</body>
+</html>

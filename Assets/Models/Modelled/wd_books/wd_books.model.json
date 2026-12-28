@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "wd_books",
+  "displayName": "Encyclopedia Set",
+  "source": "modelled:wd_books",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Wood_Light",
+  "realMaterial": "Pine",
+  "massKg": 13.5,
+  "massRange": [
+    6,
+    13.5
+  ],
+  "boundsMin": {
+    "x": -0.3792680501937866,
+    "y": 0,
+    "z": -0.11332941055297852
+  },
+  "boundsMax": {
+    "x": 0.3792680501937866,
+    "y": 0.3368256092071533,
+    "z": 0.11332941055297852
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.167923,
+  "flutters": false,
+  "shell": [
+    "wd_books_Shell"
+  ],
+  "pieces": "wd_books_Fractured.fbx",
+  "graph": "wd_books.break.json",
+  "interior": "wood",
+  "anchor": "none",
+  "phoneTextureMax": 512,
+  "weapon": null,
+  "breaksAfterBlows": 5
+}

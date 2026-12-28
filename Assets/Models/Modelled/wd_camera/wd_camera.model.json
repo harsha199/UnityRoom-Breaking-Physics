@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "wd_camera",
+  "displayName": "Camera",
+  "source": "modelled:wd_camera",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Electronics",
+  "realMaterial": "Electronics",
+  "massKg": 1.2,
+  "massRange": [
+    0.53333,
+    1.2
+  ],
+  "boundsMin": {
+    "x": -0.19786179065704346,
+    "y": 0,
+    "z": -0.16131114959716797
+  },
+  "boundsMax": {
+    "x": 0.19786179065704346,
+    "y": 0.12056946754455566,
+    "z": 0.16131114959716797
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.071427,
+  "flutters": false,
+  "shell": [
+    "wd_camera_Shell_0",
+    "wd_camera_Shell_1",
+    "wd_camera_Shell_2",
+    "wd_camera_Shell_3"
+  ],
+  "pieces": "wd_camera_Fractured.fbx",
+  "graph": "wd_camera.break.json",
+  "interior": "electronics",
+  "anchor": "none",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

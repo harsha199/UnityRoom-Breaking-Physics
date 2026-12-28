@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "bowl",
+  "displayName": "Bowl",
+  "source": "modelled:bowl",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Ceramic",
+  "realMaterial": "Porcelain",
+  "massKg": 0.29575,
+  "massRange": [
+    0.2,
+    0.45
+  ],
+  "boundsMin": {
+    "x": -0.07499998807907104,
+    "y": 0,
+    "z": -0.07499998807907104
+  },
+  "boundsMax": {
+    "x": 0.07499998807907104,
+    "y": 0.06499999761581421,
+    "z": 0.07499998807907104
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.014,
+  "flutters": false,
+  "shell": [
+    "bowl_Shell"
+  ],
+  "pieces": "bowl_Fractured.fbx",
+  "graph": "bowl.break.json",
+  "interior": "porcelain",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

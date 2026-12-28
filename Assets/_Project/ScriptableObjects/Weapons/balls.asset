@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 357bdb8e8aea71c448cd88fc9ea1d087, type: 3}
+  m_Name: balls
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.WeaponDef
+  id: balls
+  displayName: Balls
+  kind: 2
+  group: 2
+  prefab: {fileID: 4875371809924204768, guid: 614dbc7914e6e6d4c9e658ce8210fcc1, type: 3}
+  variants:
+  - {fileID: 4875371809924204768, guid: 614dbc7914e6e6d4c9e658ce8210fcc1, type: 3}
+  - {fileID: 2674798117645773835, guid: 8fb2629f729d2db47a849e0702d6f0ab, type: 3}
+  thumbnail: {fileID: 2800000, guid: e60558067c791e9438363411c6490032, type: 3}
+  voice: {fileID: 11400000, guid: 889d2946ed2e0944384d13d3b0910879, type: 2}
+  variantVoices:
+  - {fileID: 11400000, guid: 889d2946ed2e0944384d13d3b0910879, type: 2}
+  - {fileID: 11400000, guid: 90d4b0f48a90b264f945b073c1d1ba2d, type: 2}
+  mass: 0.15803726
+  gripInertia: 0
+  grip: {x: 0, y: 0.03766332, z: 0}
+  sweetSpot: {x: 0, y: 0.03766332, z: 0}
+  gripKind: 10
+  gripMainLocal: {x: 0.068, y: 0.03766, z: -0.065}
+  gripOffLocal: {x: 0, y: 0, z: 0}
+  twoHanded: 0
+  power01: 0.27037293
+  speed01: 0.15
+  reach01: 1
+  blurb: A baseball or a football. Throw it, bounce it, and switch type with the
+    toggle.
+  credit: 'Baseball: polyhaven:baseball_01, CC0 (and its siblings)'

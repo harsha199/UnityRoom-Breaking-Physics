@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "classic_laptop",
+  "displayName": "Laptop",
+  "source": "polyhaven:classic_laptop",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Electronics",
+  "realMaterial": "Electronics",
+  "massKg": 3.3,
+  "massRange": [
+    1.46667,
+    3.3
+  ],
+  "boundsMin": {
+    "x": -0.32596704363822937,
+    "y": 0,
+    "z": -0.24297118186950684
+  },
+  "boundsMax": {
+    "x": 0.32596704363822937,
+    "y": 0.5427626371383667,
+    "z": 0.24297118186950684
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.311466,
+  "flutters": false,
+  "shell": [
+    "classic_laptop_Shell_0",
+    "classic_laptop_Shell_1",
+    "classic_laptop_Shell_2",
+    "classic_laptop_Shell_3",
+    "classic_laptop_Shell_4",
+    "classic_laptop_Shell_5"
+  ],
+  "pieces": "classic_laptop_Fractured.fbx",
+  "graph": "classic_laptop.break.json",
+  "interior": "electronics",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

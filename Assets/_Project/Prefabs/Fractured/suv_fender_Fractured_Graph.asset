@@ -1,0 +1,168 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84cf783cf2dc28d49a54a84c4b6a2282, type: 3}
+  m_Name: suv_fender_Fractured_Graph
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.BreakGraph
+  material: 10
+  pieces:
+  - name: suv_fender_piece_00
+    centroid: {x: 0.050097395, y: 0.16179088, z: 0.2840281}
+    volume: 0.0018994771
+    massFraction: 0.072478674
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_fender_piece_01
+    centroid: {x: 0.050192747, y: 0.12880069, z: 0.64210373}
+    volume: 0.0027657754
+    massFraction: 0.105534166
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_fender_piece_02
+    centroid: {x: 0.049856063, y: 0.14538339, z: -0.4815626}
+    volume: 0.0020360793
+    massFraction: 0.07769103
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_fender_piece_03
+    centroid: {x: 0.02514284, y: 0.06842737, z: 0.12891272}
+    volume: 0.004058833
+    massFraction: 0.15487358
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_fender_piece_04
+    centroid: {x: 0.030748827, y: 0.08797784, z: -0.065990046}
+    volume: 0.0027973165
+    massFraction: 0.10673769
+    chunk: 0
+    anchor: 1
+    material: 10
+    hasMaterial: 0
+  - name: suv_fender_piece_05
+    centroid: {x: 0.046279255, y: 0.11231102, z: -0.23147745}
+    volume: 0.002589285
+    massFraction: 0.09879979
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_fender_piece_06
+    centroid: {x: 0.032115236, y: 0.07980925, z: -0.64592564}
+    volume: 0.0034647407
+    massFraction: 0.13220471
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_fender_piece_07
+    centroid: {x: 0.023684347, y: 0.058146827, z: 0.42473367}
+    volume: 0.0036353217
+    massFraction: 0.1387136
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_fender_piece_08
+    centroid: {x: 0.0016378984, y: 0.032831073, z: -0.36225528}
+    volume: 0.002960564
+    massFraction: 0.11296676
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  bonds:
+  - a: 0
+    b: 1
+    area: 0.00061204133
+    centroid: {x: 0.0542462, y: 0.20668101, z: 0.4667811}
+    normal: {x: 0.039827276, y: 0.001134644, z: 0.99920595}
+    betweenChunks: 0
+  - a: 0
+    b: 3
+    area: 0.016027119
+    centroid: {x: 0.050059192, y: 0.13701826, z: 0.1870238}
+    normal: {x: 0.026808953, y: -0.79018986, z: -0.6122755}
+    betweenChunks: 0
+  - a: 0
+    b: 7
+    area: 0.015256355
+    centroid: {x: 0.049772035, y: 0.13239303, z: 0.37499475}
+    normal: {x: -0.062822156, y: -0.7951704, z: 0.603123}
+    betweenChunks: 0
+  - a: 1
+    b: 7
+    area: 0.014809045
+    centroid: {x: 0.04976629, y: 0.11430461, z: 0.5359845}
+    normal: {x: -0.09819719, y: -0.61482126, z: -0.78252935}
+    betweenChunks: 0
+  - a: 2
+    b: 5
+    area: 0.005355978
+    centroid: {x: 0.05270645, y: 0.17078702, z: -0.35810015}
+    normal: {x: 0.119014844, y: -0.14648281, z: 0.98202765}
+    betweenChunks: 0
+  - a: 2
+    b: 6
+    area: 0.016074803
+    centroid: {x: 0.04702964, y: 0.115157545, z: -0.5654226}
+    normal: {x: 0.20700458, y: -0.56595856, z: -0.79802257}
+    betweenChunks: 0
+  - a: 2
+    b: 8
+    area: 0.013234631
+    centroid: {x: 0.04302508, y: 0.076507546, z: -0.4402174}
+    normal: {x: -0.32564664, y: -0.7529489, z: 0.57185864}
+    betweenChunks: 0
+  - a: 3
+    b: 4
+    area: 0.01845563
+    centroid: {x: 0.02960236, y: 0.08566231, z: 0.0100855315}
+    normal: {x: 0.04485927, y: -0.018624399, z: -0.9988197}
+    betweenChunks: 0
+  - a: 3
+    b: 7
+    area: 0.008632746
+    centroid: {x: 0.0062439595, y: 0.027071409, z: 0.28010675}
+    normal: {x: -0.07326411, y: 0.008080516, z: 0.9972798}
+    betweenChunks: 0
+  - a: 4
+    b: 5
+    area: 0.018152434
+    centroid: {x: 0.03157433, y: 0.087150805, z: -0.14200449}
+    normal: {x: -0.00433701, y: -0.088284515, z: -0.9960859}
+    betweenChunks: 1
+  - a: 4
+    b: 8
+    area: 0.0003405518
+    centroid: {x: -0.07257577, y: 0.008853334, z: -0.1346114}
+    normal: {x: -0.00433701, y: -0.088284515, z: -0.9960859}
+    betweenChunks: 1
+  - a: 5
+    b: 8
+    area: 0.02176673
+    centroid: {x: 0.022854475, y: 0.052770678, z: -0.2555153}
+    normal: {x: -0.4992279, y: -0.635336, z: -0.5891686}
+    betweenChunks: 0
+  - a: 6
+    b: 8
+    area: 0.0061317044
+    centroid: {x: -0.010347388, y: 0.017951364, z: -0.5279652}
+    normal: {x: -0.36492893, y: -0.19659926, z: 0.9100415}
+    betweenChunks: 0
+  size: {x: 0.16600001, y: 0.21200001, z: 1.52}

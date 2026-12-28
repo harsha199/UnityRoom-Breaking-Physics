@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "side_plate",
+  "displayName": "Side Plate",
+  "source": "modelled:side_plate",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Ceramic",
+  "realMaterial": "Porcelain",
+  "massKg": 0.33373,
+  "massRange": [
+    0.23333,
+    0.525
+  ],
+  "boundsMin": {
+    "x": -0.1000000536441803,
+    "y": 0,
+    "z": -0.10000009834766388
+  },
+  "boundsMax": {
+    "x": 0.1000000536441803,
+    "y": 0.027000000700354576,
+    "z": 0.10000009834766388
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.016933,
+  "flutters": false,
+  "shell": [
+    "side_plate_Shell"
+  ],
+  "pieces": "side_plate_Fractured.fbx",
+  "graph": "side_plate.break.json",
+  "interior": "porcelain",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

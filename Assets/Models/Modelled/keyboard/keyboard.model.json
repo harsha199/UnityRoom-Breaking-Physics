@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "keyboard",
+  "displayName": "Keyboard",
+  "source": "modelled:keyboard",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Electronics",
+  "realMaterial": "Electronics",
+  "massKg": 1.35,
+  "massRange": [
+    0.6,
+    1.35
+  ],
+  "boundsMin": {
+    "x": -0.2199999988079071,
+    "y": 0,
+    "z": -0.06499999761581421
+  },
+  "boundsMax": {
+    "x": 0.2199999988079071,
+    "y": 0.0297769233584404,
+    "z": 0.06499999761581421
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.024724,
+  "flutters": false,
+  "shell": [
+    "keyboard_Shell"
+  ],
+  "pieces": "keyboard_Fractured.fbx",
+  "graph": "keyboard.break.json",
+  "interior": "plastic",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

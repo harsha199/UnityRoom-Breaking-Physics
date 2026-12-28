@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "wine_bottle_c",
+  "displayName": "Wine Bottle",
+  "source": "polyhaven:wine_bottles_01",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Glass",
+  "realMaterial": "Glass",
+  "massKg": 0.75,
+  "massRange": [
+    0.33333,
+    0.75
+  ],
+  "boundsMin": {
+    "x": -0.03999492526054382,
+    "y": 0,
+    "z": -0.03999493271112442
+  },
+  "boundsMax": {
+    "x": 0.03999492526054382,
+    "y": 0.3060324788093567,
+    "z": 0.03999493271112442
+  },
+  "bodyClass": "Default",
+  "rolls": true,
+  "rollRadius": 0.03999,
+  "dragCd": 1.05,
+  "dragArea": 0.018452,
+  "flutters": false,
+  "shell": [
+    "wine_bottle_c_Shell_0",
+    "wine_bottle_c_Shell_1",
+    "wine_bottle_c_Shell_2",
+    "wine_bottle_c_Shell_3",
+    "wine_bottle_c_Shell_4"
+  ],
+  "pieces": "wine_bottle_c_Fractured.fbx",
+  "graph": "wine_bottle_c.break.json",
+  "interior": "glass",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

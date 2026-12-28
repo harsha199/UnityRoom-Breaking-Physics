@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "wd_shield",
+  "displayName": "Kite Shield",
+  "source": "modelled:wd_shield",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Wood_Heavy",
+  "realMaterial": "Oak",
+  "massKg": 7.2999,
+  "massRange": [
+    4,
+    9
+  ],
+  "boundsMin": {
+    "x": -0.055132389068603516,
+    "y": 0,
+    "z": -0.22274255752563477
+  },
+  "boundsMax": {
+    "x": 0.055132389068603516,
+    "y": 1.1430128812789917,
+    "z": 0.22274255752563477
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.228117,
+  "flutters": false,
+  "shell": [
+    "wd_shield_Shell_0",
+    "wd_shield_Shell_1",
+    "wd_shield_Shell_2",
+    "wd_shield_Shell_3"
+  ],
+  "pieces": "wd_shield_Fractured.fbx",
+  "graph": "wd_shield.break.json",
+  "interior": "wood",
+  "anchor": "wall",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

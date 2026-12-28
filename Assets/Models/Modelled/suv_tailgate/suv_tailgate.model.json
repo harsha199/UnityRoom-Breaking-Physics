@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "suv_tailgate",
+  "displayName": "SUV Tailgate",
+  "source": "modelled:suv_tailgate",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Sheet_Metal",
+  "realMaterial": "Steel",
+  "massKg": 33,
+  "massRange": [
+    14.66667,
+    33
+  ],
+  "boundsMin": {
+    "x": -0.9300000071525574,
+    "y": 0,
+    "z": -0.02799999713897705
+  },
+  "boundsMax": {
+    "x": 0.9300000071525574,
+    "y": 0.40000003576278687,
+    "z": 0.02799999713897705
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.290187,
+  "flutters": false,
+  "shell": [
+    "suv_tailgate_Shell"
+  ],
+  "pieces": "suv_tailgate_Fractured.fbx",
+  "graph": "suv_tailgate.break.json",
+  "interior": "metal",
+  "anchor": "car",
+  "phoneTextureMax": 512,
+  "weapon": null,
+  "strength": 0.4
+}

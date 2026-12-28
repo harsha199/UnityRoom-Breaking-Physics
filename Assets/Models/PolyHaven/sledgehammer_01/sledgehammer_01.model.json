@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "sledgehammer_01",
+  "displayName": "Sledgehammer",
+  "source": "polyhaven:sledgehammer_01",
+  "licence": "CC0",
+  "kind": "weapon",
+  "material": "Metal",
+  "realMaterial": "Steel",
+  "massKg": 5.13,
+  "massRange": [
+    3.94737,
+    5.13
+  ],
+  "boundsMin": {
+    "x": -0.0456206277012825,
+    "y": 0,
+    "z": -0.10438165813684464
+  },
+  "boundsMax": {
+    "x": 0.0456206277012825,
+    "y": 1.0056211948394775,
+    "z": 0.10438165813684464
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.106913,
+  "flutters": false,
+  "shell": [
+    "sledgehammer_01_Shell_0",
+    "sledgehammer_01_Shell_1",
+    "sledgehammer_01_Shell_2",
+    "sledgehammer_01_Shell_3"
+  ],
+  "pieces": null,
+  "graph": null,
+  "interior": null,
+  "anchor": "none",
+  "phoneTextureMax": 2048,
+  "weapon": {
+    "group": "blunt",
+    "kind": "blunt, heavy",
+    "grip": {
+      "x": 0.00046352134086191654,
+      "y": 0.09000000357627869,
+      "z": 0.00024131406098604202
+    },
+    "sweetSpot": {
+      "x": 0.0000000004656612873077393,
+      "y": 0.9612471461296082,
+      "z": 0.0000000011641532182693481
+    },
+    "edgeFrom": null,
+    "edgeTo": null,
+    "edgeDirection": null,
+    "thumbnail": "sledgehammer_01_thumb.png"
+  },
+  "massParts": [
+    {
+      "name": "sledgehammer_01_Mass_head",
+      "material": "Steel",
+      "boundsMin": {
+        "x": -0.0456206277012825,
+        "y": 0.9176293611526489,
+        "z": -0.10438165813684464
+      },
+      "boundsMax": {
+        "x": 0.0456206277012825,
+        "y": 1.0056211948394775,
+        "z": 0.10438165813684464
+      }
+    },
+    {
+      "name": "sledgehammer_01_Mass_handle",
+      "material": "Oak",
+      "boundsMin": {
+        "x": -0.044988248497247696,
+        "y": 0.9151178002357483,
+        "z": -0.10059112310409546
+      },
+      "boundsMax": {
+        "x": 0.044988248497247696,
+        "y": 0.9176293611526489,
+        "z": 0.10059112310409546
+      }
+    }
+  ]
+}

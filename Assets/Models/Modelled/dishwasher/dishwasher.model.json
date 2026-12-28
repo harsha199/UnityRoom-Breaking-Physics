@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "dishwasher",
+  "displayName": "Dishwasher",
+  "source": "modelled:dishwasher",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Metal",
+  "realMaterial": "Steel",
+  "massKg": 51,
+  "massRange": [
+    22.66667,
+    51
+  ],
+  "boundsMin": {
+    "x": -0.30000001192092896,
+    "y": 0,
+    "z": -0.28850001096725464
+  },
+  "boundsMax": {
+    "x": 0.30000001192092896,
+    "y": 0.8500000238418579,
+    "z": 0.28850001096725464
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.448883,
+  "flutters": false,
+  "shell": [
+    "dishwasher_Shell_0",
+    "dishwasher_Shell_1",
+    "dishwasher_Shell_2",
+    "dishwasher_Shell_3",
+    "dishwasher_Shell_4",
+    "dishwasher_Shell_5"
+  ],
+  "pieces": "dishwasher_Fractured.fbx",
+  "graph": "dishwasher.break.json",
+  "interior": "metal",
+  "anchor": "none",
+  "phoneTextureMax": 2048,
+  "weapon": null
+}

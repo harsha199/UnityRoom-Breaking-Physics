@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "stationery_supplies_pen_red",
+  "displayName": "Red Pen",
+  "source": "polyhaven:stationery_supplies",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Plastic",
+  "realMaterial": "ABS",
+  "massKg": 0.00667,
+  "massRange": [
+    0.00667,
+    0.015
+  ],
+  "boundsMin": {
+    "x": -0.07034839689731598,
+    "y": 0,
+    "z": -0.00392314326018095
+  },
+  "boundsMax": {
+    "x": 0.07034839689731598,
+    "y": 0.00784628838300705,
+    "z": 0.00392314326018095
+  },
+  "bodyClass": "SmallDebris",
+  "rolls": true,
+  "rollRadius": 0.00392,
+  "dragCd": 1.05,
+  "dragArea": 0.000756,
+  "flutters": false,
+  "shell": [
+    "stationery_supplies_pen_red_Shell"
+  ],
+  "pieces": "stationery_supplies_pen_red_Fractured.fbx",
+  "graph": "stationery_supplies_pen_red.break.json",
+  "interior": "plastic",
+  "anchor": "none",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

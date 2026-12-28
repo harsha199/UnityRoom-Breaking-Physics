@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "electric_stove",
+  "displayName": "Electric Stove",
+  "source": "polyhaven:electric_stove",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Electronics",
+  "realMaterial": "Electronics",
+  "massKg": 52.5,
+  "massRange": [
+    23.33333,
+    52.5
+  ],
+  "boundsMin": {
+    "x": -0.2512974143028259,
+    "y": 0,
+    "z": -0.3238106071949005
+  },
+  "boundsMax": {
+    "x": 0.2512974143028259,
+    "y": 0.8586971759796143,
+    "z": 0.3238106071949005
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.437726,
+  "flutters": false,
+  "shell": [
+    "electric_stove_Shell"
+  ],
+  "pieces": "electric_stove_Fractured.fbx",
+  "graph": "electric_stove.break.json",
+  "interior": "electronics",
+  "anchor": "none",
+  "phoneTextureMax": 2048,
+  "weapon": null
+}

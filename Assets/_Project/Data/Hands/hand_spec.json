@@ -1,0 +1,500 @@
+{
+ "version": 1,
+ "handedness": "right",
+ "frame": "unity: wrist at origin, fingers +Z, back of hand +Y, thumb -X",
+ "bones": [
+  {
+   "name": "forearm",
+   "parent": null,
+   "head": [
+    0,
+    0,
+    -0.19
+   ],
+   "tail": [
+    0,
+    0,
+    0
+   ],
+   "flexAxis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spreadAxis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.03,
+   "flexMin": 0.0,
+   "flexMax": 0.0,
+   "spreadMin": 0.0,
+   "spreadMax": 0.0
+  },
+  {
+   "name": "wrist",
+   "parent": "forearm",
+   "head": [
+    0,
+    0,
+    0
+   ],
+   "tail": [
+    0,
+    0,
+    0.012
+   ],
+   "flexAxis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spreadAxis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.032,
+   "flexMin": -60.0,
+   "flexMax": 60.0,
+   "spreadMin": -20.0,
+   "spreadMax": 20.0
+  },
+  {
+   "name": "palm",
+   "parent": "wrist",
+   "head": [
+    0,
+    0,
+    0.012
+   ],
+   "tail": [
+    0,
+    0,
+    0.09
+   ],
+   "flexAxis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spreadAxis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.04,
+   "flexMin": 0.0,
+   "flexMax": 0.0,
+   "spreadMin": 0.0,
+   "spreadMax": 0.0
+  },
+  {
+   "name": "index_1",
+   "parent": "palm",
+   "head": [
+    -0.0285,
+    0.0,
+    0.092
+   ],
+   "tail": [
+    -0.0285,
+    0.0,
+    0.132
+   ],
+   "flexAxis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spreadAxis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.01,
+   "flexMin": 0.0,
+   "flexMax": 90.0,
+   "spreadMin": -20.0,
+   "spreadMax": 20.0
+  },
+  {
+   "name": "index_2",
+   "parent": "index_1",
+   "head": [
+    -0.0285,
+    0.0,
+    0.132
+   ],
+   "tail": [
+    -0.0285,
+    0.0,
+    0.156
+   ],
+   "flexAxis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spreadAxis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.0085,
+   "flexMin": 0.0,
+   "flexMax": 100.0,
+   "spreadMin": 0.0,
+   "spreadMax": 0.0
+  },
+  {
+   "name": "index_3",
+   "parent": "index_2",
+   "head": [
+    -0.0285,
+    0.0,
+    0.156
+   ],
+   "tail": [
+    -0.0285,
+    0.0,
+    0.176
+   ],
+   "flexAxis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spreadAxis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.006999999999999999,
+   "flexMin": 0.0,
+   "flexMax": 80.0,
+   "spreadMin": 0.0,
+   "spreadMax": 0.0
+  },
+  {
+   "name": "middle_1",
+   "parent": "palm",
+   "head": [
+    -0.0095,
+    0.0,
+    0.095
+   ],
+   "tail": [
+    -0.0095,
+    0.0,
+    0.139
+   ],
+   "flexAxis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spreadAxis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.0105,
+   "flexMin": 0.0,
+   "flexMax": 90.0,
+   "spreadMin": -20.0,
+   "spreadMax": 20.0
+  },
+  {
+   "name": "middle_2",
+   "parent": "middle_1",
+   "head": [
+    -0.0095,
+    0.0,
+    0.139
+   ],
+   "tail": [
+    -0.0095,
+    0.0,
+    0.166
+   ],
+   "flexAxis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spreadAxis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.008925,
+   "flexMin": 0.0,
+   "flexMax": 100.0,
+   "spreadMin": 0.0,
+   "spreadMax": 0.0
+  },
+  {
+   "name": "middle_3",
+   "parent": "middle_2",
+   "head": [
+    -0.0095,
+    0.0,
+    0.166
+   ],
+   "tail": [
+    -0.0095,
+    0.0,
+    0.187
+   ],
+   "flexAxis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spreadAxis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.00735,
+   "flexMin": 0.0,
+   "flexMax": 80.0,
+   "spreadMin": 0.0,
+   "spreadMax": 0.0
+  },
+  {
+   "name": "ring_1",
+   "parent": "palm",
+   "head": [
+    0.0095,
+    0.0,
+    0.089
+   ],
+   "tail": [
+    0.0095,
+    0.0,
+    0.13
+   ],
+   "flexAxis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spreadAxis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.0097,
+   "flexMin": 0.0,
+   "flexMax": 90.0,
+   "spreadMin": -20.0,
+   "spreadMax": 20.0
+  },
+  {
+   "name": "ring_2",
+   "parent": "ring_1",
+   "head": [
+    0.0095,
+    0.0,
+    0.13
+   ],
+   "tail": [
+    0.0095,
+    0.0,
+    0.155
+   ],
+   "flexAxis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spreadAxis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.008245,
+   "flexMin": 0.0,
+   "flexMax": 100.0,
+   "spreadMin": 0.0,
+   "spreadMax": 0.0
+  },
+  {
+   "name": "ring_3",
+   "parent": "ring_2",
+   "head": [
+    0.0095,
+    0.0,
+    0.155
+   ],
+   "tail": [
+    0.0095,
+    0.0,
+    0.175
+   ],
+   "flexAxis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spreadAxis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.00679,
+   "flexMin": 0.0,
+   "flexMax": 80.0,
+   "spreadMin": 0.0,
+   "spreadMax": 0.0
+  },
+  {
+   "name": "pinky_1",
+   "parent": "palm",
+   "head": [
+    0.0275,
+    0.0,
+    0.079
+   ],
+   "tail": [
+    0.0275,
+    0.0,
+    0.111
+   ],
+   "flexAxis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spreadAxis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.0083,
+   "flexMin": 0.0,
+   "flexMax": 90.0,
+   "spreadMin": -20.0,
+   "spreadMax": 20.0
+  },
+  {
+   "name": "pinky_2",
+   "parent": "pinky_1",
+   "head": [
+    0.0275,
+    0.0,
+    0.111
+   ],
+   "tail": [
+    0.0275,
+    0.0,
+    0.13
+   ],
+   "flexAxis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spreadAxis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.007055,
+   "flexMin": 0.0,
+   "flexMax": 100.0,
+   "spreadMin": 0.0,
+   "spreadMax": 0.0
+  },
+  {
+   "name": "pinky_3",
+   "parent": "pinky_2",
+   "head": [
+    0.0275,
+    0.0,
+    0.13
+   ],
+   "tail": [
+    0.0275,
+    0.0,
+    0.148
+   ],
+   "flexAxis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "spreadAxis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.00581,
+   "flexMin": 0.0,
+   "flexMax": 80.0,
+   "spreadMin": 0.0,
+   "spreadMax": 0.0
+  },
+  {
+   "name": "thumb_1",
+   "parent": "palm",
+   "head": [
+    -0.022,
+    -0.006,
+    0.02
+   ],
+   "tail": [
+    -0.05063725265844371,
+    -0.013810159815939194,
+    0.06269554032713426
+   ],
+   "flexAxis": [
+    0.6718758683112273,
+    0.5039069012334204,
+    0.5428265399465709
+   ],
+   "spreadAxis": [
+    0.4952719125393997,
+    -0.8505993077782518,
+    0.17659714113406347
+   ],
+   "radius": 0.009000000000000001,
+   "flexMin": 0.0,
+   "flexMax": 60.0,
+   "spreadMin": -20.0,
+   "spreadMax": 20.0
+  },
+  {
+   "name": "thumb_2",
+   "parent": "thumb_1",
+   "head": [
+    -0.05063725265844371,
+    -0.013810159815939194,
+    0.06269554032713426
+   ],
+   "tail": [
+    -0.07486877413866531,
+    -0.020418756583272357,
+    0.09882253598855555
+   ],
+   "flexAxis": [
+    0.6718758683112273,
+    0.5039069012334204,
+    0.5428265399465709
+   ],
+   "spreadAxis": [
+    0.4952719125393997,
+    -0.8505993077782518,
+    0.17659714113406347
+   ],
+   "radius": 0.007500000000000001,
+   "flexMin": 0.0,
+   "flexMax": 80.0,
+   "spreadMin": 0.0,
+   "spreadMax": 0.0
+  }
+ ]
+}

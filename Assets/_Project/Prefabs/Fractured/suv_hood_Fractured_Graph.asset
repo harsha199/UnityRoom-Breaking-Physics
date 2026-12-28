@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84cf783cf2dc28d49a54a84c4b6a2282, type: 3}
+  m_Name: suv_hood_Fractured_Graph
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.BreakGraph
+  material: 10
+  pieces:
+  - name: suv_hood_piece_00
+    centroid: {x: 0.6708686, y: 0.03297451, z: -0.1562714}
+    volume: 0.03762575
+    massFraction: 0.2133147
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_hood_piece_01
+    centroid: {x: 0.22178371, y: 0.03298566, z: 0.42909944}
+    volume: 0.04476698
+    massFraction: 0.25380108
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_hood_piece_02
+    centroid: {x: -0.06374424, y: 0.033046484, z: -0.4614473}
+    volume: 0.038504798
+    massFraction: 0.21829838
+    chunk: 0
+    anchor: 1
+    material: 10
+    hasMaterial: 0
+  - name: suv_hood_piece_03
+    centroid: {x: -0.5896351, y: 0.03299657, z: 0.08002437}
+    volume: 0.055488568
+    massFraction: 0.31458583
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  bonds:
+  - a: 0
+    b: 1
+    area: 0.062456757
+    centroid: {x: 0.5800501, y: 0.032979723, z: 0.26146775}
+    normal: {x: -0.681298, y: 0.003950263, z: 0.7319955}
+    betweenChunks: 0
+  - a: 0
+    b: 2
+    area: 0.04893986
+    centroid: {x: 0.4012221, y: 0.03302212, z: -0.39128026}
+    normal: {x: -0.89070123, y: 0.049268562, z: -0.45191136}
+    betweenChunks: 0
+  - a: 1
+    b: 2
+    area: 0.015734015
+    centroid: {x: 0.11610543, y: 0.033056978, z: -0.04126302}
+    normal: {x: -0.16517268, y: 0.03736503, z: -0.9855566}
+    betweenChunks: 0
+  - a: 1
+    b: 3
+    area: 0.058612313
+    centroid: {x: -0.24447586, y: 0.03298432, z: 0.3499475}
+    normal: {x: -0.83656895, y: 0.024448449, z: -0.5473159}
+    betweenChunks: 0
+  - a: 2
+    b: 3
+    area: 0.07497963
+    centroid: {x: -0.44870156, y: 0.033016615, z: -0.37150145}
+    normal: {x: -0.61596847, y: -0.026136454, z: 0.7873371}
+    betweenChunks: 0
+  size: {x: 1.86, y: 0.065999985, z: 1.45}

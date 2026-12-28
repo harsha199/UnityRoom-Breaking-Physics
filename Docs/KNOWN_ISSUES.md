@@ -1,0 +1,25 @@
+# Known issues (not major: they wait)
+
+- Third person: the weapon leaves her hands on far, high targets (bat up to 36 cm, knife up to 76 cm).
+- The shirt hem looks jagged when walking sideways.
+- Hair bunches up when walking backwards.
+- Rolled sleeves do not swing.
+- The phone, a microwave piece and a mirror piece list materials in a different order from their models.
+- The armchair and desk chair do not move when hit.
+- Sandbox check AE06 (old hands' materials) fails when she is in every room.
+- Winged Unicorn: its legs and wings follow the gears by a sum; there are no push rods to see.
+- Winged Unicorn: it walks without a sound.
+- Winged Unicorn: shoved hard behind the ladder, or with the ladder fallen on it, it can stay there until Reset.
+- Pushed, some heavy things probably slide without turning: their inertia leans 15 degrees or more, and the upright lock follows it (armchair, desk chair, sofa, cat, ladder, four old televisions, car wheel and side panels).
+- Grandfather Clock: the first blow often knocks only one piece off, and its two weights hang still while it runs.
+- A light tap on the music box can knock one tiny piece off, at about one place in four.
+- The unicorn comes fully apart at the third sledgehammer blow, not the fourth.
+- The grandfather clock's glass has a slight yellow tint; hands and pendulum have little contrast.
+- Wooden Room, door view, High on PC: 1.37 million triangles and 651 draw calls; CLAUDE.md asks for 600,000 triangles. iPhone not checked.
+- Library ladder: after it breaks, one side rail with its steps can stay standing (seen on PC, 5ae3f81).
+- A book row on a shelf can survive a dozen blows, only chipping and paying nothing (PC, 84ff3cb); the same row on a bare floor shatters in the sandbox after 6 blows at 25 N·s. Fixed by a 5-blow rule (owner); passed on PC (ee24abc).
+- Light bake warns: 'arch_brass' has no usable lightmap UVs (zero area).
+- Broken books show wood inside, not paper pages (PC, ee24abc). Pieces mostly stay on the shelf.
+- Low bookshelf: the window sill above it stops many swings; stand back and aim low (PC, 1a42b24).
+- Low bookshelf: sometimes it breaks on the 2nd blow, sometimes only chips and takes 5 more (PC, 1a42b24).
+- The wide rail behind the cat has grain across its length (0.1.3, PC).

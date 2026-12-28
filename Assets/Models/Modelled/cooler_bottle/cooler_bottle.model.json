@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "cooler_bottle",
+  "displayName": "Cooler Bottle (19 L)",
+  "source": "modelled:cooler_bottle",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Polycarbonate",
+  "realMaterial": "Polycarbonate",
+  "massKg": 20,
+  "massRange": [
+    19.6,
+    20.4
+  ],
+  "boundsMin": {
+    "x": -0.13499999046325684,
+    "y": 0,
+    "z": -0.13499996066093445
+  },
+  "boundsMax": {
+    "x": 0.13499999046325684,
+    "y": 0.49000000953674316,
+    "z": 0.13499996066093445
+  },
+  "bodyClass": "Default",
+  "rolls": true,
+  "rollRadius": 0.135,
+  "dragCd": 1.05,
+  "dragArea": 0.1125,
+  "flutters": false,
+  "shell": [
+    "cooler_bottle_Shell"
+  ],
+  "pieces": "cooler_bottle_Fractured.fbx",
+  "graph": "cooler_bottle.break.json",
+  "interior": "polycarbonate",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "metal_trash_can",
+  "displayName": "Trash Can",
+  "source": "polyhaven:metal_trash_can",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Metal",
+  "realMaterial": "Steel",
+  "massKg": 9,
+  "massRange": [
+    4,
+    9
+  ],
+  "boundsMin": {
+    "x": -0.3255247175693512,
+    "y": 0,
+    "z": -0.2761845588684082
+  },
+  "boundsMax": {
+    "x": 0.3255247175693512,
+    "y": 0.9061599373817444,
+    "z": 0.2761845588684082
+  },
+  "bodyClass": "Default",
+  "rolls": true,
+  "rollRadius": 0.30085,
+  "dragCd": 1.05,
+  "dragArea": 0.48337,
+  "flutters": false,
+  "shell": [
+    "metal_trash_can_Shell_0",
+    "metal_trash_can_Shell_1",
+    "metal_trash_can_Shell_2",
+    "metal_trash_can_Shell_3",
+    "metal_trash_can_Shell_4"
+  ],
+  "pieces": "metal_trash_can_Fractured.fbx",
+  "graph": "metal_trash_can.break.json",
+  "interior": "metal",
+  "anchor": "none",
+  "phoneTextureMax": 2048,
+  "weapon": null
+}

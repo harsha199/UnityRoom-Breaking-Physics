@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "wd_chandelier",
+  "displayName": "Chandelier",
+  "source": "modelled:wd_chandelier",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Metal",
+  "realMaterial": "Steel",
+  "massKg": 13.5,
+  "massRange": [
+    6,
+    13.5
+  ],
+  "boundsMin": {
+    "x": -0.5113688111305237,
+    "y": 0,
+    "z": -0.5561513900756836
+  },
+  "boundsMax": {
+    "x": 0.5113688111305237,
+    "y": 1.1506931781768799,
+    "z": 0.5561513900756836
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 1.198123,
+  "flutters": false,
+  "shell": [
+    "wd_chandelier_Shell_0",
+    "wd_chandelier_Shell_1",
+    "wd_chandelier_Shell_2",
+    "wd_chandelier_Shell_3",
+    "wd_chandelier_Shell_4"
+  ],
+  "pieces": "wd_chandelier_Fractured.fbx",
+  "graph": "wd_chandelier.break.json",
+  "interior": "metal",
+  "anchor": "ceiling",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

@@ -1,0 +1,1912 @@
+{
+ "version": 1,
+ "room": {
+  "size": {
+   "x": 14,
+   "y": 3,
+   "z": 10
+  }
+ },
+ "start": {
+  "position": {
+   "x": 0,
+   "y": 0,
+   "z": -3.5
+  },
+  "yaw": 0
+ },
+ "zones": [
+  {
+   "name": "Kitchen",
+   "min": {
+    "x": -7,
+    "z": 2
+   },
+   "max": {
+    "x": -3.5,
+    "z": 5
+   }
+  },
+  {
+   "name": "Dining",
+   "min": {
+    "x": -7,
+    "z": -1
+   },
+   "max": {
+    "x": -4.5,
+    "z": 2
+   }
+  },
+  {
+   "name": "Bedroom",
+   "min": {
+    "x": -7,
+    "z": -5
+   },
+   "max": {
+    "x": -3.5,
+    "z": -1.5
+   }
+  },
+  {
+   "name": "Party table",
+   "min": {
+    "x": -1.5,
+    "z": 2.5
+   },
+   "max": {
+    "x": 1.5,
+    "z": 4.5
+   }
+  },
+  {
+   "name": "Office",
+   "min": {
+    "x": 3.5,
+    "z": 2
+   },
+   "max": {
+    "x": 7,
+    "z": 5
+   }
+  },
+  {
+   "name": "Gallery",
+   "min": {
+    "x": 4.0,
+    "z": -1.5
+   },
+   "max": {
+    "x": 7,
+    "z": 2
+   }
+  },
+  {
+   "name": "Living",
+   "min": {
+    "x": 3.5,
+    "z": -5
+   },
+   "max": {
+    "x": 7,
+    "z": -1.5
+   }
+  },
+  {
+   "name": "Rack area",
+   "min": {
+    "x": -3,
+    "z": -5
+   },
+   "max": {
+    "x": 3,
+    "z": -3
+   }
+  },
+  {
+   "name": "Middle",
+   "min": {
+    "x": -3,
+    "z": -1.5
+   },
+   "max": {
+    "x": 3,
+    "z": 2.3
+   }
+  },
+  {
+   "name": "Garage",
+   "min": {
+    "x": 7.2,
+    "z": -3.2
+   },
+   "max": {
+    "x": 13.2,
+    "z": 3.2
+   }
+  }
+ ],
+ "shelves": [
+  {
+   "item": "kitchen_shelves",
+   "tops": [
+    0.018,
+    0.538,
+    1.058,
+    1.6
+   ]
+  },
+  {
+   "item": "dishwasher",
+   "tops": [
+    0.2265,
+    0.5065
+   ]
+  },
+  {
+   "item": "GothicBed_01",
+   "tops": [
+    0.43
+   ]
+  }
+ ],
+ "items": [
+  {
+   "item": "kitchen_counter",
+   "zone": "Kitchen",
+   "position": {
+    "x": -5.9,
+    "y": 0,
+    "z": 4.7
+   },
+   "yaw": 180,
+   "stand": "floor"
+  },
+  {
+   "item": "dishwasher",
+   "zone": "Kitchen",
+   "position": {
+    "x": -4.6,
+    "y": 0,
+    "z": 4.7
+   },
+   "yaw": 180,
+   "stand": "floor"
+  },
+  {
+   "item": "dishwasher_door",
+   "zone": "Kitchen",
+   "position": {
+    "x": -4.6,
+    "y": 0.1,
+    "z": 4.427
+   },
+   "yaw": 180,
+   "stand": "fixed"
+  },
+  {
+   "item": "dinner_plate",
+   "zone": "Kitchen",
+   "position": {
+    "x": -4.72,
+    "y": 0,
+    "z": 4.7
+   },
+   "yaw": 0,
+   "stand": "on:dishwasher#0",
+   "count": 3,
+   "stack": "pile"
+  },
+  {
+   "item": "wine_glass",
+   "zone": "Kitchen",
+   "position": {
+    "x": -4.45,
+    "y": 0,
+    "z": 4.7
+   },
+   "yaw": 0,
+   "stand": "on:dishwasher#0",
+   "count": 2,
+   "stack": "row"
+  },
+  {
+   "item": "pint_glass",
+   "zone": "Kitchen",
+   "position": {
+    "x": -4.72,
+    "y": 0,
+    "z": 4.7
+   },
+   "yaw": 0,
+   "stand": "on:dishwasher#1",
+   "count": 2,
+   "stack": "row"
+  },
+  {
+   "item": "coffee_mug",
+   "zone": "Kitchen",
+   "position": {
+    "x": -4.46,
+    "y": 0,
+    "z": 4.7
+   },
+   "yaw": 0,
+   "stand": "on:dishwasher#1",
+   "count": 2,
+   "stack": "row"
+  },
+  {
+   "item": "electric_stove",
+   "zone": "Kitchen",
+   "position": {
+    "x": -3.95,
+    "y": 0,
+    "z": 4.66
+   },
+   "yaw": 180,
+   "stand": "floor"
+  },
+  {
+   "item": "kitchen_shelves",
+   "zone": "Kitchen",
+   "position": {
+    "x": -6.84,
+    "y": 0,
+    "z": 3.0
+   },
+   "yaw": 90,
+   "stand": "floor"
+  },
+  {
+   "item": "hook_rail",
+   "zone": "Kitchen",
+   "position": {
+    "x": -5.9,
+    "y": 1.5,
+    "z": 4.958
+   },
+   "yaw": 180,
+   "stand": "fixed"
+  },
+  {
+   "item": "brass_pan_01",
+   "zone": "Kitchen",
+   "position": {
+    "x": -6.25,
+    "y": 1.1,
+    "z": 4.885
+   },
+   "yaw": 180,
+   "stand": "fixed"
+  },
+  {
+   "item": "vintage_electric_kettle",
+   "zone": "Kitchen",
+   "position": {
+    "x": -6.5,
+    "y": 0,
+    "z": 4.7
+   },
+   "yaw": 180,
+   "stand": "on:kitchen_counter"
+  },
+  {
+   "item": "pot_enamel_01",
+   "zone": "Kitchen",
+   "position": {
+    "x": -3.95,
+    "y": 0,
+    "z": 4.66
+   },
+   "yaw": 180,
+   "stand": "on:electric_stove"
+  },
+  {
+   "item": "vintage_microwave",
+   "zone": "Kitchen",
+   "position": {
+    "x": -5.3,
+    "y": 0,
+    "z": 4.7
+   },
+   "yaw": 180,
+   "stand": "on:kitchen_counter"
+  },
+  {
+   "item": "dinner_plate",
+   "zone": "Kitchen",
+   "position": {
+    "x": -6.85,
+    "y": 0,
+    "z": 2.75
+   },
+   "yaw": 90,
+   "stand": "on:kitchen_shelves#1",
+   "count": 6,
+   "stack": "pile"
+  },
+  {
+   "item": "side_plate",
+   "zone": "Kitchen",
+   "position": {
+    "x": -6.85,
+    "y": 0,
+    "z": 3.25
+   },
+   "yaw": 90,
+   "stand": "on:kitchen_shelves#1",
+   "count": 4,
+   "stack": "pile"
+  },
+  {
+   "item": "bowl",
+   "zone": "Kitchen",
+   "position": {
+    "x": -6.85,
+    "y": 0,
+    "z": 3.0
+   },
+   "yaw": 90,
+   "stand": "on:kitchen_shelves#2",
+   "count": 3,
+   "stack": "row"
+  },
+  {
+   "item": "pint_glass",
+   "zone": "Kitchen",
+   "position": {
+    "x": -6.85,
+    "y": 0,
+    "z": 2.55
+   },
+   "yaw": 90,
+   "stand": "on:kitchen_shelves#2",
+   "count": 2,
+   "stack": "row"
+  },
+  {
+   "item": "coffee_mug",
+   "zone": "Kitchen",
+   "position": {
+    "x": -6.85,
+    "y": 0,
+    "z": 2.9
+   },
+   "yaw": 90,
+   "stand": "on:kitchen_shelves#3",
+   "count": 3,
+   "stack": "row"
+  },
+  {
+   "item": "wine_glass",
+   "zone": "Kitchen",
+   "position": {
+    "x": -6.85,
+    "y": 0,
+    "z": 3.4
+   },
+   "yaw": 90,
+   "stand": "on:kitchen_shelves#3",
+   "count": 2,
+   "stack": "row"
+  },
+  {
+   "item": "wooden_table_02",
+   "zone": "Dining",
+   "position": {
+    "x": -5.75,
+    "y": 0,
+    "z": 0.5
+   },
+   "yaw": 0,
+   "stand": "floor"
+  },
+  {
+   "item": "dining_chair_02",
+   "zone": "Dining",
+   "position": {
+    "x": -5.75,
+    "y": 0,
+    "z": -0.25
+   },
+   "yaw": 0,
+   "stand": "floor"
+  },
+  {
+   "item": "painted_wooden_chair_01",
+   "zone": "Dining",
+   "position": {
+    "x": -5.75,
+    "y": 0,
+    "z": 1.25
+   },
+   "yaw": 180,
+   "stand": "floor"
+  },
+  {
+   "item": "modern_ceiling_lamp_01",
+   "zone": "Dining",
+   "position": {
+    "x": -5.75,
+    "y": 2.05,
+    "z": 0.5
+   },
+   "yaw": 0,
+   "stand": "fixed"
+  },
+  {
+   "item": "antique_ceramic_vase_01",
+   "zone": "Dining",
+   "position": {
+    "x": -5.5,
+    "y": 0,
+    "z": 0.5
+   },
+   "yaw": 0,
+   "stand": "on:wooden_table_02"
+  },
+  {
+   "item": "tumbler",
+   "zone": "Dining",
+   "position": {
+    "x": -6.0,
+    "y": 0,
+    "z": 0.5
+   },
+   "yaw": 0,
+   "stand": "on:wooden_table_02",
+   "count": 2,
+   "stack": "row"
+  },
+  {
+   "item": "food_apple_01",
+   "zone": "Dining",
+   "position": {
+    "x": -5.3,
+    "y": 0,
+    "z": 0.3
+   },
+   "yaw": 0,
+   "stand": "on:wooden_table_02"
+  },
+  {
+   "item": "food_pomegranate_01",
+   "zone": "Dining",
+   "position": {
+    "x": -5.3,
+    "y": 0,
+    "z": 0.72
+   },
+   "yaw": 0,
+   "stand": "on:wooden_table_02"
+  },
+  {
+   "item": "food_pears_asian_01",
+   "zone": "Dining",
+   "position": {
+    "x": -6.2,
+    "y": 0,
+    "z": 0.3
+   },
+   "yaw": 0,
+   "stand": "on:wooden_table_02"
+  },
+  {
+   "item": "bananas",
+   "zone": "Dining",
+   "position": {
+    "x": -6.2,
+    "y": 0,
+    "z": 0.72
+   },
+   "yaw": 0,
+   "stand": "on:wooden_table_02"
+  },
+  {
+   "item": "round_wooden_table_01",
+   "zone": "Party table",
+   "position": {
+    "x": 0,
+    "y": 0,
+    "z": 3.5
+   },
+   "yaw": 0,
+   "stand": "floor"
+  },
+  {
+   "item": "wine_bottle_a",
+   "zone": "Party table",
+   "position": {
+    "x": -0.3,
+    "y": 0,
+    "z": 3.0
+   },
+   "yaw": 0,
+   "stand": "on:round_wooden_table_01"
+  },
+  {
+   "item": "wine_bottle_b",
+   "zone": "Party table",
+   "position": {
+    "x": 0.3,
+    "y": 0,
+    "z": 3.0
+   },
+   "yaw": 0,
+   "stand": "on:round_wooden_table_01"
+  },
+  {
+   "item": "wine_bottle_c",
+   "zone": "Party table",
+   "position": {
+    "x": 0,
+    "y": 0,
+    "z": 3.95
+   },
+   "yaw": 0,
+   "stand": "on:round_wooden_table_01"
+  },
+  {
+   "item": "coupe",
+   "zone": "Party table",
+   "position": {
+    "x": 0,
+    "y": 0,
+    "z": 3.5
+   },
+   "yaw": 0,
+   "stand": "on:round_wooden_table_01",
+   "count": 1,
+   "stack": "tower"
+  },
+  {
+   "item": "metal_office_desk",
+   "zone": "Office",
+   "position": {
+    "x": 5.3,
+    "y": 0,
+    "z": 4.5
+   },
+   "yaw": 180,
+   "stand": "floor"
+  },
+  {
+   "item": "monitor",
+   "zone": "Office",
+   "position": {
+    "x": 4.85,
+    "y": 0,
+    "z": 4.6
+   },
+   "yaw": 180,
+   "stand": "on:metal_office_desk"
+  },
+  {
+   "item": "classic_laptop",
+   "zone": "Office",
+   "position": {
+    "x": 5.7,
+    "y": 0,
+    "z": 4.66
+   },
+   "yaw": 180,
+   "stand": "on:metal_office_desk"
+  },
+  {
+   "item": "keyboard",
+   "zone": "Office",
+   "position": {
+    "x": 4.85,
+    "y": 0,
+    "z": 4.3
+   },
+   "yaw": 180,
+   "stand": "on:metal_office_desk"
+  },
+  {
+   "item": "mouse",
+   "zone": "Office",
+   "position": {
+    "x": 5.2,
+    "y": 0,
+    "z": 4.3
+   },
+   "yaw": 180,
+   "stand": "on:metal_office_desk"
+  },
+  {
+   "item": "vintage_stapler",
+   "zone": "Office",
+   "position": {
+    "x": 5.6,
+    "y": 0,
+    "z": 4.3
+   },
+   "yaw": 180,
+   "stand": "on:metal_office_desk"
+  },
+  {
+   "item": "phone",
+   "zone": "Office",
+   "position": {
+    "x": 5.95,
+    "y": 0,
+    "z": 4.3
+   },
+   "yaw": 180,
+   "stand": "on:metal_office_desk"
+  },
+  {
+   "item": "stationery_supplies_pencilcup",
+   "zone": "Office",
+   "position": {
+    "x": 4.4,
+    "y": 0,
+    "z": 4.6
+   },
+   "yaw": 0,
+   "stand": "on:metal_office_desk"
+  },
+  {
+   "item": "stationery_supplies_pen_blue",
+   "zone": "Office",
+   "position": {
+    "x": 5.19,
+    "y": 0,
+    "z": 4.64
+   },
+   "yaw": 90,
+   "stand": "on:metal_office_desk"
+  },
+  {
+   "item": "stationery_supplies_pen_red",
+   "zone": "Office",
+   "position": {
+    "x": 5.22,
+    "y": 0,
+    "z": 4.64
+   },
+   "yaw": 90,
+   "stand": "on:metal_office_desk"
+  },
+  {
+   "item": "stationery_supplies_pen_fancy",
+   "zone": "Office",
+   "position": {
+    "x": 5.25,
+    "y": 0,
+    "z": 4.64
+   },
+   "yaw": 90,
+   "stand": "on:metal_office_desk"
+  },
+  {
+   "item": "stationery_supplies_pencil_new_a",
+   "zone": "Office",
+   "position": {
+    "x": 5.28,
+    "y": 0,
+    "z": 4.64
+   },
+   "yaw": 90,
+   "stand": "on:metal_office_desk"
+  },
+  {
+   "item": "stationery_supplies_eraser",
+   "zone": "Office",
+   "position": {
+    "x": 5.0,
+    "y": 0,
+    "z": 4.45
+   },
+   "yaw": 0,
+   "stand": "on:metal_office_desk"
+  },
+  {
+   "item": "desk_lamp_arm_01",
+   "zone": "Office",
+   "position": {
+    "x": 6.2,
+    "y": 0.793,
+    "z": 4.5
+   },
+   "yaw": 0,
+   "stand": "fixed"
+  },
+  {
+   "item": "printer_stand",
+   "zone": "Office",
+   "position": {
+    "x": 3.95,
+    "y": 0,
+    "z": 4.6
+   },
+   "yaw": 180,
+   "stand": "floor"
+  },
+  {
+   "item": "printer",
+   "zone": "Office",
+   "position": {
+    "x": 3.95,
+    "y": 0,
+    "z": 4.6
+   },
+   "yaw": 180,
+   "stand": "on:printer_stand"
+  },
+  {
+   "item": "water_cooler",
+   "zone": "Office",
+   "position": {
+    "x": 3.9,
+    "y": 0,
+    "z": 2.6
+   },
+   "yaw": 0,
+   "stand": "floor"
+  },
+  {
+   "item": "cooler_bottle",
+   "zone": "Office",
+   "position": {
+    "x": 3.9,
+    "y": 0,
+    "z": 2.6
+   },
+   "yaw": 0,
+   "stand": "on:water_cooler"
+  },
+  {
+   "item": "WetFloorSign_01",
+   "zone": "Office",
+   "position": {
+    "x": 5.3,
+    "y": 0,
+    "z": 2.9
+   },
+   "yaw": 20,
+   "stand": "floor"
+  },
+  {
+   "item": "wall_clock",
+   "zone": "Office",
+   "position": {
+    "x": 6.975,
+    "y": 1.95,
+    "z": 3.5
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "plinth",
+   "zone": "Gallery",
+   "position": {
+    "x": 5.0,
+    "y": 0,
+    "z": -0.9
+   },
+   "yaw": 270,
+   "stand": "floor"
+  },
+  {
+   "item": "plinth",
+   "zone": "Gallery",
+   "position": {
+    "x": 5.0,
+    "y": 0,
+    "z": 0.1
+   },
+   "yaw": 270,
+   "stand": "floor"
+  },
+  {
+   "item": "plinth",
+   "zone": "Gallery",
+   "position": {
+    "x": 5.0,
+    "y": 0,
+    "z": 1.1
+   },
+   "yaw": 270,
+   "stand": "floor"
+  },
+  {
+   "item": "marble_bust_01",
+   "zone": "Gallery",
+   "position": {
+    "x": 5.0,
+    "y": 0,
+    "z": -0.9
+   },
+   "yaw": 270,
+   "stand": "on:plinth"
+  },
+  {
+   "item": "concrete_cat_statue",
+   "zone": "Gallery",
+   "position": {
+    "x": 5.0,
+    "y": 0,
+    "z": 0.1
+   },
+   "yaw": 270,
+   "stand": "on:plinth"
+  },
+  {
+   "item": "horse_statue_01",
+   "zone": "Gallery",
+   "position": {
+    "x": 5.0,
+    "y": 0,
+    "z": 1.1
+   },
+   "yaw": 270,
+   "stand": "on:plinth"
+  },
+  {
+   "item": "ornate_mirror_01",
+   "zone": "Office",
+   "position": {
+    "x": 6.986,
+    "y": 1.2,
+    "z": 2.6
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "wooden_crate_01",
+   "zone": "Living",
+   "position": {
+    "x": 4.3,
+    "y": 0,
+    "z": -4.5
+   },
+   "yaw": 0,
+   "stand": "floor"
+  },
+  {
+   "item": "wooden_crate_01",
+   "zone": "Living",
+   "position": {
+    "x": 5.4,
+    "y": 0,
+    "z": -4.5
+   },
+   "yaw": 0,
+   "stand": "floor"
+  },
+  {
+   "item": "Television_01_CRT",
+   "zone": "Living",
+   "position": {
+    "x": 4.3,
+    "y": 0,
+    "z": -4.5
+   },
+   "yaw": 0,
+   "stand": "on:wooden_crate_01"
+  },
+  {
+   "item": "television_02",
+   "zone": "Living",
+   "position": {
+    "x": 5.4,
+    "y": 0,
+    "z": -4.5
+   },
+   "yaw": 0,
+   "stand": "on:wooden_crate_01"
+  },
+  {
+   "item": "coffee_table_round_01",
+   "zone": "Living",
+   "position": {
+    "x": 5.2,
+    "y": 0,
+    "z": -2.9
+   },
+   "yaw": 0,
+   "stand": "floor"
+  },
+  {
+   "item": "boombox",
+   "zone": "Living",
+   "position": {
+    "x": 5.2,
+    "y": 0,
+    "z": -3.25
+   },
+   "yaw": 0,
+   "stand": "on:coffee_table_round_01"
+  },
+  {
+   "item": "vintage_radio_transceiver",
+   "zone": "Living",
+   "position": {
+    "x": 4.95,
+    "y": 0,
+    "z": -2.6
+   },
+   "yaw": 0,
+   "stand": "on:coffee_table_round_01"
+  },
+  {
+   "item": "tea_set_01_saucer",
+   "zone": "Living",
+   "position": {
+    "x": 4.7,
+    "y": 0,
+    "z": -2.95
+   },
+   "yaw": 0,
+   "stand": "on:coffee_table_round_01"
+  },
+  {
+   "item": "tea_set_01_teacup",
+   "zone": "Living",
+   "position": {
+    "x": 4.7,
+    "y": 0,
+    "z": -2.95
+   },
+   "yaw": 0,
+   "stand": "on:tea_set_01_saucer"
+  },
+  {
+   "item": "tea_set_01_sugar_bowl",
+   "zone": "Living",
+   "position": {
+    "x": 5.1,
+    "y": 0,
+    "z": -2.95
+   },
+   "yaw": 0,
+   "stand": "on:coffee_table_round_01"
+  },
+  {
+   "item": "ceramic_vase_03",
+   "zone": "Living",
+   "position": {
+    "x": 5.65,
+    "y": 0,
+    "z": -2.95
+   },
+   "yaw": 0,
+   "stand": "on:coffee_table_round_01"
+  },
+  {
+   "item": "ceramic_vase_02",
+   "zone": "Living",
+   "position": {
+    "x": 5.45,
+    "y": 0,
+    "z": -2.55
+   },
+   "yaw": 0,
+   "stand": "on:coffee_table_round_01"
+  },
+  {
+   "item": "aquarium_stand",
+   "zone": "Living",
+   "position": {
+    "x": 6.6,
+    "y": 0,
+    "z": -2.0
+   },
+   "yaw": 270,
+   "stand": "floor"
+  },
+  {
+   "item": "aquarium",
+   "zone": "Living",
+   "position": {
+    "x": 6.6,
+    "y": 0,
+    "z": -2.0
+   },
+   "yaw": 270,
+   "stand": "on:aquarium_stand"
+  },
+  {
+   "item": "fruit_table",
+   "zone": "Rack area",
+   "position": {
+    "x": -1.9,
+    "y": 0,
+    "z": -4.3
+   },
+   "yaw": 0,
+   "stand": "floor"
+  },
+  {
+   "item": "watermelon",
+   "zone": "Rack area",
+   "position": {
+    "x": -2.1,
+    "y": 0,
+    "z": -4.4
+   },
+   "yaw": 0,
+   "stand": "on:fruit_table",
+   "count": 2,
+   "stack": "row"
+  },
+  {
+   "item": "pumpkin",
+   "zone": "Rack area",
+   "position": {
+    "x": -1.55,
+    "y": 0,
+    "z": -4.42
+   },
+   "yaw": 0,
+   "stand": "on:fruit_table"
+  },
+  {
+   "item": "carrot_cake",
+   "zone": "Rack area",
+   "position": {
+    "x": -2.1,
+    "y": 0,
+    "z": -4.14
+   },
+   "yaw": 0,
+   "stand": "on:fruit_table"
+  },
+  {
+   "item": "strawberry_chocolate_cake",
+   "zone": "Rack area",
+   "position": {
+    "x": -1.6,
+    "y": 0,
+    "z": -4.14
+   },
+   "yaw": 0,
+   "stand": "on:fruit_table"
+  },
+  {
+   "item": "wooden_crate_01",
+   "zone": "Rack area",
+   "position": {
+    "x": 2.3,
+    "y": 0,
+    "z": -4.5
+   },
+   "yaw": 0,
+   "stand": "floor",
+   "count": 3,
+   "stack": "pile"
+  },
+  {
+   "item": "cardboard_box_01",
+   "zone": "Rack area",
+   "position": {
+    "x": 1.5,
+    "y": 0,
+    "z": -3.6
+   },
+   "yaw": 15,
+   "stand": "floor"
+  },
+  {
+   "item": "plastic_bottle_gallon",
+   "zone": "Rack area",
+   "position": {
+    "x": -0.9,
+    "y": 0,
+    "z": -3.3
+   },
+   "yaw": 0,
+   "stand": "floor",
+   "count": 3,
+   "stack": "row"
+  },
+  {
+   "item": "metal_trash_can",
+   "zone": "Rack area",
+   "position": {
+    "x": 2.7,
+    "y": 0,
+    "z": -3.5
+   },
+   "yaw": 0,
+   "stand": "floor"
+  },
+  {
+   "item": "metal_trash_can_rust",
+   "zone": "Rack area",
+   "position": {
+    "x": -2.7,
+    "y": 0,
+    "z": -3.6
+   },
+   "yaw": 15,
+   "stand": "floor"
+  },
+  {
+   "item": "GothicBed_01",
+   "zone": "Bedroom",
+   "position": {
+    "x": -5.95,
+    "y": 0,
+    "z": -3.4
+   },
+   "yaw": 90,
+   "stand": "floor"
+  },
+  {
+   "item": "mattress",
+   "zone": "Bedroom",
+   "position": {
+    "x": -5.95,
+    "y": 0,
+    "z": -3.4
+   },
+   "yaw": 90,
+   "stand": "on:GothicBed_01#0"
+  },
+  {
+   "item": "pillow_feathers",
+   "zone": "Bedroom",
+   "position": {
+    "x": -6.7,
+    "y": 0,
+    "z": -3.4
+   },
+   "yaw": 90,
+   "stand": "on:mattress",
+   "count": 2,
+   "stack": "row"
+  },
+  {
+   "item": "duvet",
+   "zone": "Bedroom",
+   "position": {
+    "x": -4.4,
+    "y": 0,
+    "z": -3.4
+   },
+   "yaw": 90,
+   "stand": "on:mattress"
+  },
+  {
+   "item": "ClassicNightstand_01",
+   "zone": "Bedroom",
+   "position": {
+    "x": -6.75,
+    "y": 0,
+    "z": -1.95
+   },
+   "yaw": 90,
+   "stand": "floor"
+  },
+  {
+   "item": "alarm_clock_01",
+   "zone": "Bedroom",
+   "position": {
+    "x": -6.75,
+    "y": 0,
+    "z": -2.1
+   },
+   "yaw": 90,
+   "stand": "on:ClassicNightstand_01"
+  },
+  {
+   "item": "bedside_lamp",
+   "zone": "Bedroom",
+   "position": {
+    "x": -6.75,
+    "y": 0,
+    "z": -1.8
+   },
+   "yaw": 90,
+   "stand": "on:ClassicNightstand_01"
+  },
+  {
+   "item": "window_frame",
+   "zone": "Bedroom",
+   "position": {
+    "x": -4.6,
+    "y": 0.9,
+    "z": -4.97
+   },
+   "yaw": 0,
+   "stand": "wall"
+  },
+  {
+   "item": "curtain_rod",
+   "zone": "Bedroom",
+   "position": {
+    "x": -4.6,
+    "y": 2.35,
+    "z": -4.84
+   },
+   "yaw": 0,
+   "stand": "wall"
+  },
+  {
+   "item": "curtain",
+   "zone": "Bedroom",
+   "position": {
+    "x": -4.9,
+    "y": 2.32,
+    "z": -4.84
+   },
+   "yaw": 0,
+   "stand": "fixed"
+  },
+  {
+   "item": "curtain",
+   "zone": "Bedroom",
+   "position": {
+    "x": -4.3,
+    "y": 2.32,
+    "z": -4.78
+   },
+   "yaw": 0,
+   "stand": "fixed"
+  },
+  {
+   "item": "window_pane",
+   "zone": "Bedroom",
+   "position": {
+    "x": -5.14,
+    "y": 0.96,
+    "z": -4.97
+   },
+   "yaw": 0,
+   "stand": "wall"
+  },
+  {
+   "item": "window_pane",
+   "zone": "Bedroom",
+   "position": {
+    "x": -5.14,
+    "y": 1.3,
+    "z": -4.97
+   },
+   "yaw": 0,
+   "stand": "wall"
+  },
+  {
+   "item": "window_pane",
+   "zone": "Bedroom",
+   "position": {
+    "x": -4.6,
+    "y": 0.96,
+    "z": -4.97
+   },
+   "yaw": 0,
+   "stand": "wall"
+  },
+  {
+   "item": "window_pane",
+   "zone": "Bedroom",
+   "position": {
+    "x": -4.6,
+    "y": 1.3,
+    "z": -4.97
+   },
+   "yaw": 0,
+   "stand": "wall"
+  },
+  {
+   "item": "window_pane",
+   "zone": "Bedroom",
+   "position": {
+    "x": -4.06,
+    "y": 0.96,
+    "z": -4.97
+   },
+   "yaw": 0,
+   "stand": "wall"
+  },
+  {
+   "item": "window_pane",
+   "zone": "Bedroom",
+   "position": {
+    "x": -4.06,
+    "y": 1.3,
+    "z": -4.97
+   },
+   "yaw": 0,
+   "stand": "wall"
+  },
+  {
+   "item": "sofa_02",
+   "zone": "Living",
+   "position": {
+    "x": 6.5,
+    "y": 0,
+    "z": -3.6
+   },
+   "yaw": 270,
+   "stand": "floor"
+  },
+  {
+   "item": "sofa_02_seat",
+   "zone": "Living",
+   "position": {
+    "x": 6.351,
+    "y": 0.247,
+    "z": -3.6
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "Ottoman_01",
+   "zone": "Living",
+   "position": {
+    "x": 3.95,
+    "y": 0,
+    "z": -1.95
+   },
+   "yaw": 0,
+   "stand": "floor"
+  },
+  {
+   "item": "clothesline_post",
+   "zone": "Middle",
+   "position": {
+    "x": -2.7,
+    "y": 0,
+    "z": -0.5
+   },
+   "yaw": 0,
+   "stand": "floor"
+  },
+  {
+   "item": "clothesline_post",
+   "zone": "Middle",
+   "position": {
+    "x": -2.7,
+    "y": 0,
+    "z": 1.7
+   },
+   "yaw": 0,
+   "stand": "floor"
+  },
+  {
+   "item": "clothesline",
+   "zone": "Middle",
+   "position": {
+    "x": -2.7,
+    "y": 1.8,
+    "z": -0.5
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "punching_bag",
+   "zone": "Middle",
+   "position": {
+    "x": 1.8,
+    "y": 3,
+    "z": -0.4
+   },
+   "yaw": 0,
+   "stand": "hang",
+   "drop": 0.6
+  },
+  {
+   "item": "wine_bottle_a",
+   "zone": "Middle",
+   "position": {
+    "x": -0.2,
+    "y": 3,
+    "z": 1.6
+   },
+   "yaw": 0,
+   "stand": "hang",
+   "drop": 1.0
+  },
+  {
+   "item": "light_bulb",
+   "zone": "Middle",
+   "position": {
+    "x": 0.2,
+    "y": 3,
+    "z": 1.6
+   },
+   "yaw": 0,
+   "stand": "hang",
+   "drop": 0.9
+  },
+  {
+   "item": "wine_bottle_b",
+   "zone": "Middle",
+   "position": {
+    "x": 0.6,
+    "y": 3,
+    "z": 1.6
+   },
+   "yaw": 0,
+   "stand": "hang",
+   "drop": 1.3
+  },
+  {
+   "item": "light_bulb",
+   "zone": "Middle",
+   "position": {
+    "x": 1.0,
+    "y": 3,
+    "z": 1.6
+   },
+   "yaw": 0,
+   "stand": "hang",
+   "drop": 1.1
+  },
+  {
+   "item": "Lantern_01",
+   "zone": "Middle",
+   "position": {
+    "x": 1.4,
+    "y": 3,
+    "z": 1.6
+   },
+   "yaw": 0,
+   "stand": "hang",
+   "drop": 1.2
+  },
+  {
+   "item": "Chandelier_02",
+   "zone": "Middle",
+   "position": {
+    "x": 0.6,
+    "y": 3,
+    "z": 0.5
+   },
+   "yaw": 0,
+   "stand": "hang",
+   "drop": 0.6
+  },
+  {
+   "item": "pinata",
+   "zone": "Party table",
+   "position": {
+    "x": -1.3,
+    "y": 3,
+    "z": 2.6
+   },
+   "yaw": 0,
+   "stand": "hang",
+   "drop": 0.8
+  },
+  {
+   "item": "ceramic_vase_01",
+   "zone": "Gallery",
+   "position": {
+    "x": 4.2,
+    "y": 0,
+    "z": -1.2
+   },
+   "yaw": 0,
+   "stand": "floor"
+  },
+  {
+   "item": "ceramic_vase_04",
+   "zone": "Gallery",
+   "position": {
+    "x": 4.2,
+    "y": 0,
+    "z": -0.4
+   },
+   "yaw": 0,
+   "stand": "floor"
+  },
+  {
+   "item": "glass_floor_frame",
+   "zone": "Middle",
+   "position": {
+    "x": 2.4,
+    "y": 0,
+    "z": 1.2
+   },
+   "yaw": 0,
+   "stand": "floor"
+  },
+  {
+   "item": "glass_floor_panel",
+   "zone": "Middle",
+   "position": {
+    "x": 2.4,
+    "y": 0,
+    "z": 1.2
+   },
+   "yaw": 0,
+   "stand": "on:glass_floor_frame"
+  },
+  {
+   "item": "suv_fender",
+   "zone": "Garage",
+   "position": {
+    "x": 8.61,
+    "y": 1.004,
+    "z": -1.017
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_fender_r",
+   "zone": "Garage",
+   "position": {
+    "x": 8.61,
+    "y": 1.004,
+    "z": 1.017
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_quarter",
+   "zone": "Garage",
+   "position": {
+    "x": 12.08,
+    "y": 1.004,
+    "z": -1.017
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_quarter_r",
+   "zone": "Garage",
+   "position": {
+    "x": 12.08,
+    "y": 1.004,
+    "z": 1.017
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_quarter_glass",
+   "zone": "Garage",
+   "position": {
+    "x": 12.065,
+    "y": 1.226,
+    "z": -0.96
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_quarter_glass_r",
+   "zone": "Garage",
+   "position": {
+    "x": 12.065,
+    "y": 1.226,
+    "z": 0.96
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_step",
+   "zone": "Garage",
+   "position": {
+    "x": 10.385,
+    "y": 0.46,
+    "z": -1.002
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_step_r",
+   "zone": "Garage",
+   "position": {
+    "x": 10.385,
+    "y": 0.46,
+    "z": 1.002
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_wheel",
+   "zone": "Garage",
+   "position": {
+    "x": 8.7,
+    "y": 0.0,
+    "z": -1.038
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_wheel_r",
+   "zone": "Garage",
+   "position": {
+    "x": 8.7,
+    "y": 0.0,
+    "z": 1.038
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_wheel",
+   "zone": "Garage",
+   "position": {
+    "x": 12.05,
+    "y": 0.0,
+    "z": -1.038
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_wheel_r",
+   "zone": "Garage",
+   "position": {
+    "x": 12.05,
+    "y": 0.0,
+    "z": 1.038
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_frame",
+   "zone": "Garage",
+   "position": {
+    "x": 10.3,
+    "y": 0.0,
+    "z": -0.0
+   },
+   "yaw": 270,
+   "stand": "floor"
+  },
+  {
+   "item": "suv_door_front",
+   "zone": "Garage",
+   "position": {
+    "x": 9.935,
+    "y": 0.56,
+    "z": -0.98
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_door_front_r",
+   "zone": "Garage",
+   "position": {
+    "x": 9.935,
+    "y": 0.56,
+    "z": 0.98
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_door_rear",
+   "zone": "Garage",
+   "position": {
+    "x": 10.975,
+    "y": 0.56,
+    "z": -0.98
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_door_rear_r",
+   "zone": "Garage",
+   "position": {
+    "x": 10.975,
+    "y": 0.56,
+    "z": 0.98
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_window_front",
+   "zone": "Garage",
+   "position": {
+    "x": 9.935,
+    "y": 1.226,
+    "z": -0.962
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_window_front_r",
+   "zone": "Garage",
+   "position": {
+    "x": 9.935,
+    "y": 1.226,
+    "z": 0.962
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_window_rear",
+   "zone": "Garage",
+   "position": {
+    "x": 10.975,
+    "y": 1.226,
+    "z": -0.962
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_window_rear_r",
+   "zone": "Garage",
+   "position": {
+    "x": 10.975,
+    "y": 1.226,
+    "z": 0.962
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_rear_glass",
+   "zone": "Garage",
+   "position": {
+    "x": 12.77,
+    "y": 1.226,
+    "z": -0.0
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_hood",
+   "zone": "Garage",
+   "position": {
+    "x": 8.575,
+    "y": 1.224,
+    "z": -0.0
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_roof",
+   "zone": "Garage",
+   "position": {
+    "x": 11.05,
+    "y": 1.824,
+    "z": -0.0
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_windscreen",
+   "zone": "Garage",
+   "position": {
+    "x": 9.313,
+    "y": 1.226,
+    "z": -0.0
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_tailgate",
+   "zone": "Garage",
+   "position": {
+    "x": 12.782,
+    "y": 0.82,
+    "z": -0.0
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_headlight",
+   "zone": "Garage",
+   "position": {
+    "x": 7.823,
+    "y": 0.95,
+    "z": -0.68
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_headlight_r",
+   "zone": "Garage",
+   "position": {
+    "x": 7.823,
+    "y": 0.95,
+    "z": 0.68
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_taillight",
+   "zone": "Garage",
+   "position": {
+    "x": 12.8325,
+    "y": 0.95,
+    "z": -0.765
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_taillight_r",
+   "zone": "Garage",
+   "position": {
+    "x": 12.8325,
+    "y": 0.95,
+    "z": 0.765
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_grille",
+   "zone": "Garage",
+   "position": {
+    "x": 7.8205,
+    "y": 0.82,
+    "z": -0.0
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_bumper",
+   "zone": "Garage",
+   "position": {
+    "x": 7.728,
+    "y": 0.36,
+    "z": -0.0
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_bumper",
+   "zone": "Garage",
+   "position": {
+    "x": 12.872,
+    "y": 0.36,
+    "z": 0.0
+   },
+   "yaw": 90,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_mirror",
+   "zone": "Garage",
+   "position": {
+    "x": 9.464,
+    "y": 1.3,
+    "z": -1.092
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  },
+  {
+   "item": "suv_mirror_r",
+   "zone": "Garage",
+   "position": {
+    "x": 9.464,
+    "y": 1.3,
+    "z": 1.092
+   },
+   "yaw": 270,
+   "stand": "fixed"
+  }
+ ]
+}

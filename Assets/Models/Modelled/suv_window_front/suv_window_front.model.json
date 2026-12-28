@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "suv_window_front",
+  "displayName": "SUV Front Window",
+  "source": "modelled:suv_window_front",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Tempered_Glass",
+  "realMaterial": "Glass",
+  "massKg": 6,
+  "massRange": [
+    2.66667,
+    6
+  ],
+  "boundsMin": {
+    "x": -0.009999990463256836,
+    "y": 0,
+    "z": -0.5349999666213989
+  },
+  "boundsMax": {
+    "x": 0.009999990463256836,
+    "y": 0.5740000009536743,
+    "z": 0.5349999666213989
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.215687,
+  "flutters": false,
+  "shell": [
+    "suv_window_front_Shell"
+  ],
+  "pieces": "suv_window_front_Fractured.fbx",
+  "graph": "suv_window_front.break.json",
+  "interior": "glass",
+  "anchor": "car",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "coupe",
+  "displayName": "Champagne Coupe",
+  "source": "modelled:coupe",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Glass",
+  "realMaterial": "Glass",
+  "massKg": 0.19403,
+  "massRange": [
+    0.12,
+    0.27
+  ],
+  "boundsMin": {
+    "x": -0.057500023394823074,
+    "y": 0,
+    "z": -0.05750004202127457
+  },
+  "boundsMax": {
+    "x": 0.057500023394823074,
+    "y": 0.12999999523162842,
+    "z": 0.05750004202127457
+  },
+  "bodyClass": "Stacked",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.014375,
+  "flutters": false,
+  "shell": [
+    "coupe_Shell_0",
+    "coupe_Shell_1",
+    "coupe_Shell_2"
+  ],
+  "pieces": "coupe_Fractured.fbx",
+  "graph": "coupe.break.json",
+  "interior": "glass",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

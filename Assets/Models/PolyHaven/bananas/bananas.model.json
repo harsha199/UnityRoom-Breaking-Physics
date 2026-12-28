@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "bananas",
+  "displayName": "Banana",
+  "source": "polyhaven:bananas",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Food",
+  "realMaterial": "Fruit",
+  "massKg": 0.17249,
+  "massRange": [
+    0.08,
+    0.18
+  ],
+  "boundsMin": {
+    "x": -0.06876254081726074,
+    "y": 0,
+    "z": -0.08876865357160568
+  },
+  "boundsMax": {
+    "x": 0.06876252591609955,
+    "y": 0.03943349048495293,
+    "z": 0.08876865357160568
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.01228,
+  "flutters": false,
+  "shell": [
+    "bananas_Shell_0",
+    "bananas_Shell_1",
+    "bananas_Shell_2",
+    "bananas_Shell_3",
+    "bananas_Shell_4"
+  ],
+  "pieces": "bananas_Fractured.fbx",
+  "graph": "bananas.break.json",
+  "interior": "banana",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

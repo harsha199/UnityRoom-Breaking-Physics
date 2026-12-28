@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "phone",
+  "displayName": "Desk Phone",
+  "source": "modelled:phone",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Electronics",
+  "realMaterial": "Electronics",
+  "massKg": 0.22699,
+  "massRange": [
+    0.13333,
+    0.3
+  ],
+  "boundsMin": {
+    "x": -0.02500000037252903,
+    "y": 0,
+    "z": -0.07500000298023224
+  },
+  "boundsMax": {
+    "x": 0.02500000037252903,
+    "y": 0.02500000037252903,
+    "z": 0.07500000298023224
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.004167,
+  "flutters": false,
+  "shell": [
+    "phone_Shell"
+  ],
+  "pieces": "phone_Fractured.fbx",
+  "graph": "phone.break.json",
+  "interior": "electronics",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

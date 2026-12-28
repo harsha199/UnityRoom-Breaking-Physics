@@ -1,0 +1,98 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a763026a1b8c584da092a55e670cd5c, type: 3}
+  m_Name: korean_fire_extinguisher_01
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.WeaponVoice
+  airBody:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  airBright:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  fullSpeed: 20
+  brightShare: 0.4
+  hit:
+    light:
+      clips: []
+      volume: 1
+      pitchRange: {x: 0.94, y: 1.06}
+    medium:
+      clips: []
+      volume: 1
+      pitchRange: {x: 0.94, y: 1.06}
+    heavy:
+      clips: []
+      volume: 1
+      pitchRange: {x: 0.94, y: 1.06}
+    mediumAt: 0.25
+    heavyAt: 1
+    referenceSize: 0.3
+    thud:
+      clips: []
+      volume: 1
+      pitchRange: {x: 0.94, y: 1.06}
+  slice:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  chop:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  release:
+    clips:
+    - {fileID: 8300000, guid: 075a081d1673faa458051daffb63960a, type: 3}
+    volume: 1
+    pitchRange: {x: 0.96, y: 1.04}
+  flight:
+    clips:
+    - {fileID: 8300000, guid: 22c1e4ab9595da648b9d10abc3c238bc, type: 3}
+    volume: 1
+    pitchRange: {x: 1, y: 1}
+  flightSpeed: 5.2
+  land:
+    clips:
+    - {fileID: 8300000, guid: 70d6a64d7c4b7074c94aa60199edfb12, type: 3}
+    - {fileID: 8300000, guid: 569010962d502624e98eed99400efec3, type: 3}
+    - {fileID: 8300000, guid: 6dcc20127f00a8941b770d42655cfae5, type: 3}
+    volume: 1
+    pitchRange: {x: 0.97, y: 1.03}
+  roll:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  rollThump:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  valveOn:
+    clips:
+    - {fileID: 8300000, guid: ce956ca1ed048314393d27e2367c83b5, type: 3}
+    volume: 1
+    pitchRange: {x: 0.98, y: 1.02}
+  hiss:
+    clips:
+    - {fileID: 8300000, guid: 8657e9bce3bbc024cbf2ca516fc7c5e3, type: 3}
+    volume: 1
+    pitchRange: {x: 1, y: 1}
+  sputter:
+    clips:
+    - {fileID: 8300000, guid: a55a3b14c42832341b53f7a335c1698f, type: 3}
+    volume: 1
+    pitchRange: {x: 0.98, y: 1.02}
+  valveOff:
+    clips:
+    - {fileID: 8300000, guid: 2541498ea5e6e54409ad358dfa43286a, type: 3}
+    volume: 1
+    pitchRange: {x: 0.98, y: 1.02}

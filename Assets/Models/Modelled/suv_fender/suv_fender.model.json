@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "suv_fender",
+  "displayName": "SUV Fender",
+  "source": "modelled:suv_fender",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Sheet_Metal",
+  "realMaterial": "Steel",
+  "massKg": 21,
+  "massRange": [
+    9.33333,
+    21
+  ],
+  "boundsMin": {
+    "x": -0.08300000429153442,
+    "y": 0,
+    "z": -0.7599999904632568
+  },
+  "boundsMax": {
+    "x": 0.08300000429153442,
+    "y": 0.2120000123977661,
+    "z": 0.7599999904632568
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.203251,
+  "flutters": false,
+  "shell": [
+    "suv_fender_Shell"
+  ],
+  "pieces": "suv_fender_Fractured.fbx",
+  "graph": "suv_fender.break.json",
+  "interior": "metal",
+  "anchor": "car",
+  "phoneTextureMax": 256,
+  "weapon": null,
+  "strength": 0.4
+}

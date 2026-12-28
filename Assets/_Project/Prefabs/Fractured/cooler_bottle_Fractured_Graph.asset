@@ -1,0 +1,190 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84cf783cf2dc28d49a54a84c4b6a2282, type: 3}
+  m_Name: cooler_bottle_Fractured_Graph
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.BreakGraph
+  material: 16
+  pieces:
+  - name: cooler_bottle_piece_00
+    centroid: {x: -0.032554533, y: 0.39527884, z: 0.030945979}
+    volume: 0.00017214734
+    massFraction: 0.1508648
+    chunk: 0
+    anchor: 0
+    material: 16
+    hasMaterial: 0
+  - name: cooler_bottle_piece_01
+    centroid: {x: 0.024892852, y: 0.31543374, z: -0.102004}
+    volume: 0.0001479796
+    massFraction: 0.12968491
+    chunk: 0
+    anchor: 0
+    material: 16
+    hasMaterial: 0
+  - name: cooler_bottle_piece_02
+    centroid: {x: 0.057997692, y: 0.2800033, z: 0.0912193}
+    volume: 0.00012521163
+    massFraction: 0.10973175
+    chunk: 0
+    anchor: 0
+    material: 16
+    hasMaterial: 0
+  - name: cooler_bottle_piece_03
+    centroid: {x: -0.10985129, y: 0.20790957, z: 0.005156912}
+    volume: 0.00017396972
+    massFraction: 0.15246187
+    chunk: 0
+    anchor: 0
+    material: 16
+    hasMaterial: 0
+  - name: cooler_bottle_piece_04
+    centroid: {x: 0.08181478, y: 0.18662839, z: -0.07634401}
+    volume: 0.00009060808
+    massFraction: 0.07940622
+    chunk: 1
+    anchor: 0
+    material: 16
+    hasMaterial: 0
+  - name: cooler_bottle_piece_05
+    centroid: {x: 0.080078885, y: 0.08919787, z: 0.07367258}
+    volume: 0.00018047393
+    massFraction: 0.15816197
+    chunk: 1
+    anchor: 0
+    material: 16
+    hasMaterial: 0
+  - name: cooler_bottle_piece_06
+    centroid: {x: -0.094805725, y: 0.05231642, z: 0.028446727}
+    volume: 0.00011953751
+    massFraction: 0.10475911
+    chunk: 1
+    anchor: 0
+    material: 16
+    hasMaterial: 0
+  - name: cooler_bottle_piece_07
+    centroid: {x: 0.024662858, y: 0.04482813, z: -0.09397125}
+    volume: 0.00013114254
+    massFraction: 0.114929415
+    chunk: 1
+    anchor: 0
+    material: 16
+    hasMaterial: 0
+  bonds:
+  - a: 0
+    b: 1
+    area: 0.00074412377
+    centroid: {x: -0.0025930894, y: 0.39046913, z: -0.06541296}
+    normal: {x: 0.3783733, y: -0.6030742, z: -0.7022358}
+    betweenChunks: 0
+  - a: 0
+    b: 2
+    area: 0.0007687533
+    centroid: {x: 0.029957443, y: 0.34318078, z: 0.10247632}
+    normal: {x: 0.4731299, y: -0.87636185, z: 0.09021112}
+    betweenChunks: 0
+  - a: 0
+    b: 3
+    area: 0.0006595219
+    centroid: {x: -0.117953636, y: 0.3153824, z: 0.025634872}
+    normal: {x: -0.34356242, y: -0.9309297, z: -0.12383355}
+    betweenChunks: 0
+  - a: 1
+    b: 2
+    area: 0.00038987675
+    centroid: {x: 0.12744738, y: 0.3201488, z: -0.024069896}
+    normal: {x: 0.17662716, y: -0.43442377, z: 0.88322073}
+    betweenChunks: 0
+  - a: 1
+    b: 3
+    area: 0.00055988925
+    centroid: {x: -0.07517961, y: 0.25254777, z: -0.10591446}
+    normal: {x: -0.69961894, y: -0.5703183, z: 0.43043044}
+    betweenChunks: 0
+  - a: 1
+    b: 4
+    area: 0.0006420836
+    centroid: {x: 0.05597166, y: 0.2271643, z: -0.10944903}
+    normal: {x: 0.5223722, y: -0.8471895, z: -0.096939504}
+    betweenChunks: 1
+  - a: 2
+    b: 3
+    area: 0.0004578835
+    centroid: {x: -0.055394735, y: 0.21622416, z: 0.120754145}
+    normal: {x: -0.9275098, y: -0.27691266, z: -0.25108752}
+    betweenChunks: 0
+  - a: 2
+    b: 4
+    area: 0.00041899338
+    centroid: {x: 0.12850499, y: 0.2584493, z: 0.007996112}
+    normal: {x: 0.5223722, y: -0.8471895, z: -0.096939504}
+    betweenChunks: 1
+  - a: 2
+    b: 5
+    area: 0.0005385984
+    centroid: {x: 0.056930266, y: 0.20235385, z: 0.11254407}
+    normal: {x: 0.5223722, y: -0.8471895, z: -0.096939504}
+    betweenChunks: 1
+  - a: 2
+    b: 6
+    area: 0.00007552208
+    centroid: {x: -0.02507736, y: 0.14969335, z: 0.1308536}
+    normal: {x: 0.5223722, y: -0.8471895, z: -0.096939504}
+    betweenChunks: 1
+  - a: 3
+    b: 4
+    area: 0.00017381088
+    centroid: {x: -0.052068014, y: 0.16198142, z: -0.12197921}
+    normal: {x: 0.5223722, y: -0.8471895, z: -0.096939504}
+    betweenChunks: 1
+  - a: 3
+    b: 6
+    area: 0.0010453089
+    centroid: {x: -0.10485296, y: 0.113552056, z: 0.016823482}
+    normal: {x: 0.5223722, y: -0.8471895, z: -0.096939504}
+    betweenChunks: 1
+  - a: 4
+    b: 5
+    area: 0.00054509885
+    centroid: {x: 0.12852399, y: 0.18324304, z: 0.007872528}
+    normal: {x: 0.13307309, y: -0.67456955, z: 0.7261181}
+    betweenChunks: 0
+  - a: 4
+    b: 6
+    area: 0.00004994569
+    centroid: {x: -0.07045936, y: 0.1399099, z: -0.11319593}
+    normal: {x: -0.6643172, y: -0.52627856, z: 0.53076696}
+    betweenChunks: 0
+  - a: 4
+    b: 7
+    area: 0.00068127277
+    centroid: {x: 0.037575804, y: 0.12327829, z: -0.11184558}
+    normal: {x: -0.092750244, y: -0.9947757, z: 0.042646226}
+    betweenChunks: 0
+  - a: 5
+    b: 6
+    area: 0.00061602687
+    centroid: {x: -0.024408288, y: 0.06015297, z: 0.116865024}
+    normal: {x: -0.9729692, y: 0.13389686, z: -0.18815576}
+    betweenChunks: 0
+  - a: 5
+    b: 7
+    area: 0.0005926684
+    centroid: {x: 0.09942756, y: 0.036932368, z: -0.020468041}
+    normal: {x: -0.28683186, y: -0.27231804, z: -0.91846085}
+    betweenChunks: 0
+  - a: 6
+    b: 7
+    area: 0.00064075727
+    centroid: {x: -0.077099495, y: 0.044888146, z: -0.074412584}
+    normal: {x: 0.7117683, y: -0.36459276, z: -0.6003815}
+    betweenChunks: 0
+  size: {x: 0.26999998, y: 0.49, z: 0.26999992}

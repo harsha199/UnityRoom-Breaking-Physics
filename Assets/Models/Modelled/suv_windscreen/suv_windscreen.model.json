@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "suv_windscreen",
+  "displayName": "SUV Windscreen",
+  "source": "modelled:suv_windscreen",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Laminated_Glass",
+  "realMaterial": "Glass",
+  "massKg": 21,
+  "massRange": [
+    9.33333,
+    21
+  ],
+  "boundsMin": {
+    "x": -0.8550000190734863,
+    "y": 0,
+    "z": -0.010000020265579224
+  },
+  "boundsMax": {
+    "x": 0.8550000190734863,
+    "y": 0.5890001058578491,
+    "z": 0.010000020265579224
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.351057,
+  "flutters": false,
+  "shell": [
+    "suv_windscreen_Shell"
+  ],
+  "pieces": "suv_windscreen_Fractured.fbx",
+  "graph": "suv_windscreen.break.json",
+  "interior": "glass",
+  "anchor": "car",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

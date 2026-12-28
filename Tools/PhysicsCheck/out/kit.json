@@ -1,0 +1,425 @@
+{
+  "rows": [
+    {
+      "test": "X03",
+      "case": "drop_bottle_0.3m",
+      "expected": "dropped 30 cm onto concrete, it stays in one piece",
+      "kit": "1.83 N·s → holds, 0/292 bonds, 1 part",
+      "pass": true
+    },
+    {
+      "test": "X03",
+      "case": "drop_bottle_1m",
+      "expected": "dropped 1 m onto concrete, it breaks",
+      "kit": "3.53 N·s → Shatter, 170/292 bonds, 19 parts",
+      "pass": true
+    },
+    {
+      "test": "X04",
+      "case": "tumbler_off_table",
+      "expected": "a tumbler off a 75 cm table onto concrete breaks",
+      "kit": "2.78 N·s → Shatter, 142/142 bonds, 52 parts",
+      "pass": true
+    },
+    {
+      "test": "X05",
+      "case": "plate_flat_1m_tile",
+      "expected": "a dinner plate dropped flat from 1 m onto tile breaks",
+      "kit": "4.83 N·s → Shatter, 59/110 bonds, 11 parts",
+      "pass": true
+    },
+    {
+      "test": "X06",
+      "case": "",
+      "expected": "wine_bottle_a: a knuckle tap anywhere leaves every bond at full health",
+      "kit": "0.38 N·s at each of 69 pieces → no bond weakened",
+      "pass": true
+    },
+    {
+      "test": "X06",
+      "case": "",
+      "expected": "tumbler: a knuckle tap anywhere leaves every bond at full health",
+      "kit": "0.38 N·s at each of 52 pieces → no bond weakened",
+      "pass": true
+    },
+    {
+      "test": "X06",
+      "case": "",
+      "expected": "dinner_plate: a knuckle tap anywhere leaves every bond at full health",
+      "kit": "0.38 N·s at each of 45 pieces → no bond weakened",
+      "pass": true
+    },
+    {
+      "test": "X06",
+      "case": "",
+      "expected": "wine_glass: a knuckle tap anywhere leaves every bond at full health",
+      "kit": "0.38 N·s at each of 46 pieces → no bond weakened",
+      "pass": true
+    },
+    {
+      "test": "X06",
+      "case": "",
+      "expected": "coupe: a knuckle tap anywhere leaves every bond at full health",
+      "kit": "0.38 N·s at each of 43 pieces → no bond weakened",
+      "pass": true
+    },
+    {
+      "test": "X06",
+      "case": "",
+      "expected": "window_pane: a knuckle tap anywhere leaves every bond at full health",
+      "kit": "0.38 N·s at each of 66 pieces → no bond weakened",
+      "pass": true
+    },
+    {
+      "test": "X06",
+      "case": "",
+      "expected": "ceramic_vase_01: a knuckle tap anywhere leaves every bond at full health",
+      "kit": "0.38 N·s at each of 42 pieces → no bond weakened",
+      "pass": true
+    },
+    {
+      "test": "X06",
+      "case": "",
+      "expected": "antique_ceramic_vase_01: a knuckle tap anywhere leaves every bond at full health",
+      "kit": "0.38 N·s at each of 39 pieces → no bond weakened",
+      "pass": true
+    },
+    {
+      "test": "X07",
+      "case": "swing_vase_terracotta",
+      "expected": "one full bat swing shatters the ceramic_vase_01",
+      "kit": "25.61 N·s → Shatter, 81/118 bonds, 21 parts",
+      "pass": true
+    },
+    {
+      "test": "X07",
+      "case": "swing_vase_porcelain",
+      "expected": "one full bat swing shatters the antique_ceramic_vase_01",
+      "kit": "22.62 N·s → Shatter, 87/112 bonds, 21 parts",
+      "pass": true
+    },
+    {
+      "test": "X08",
+      "case": "stone_pane_15",
+      "expected": "a 0.4 kg stone at 15 m/s breaks the pane",
+      "kit": "17.42 N·s → Shatter, 160/164 bonds, 62 parts",
+      "pass": true
+    },
+    {
+      "test": "X08",
+      "case": "stone_pane_5",
+      "expected": "at 5 m/s it cracks the pane at most",
+      "kit": "4.81 N·s → holds, 0/164 bonds, 1 part",
+      "pass": true
+    },
+    {
+      "test": "X09",
+      "case": "football_pane_15",
+      "expected": "a football at 15 m/s doesn't break the pane",
+      "kit": "0.61 N·s → holds, 0/164 bonds, 1 part",
+      "pass": true
+    },
+    {
+      "test": "X09",
+      "case": "football_wine_glass_15",
+      "expected": "it knocks a wine glass over",
+      "kit": "knocked over (Bullet)",
+      "pass": true
+    },
+    {
+      "test": "X10",
+      "case": "watermelon_1m",
+      "expected": "a watermelon dropped 1 m onto concrete cracks",
+      "kit": "19.07 N·s → Crack, 12/62 bonds, 1 part",
+      "pass": true
+    },
+    {
+      "test": "X10",
+      "case": "watermelon_2m",
+      "expected": "dropped 2 m, it splits open",
+      "kit": "29.09 N·s → Split, 36/62 bonds, 3 parts",
+      "pass": true
+    },
+    {
+      "test": "X11",
+      "case": "swing_vase_terracotta",
+      "expected": "one full bat swing cracks a watermelon open (the vase swing's bat)",
+      "kit": "25.21 N·s → Split, 26/62 bonds, 2 parts",
+      "pass": true
+    },
+    {
+      "test": "X11",
+      "case": "",
+      "expected": "a katana edge (0.5 kg at 25 m/s) cuts a watermelon in half",
+      "kit": "cut, 110 J left",
+      "pass": true
+    },
+    {
+      "test": "X12",
+      "case": "roll_bottle_concrete",
+      "expected": "a wine bottle rolled at 2 m/s across concrete",
+      "kit": "stops after 0.60 m (Bullet)",
+      "pass": null
+    },
+    {
+      "test": "X12",
+      "case": "roll_bowling_oak_7",
+      "expected": "a bowling ball keeps ≥ 96% of its speed over 10 m of oak",
+      "kit": "keeps 98.6% (Bullet)",
+      "pass": true
+    },
+    {
+      "test": "X12",
+      "case": "bounce_football_1m",
+      "expected": "a football dropped 1 m comes back 0.56–0.72 m (e 0.75–0.85)",
+      "kit": "comes back 0.67 m (Bullet)",
+      "pass": true
+    },
+    {
+      "test": "X12",
+      "case": "bounce_baseball_1m",
+      "expected": "a baseball dropped 1 m comes back 0.25–0.30 m (e 0.5–0.55)",
+      "kit": "comes back 0.29 m (Bullet)",
+      "pass": true
+    },
+    {
+      "test": "X13",
+      "case": "tower_3",
+      "expected": "3 tiers: stand 60 s with nothing moving 1 cm, and one bat hit brings ≥ 90% down",
+      "kit": "moved 0.2 mm; 100% down (Bullet)",
+      "pass": true
+    },
+    {
+      "test": "X13",
+      "case": "tower_4",
+      "expected": "4 tiers: stand 60 s with nothing moving 1 cm, and one bat hit brings ≥ 90% down",
+      "kit": "moved 0.4 mm; 90% down (Bullet)",
+      "pass": true
+    },
+    {
+      "test": "X13",
+      "case": "tower_5",
+      "expected": "5 tiers: stand 60 s with nothing moving 1 cm, and one bat hit brings ≥ 90% down",
+      "kit": "moved 0.4 mm; 100% down (Bullet)",
+      "pass": true
+    },
+    {
+      "test": "X24",
+      "case": "punching_bag_swing",
+      "expected": "the full bat swing sends the bag out as far as Bullet's within 10%",
+      "kit": "kit 7.8°, Bullet 7.7°",
+      "pass": true
+    },
+    {
+      "test": "X24",
+      "case": "punching_bag_swing",
+      "expected": "and out and back past rest in Bullet's time within 5%",
+      "kit": "kit 2.34 s, Bullet 2.32 s",
+      "pass": true
+    },
+    {
+      "test": "X25",
+      "case": "candy_spill",
+      "expected": "the spill lies at least as wide as the kit's sliding sweets and no wider than a whole fall skidded away (90th percentile)",
+      "kit": "kit 0.98 m to 6.06 m, Bullet 2.52 m, 45% left on the table",
+      "pass": true
+    },
+    {
+      "test": "X25",
+      "case": "candy_spill",
+      "expected": "and is all still within 1 s of Bullet's",
+      "kit": "kit 1.4 s, Bullet 2.1 s",
+      "pass": true
+    }
+  ],
+  "presets": [
+    {
+      "name": "Glass",
+      "bondStrength": 7800,
+      "loadFalloff": 0.3,
+      "crackShare": 0.8,
+      "noEffectFraction": 0.8,
+      "betweenChunkFactor": 0.6,
+      "damageThreshold": 1.5,
+      "hardness": 0.9,
+      "cutResistance": null
+    },
+    {
+      "name": "Tempered_Glass",
+      "bondStrength": 7800,
+      "loadFalloff": 0.3,
+      "crackShare": 0.8,
+      "noEffectFraction": 0.8,
+      "betweenChunkFactor": 0.6,
+      "damageThreshold": 1.5,
+      "hardness": 0.9,
+      "cutResistance": null
+    },
+    {
+      "name": "Ceramic",
+      "bondStrength": 3400,
+      "loadFalloff": 0.15,
+      "crackShare": 0.5,
+      "noEffectFraction": 0.7,
+      "betweenChunkFactor": 0.6,
+      "damageThreshold": 2.5,
+      "hardness": 0.85,
+      "cutResistance": null
+    },
+    {
+      "name": "Porcelain_Heavy",
+      "bondStrength": 6000,
+      "loadFalloff": 0.3,
+      "crackShare": 0.6,
+      "noEffectFraction": 0.3,
+      "betweenChunkFactor": 0.6,
+      "damageThreshold": 36,
+      "hardness": 0.95,
+      "cutResistance": null
+    },
+    {
+      "name": "Wood_Light",
+      "bondStrength": 75000,
+      "loadFalloff": 0.03,
+      "crackShare": 0.2,
+      "noEffectFraction": 0.3,
+      "betweenChunkFactor": 0.3,
+      "damageThreshold": 8,
+      "hardness": 0.6,
+      "cutResistance": 60000
+    },
+    {
+      "name": "Wood_Heavy",
+      "bondStrength": 85000,
+      "loadFalloff": 0.03,
+      "crackShare": 0.2,
+      "noEffectFraction": 0.3,
+      "betweenChunkFactor": 0.3,
+      "damageThreshold": 14,
+      "hardness": 0.65,
+      "cutResistance": 100000
+    },
+    {
+      "name": "Electronics",
+      "bondStrength": 4500,
+      "loadFalloff": 0.1,
+      "crackShare": 0.3,
+      "noEffectFraction": 0.3,
+      "betweenChunkFactor": 0.6,
+      "damageThreshold": 6,
+      "hardness": 0.7,
+      "cutResistance": null
+    },
+    {
+      "name": "Terracotta",
+      "bondStrength": 3600,
+      "loadFalloff": 0.05,
+      "crackShare": 0.35,
+      "noEffectFraction": 0.6,
+      "betweenChunkFactor": 0.6,
+      "damageThreshold": 2,
+      "hardness": 0.6,
+      "cutResistance": null
+    },
+    {
+      "name": "Laminated_Glass",
+      "bondStrength": 7800,
+      "loadFalloff": 0.3,
+      "crackShare": 0.8,
+      "noEffectFraction": 0.8,
+      "betweenChunkFactor": 0.6,
+      "damageThreshold": 4,
+      "hardness": 0.9,
+      "cutResistance": null
+    },
+    {
+      "name": "Metal",
+      "bondStrength": 80000,
+      "loadFalloff": 0.03,
+      "crackShare": 0.1,
+      "noEffectFraction": 0.3,
+      "betweenChunkFactor": 0.6,
+      "damageThreshold": 6,
+      "hardness": 0.95,
+      "cutResistance": null
+    },
+    {
+      "name": "Sheet_Metal",
+      "bondStrength": 80000,
+      "loadFalloff": 0.45,
+      "crackShare": 0.1,
+      "noEffectFraction": 0.1,
+      "betweenChunkFactor": 0.6,
+      "damageThreshold": 6,
+      "hardness": 0.95,
+      "cutResistance": null
+    },
+    {
+      "name": "Stone",
+      "bondStrength": 3700,
+      "loadFalloff": 0.3,
+      "crackShare": 0.3,
+      "noEffectFraction": 0.5,
+      "betweenChunkFactor": 0.6,
+      "damageThreshold": 20,
+      "hardness": 0.95,
+      "cutResistance": null
+    },
+    {
+      "name": "Food",
+      "bondStrength": 1070,
+      "loadFalloff": 0.18,
+      "crackShare": 0,
+      "noEffectFraction": 0.2,
+      "betweenChunkFactor": 0.6,
+      "damageThreshold": 3,
+      "hardness": 0.2,
+      "cutResistance": 1500
+    },
+    {
+      "name": "Plastic",
+      "bondStrength": 50000,
+      "loadFalloff": 0.08,
+      "crackShare": 0.2,
+      "noEffectFraction": 0.3,
+      "betweenChunkFactor": 0.6,
+      "damageThreshold": 5,
+      "hardness": 0.5,
+      "cutResistance": 10000
+    },
+    {
+      "name": "Cardboard",
+      "bondStrength": 150000,
+      "loadFalloff": 0.04,
+      "crackShare": 0.1,
+      "noEffectFraction": 0.2,
+      "betweenChunkFactor": 0.6,
+      "damageThreshold": 3,
+      "hardness": 0.2,
+      "cutResistance": 2000
+    },
+    {
+      "name": "PapierMache",
+      "bondStrength": 21000,
+      "loadFalloff": 0.6,
+      "crackShare": 0,
+      "noEffectFraction": 0.05,
+      "betweenChunkFactor": 0.6,
+      "damageThreshold": 3,
+      "hardness": 0.2,
+      "cutResistance": 1500
+    },
+    {
+      "name": "Polycarbonate",
+      "bondStrength": 500,
+      "loadFalloff": 0.05,
+      "crackShare": 0.2,
+      "noEffectFraction": 0.4,
+      "betweenChunkFactor": 0.6,
+      "damageThreshold": 5,
+      "hardness": 0.6,
+      "cutResistance": null
+    }
+  ],
+  "glueVersion": 4
+}

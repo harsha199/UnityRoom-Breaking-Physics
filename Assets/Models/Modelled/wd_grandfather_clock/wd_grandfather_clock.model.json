@@ -1,0 +1,290 @@
+{
+  "version": 1,
+  "id": "wd_grandfather_clock",
+  "displayName": "Grandfather Clock",
+  "source": "modelled:wd_grandfather_clock",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Wood_Heavy",
+  "realMaterial": "Oak",
+  "massKg": 72.85517,
+  "massRange": [
+    43.33333,
+    97.5
+  ],
+  "boundsMin": {
+    "x": -0.25,
+    "y": 0,
+    "z": -0.1550000011920929
+  },
+  "boundsMax": {
+    "x": 0.25,
+    "y": 2.1002001762390137,
+    "z": 0.1550000011920929
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.618721,
+  "flutters": false,
+  "shell": [
+    "wd_grandfather_clock_Shell_0",
+    "wd_grandfather_clock_Shell_1",
+    "wd_grandfather_clock_Shell_2",
+    "wd_grandfather_clock_Shell_3"
+  ],
+  "pieces": "wd_grandfather_clock_Fractured.fbx",
+  "graph": "wd_grandfather_clock.break.json",
+  "interior": "wood",
+  "anchor": "none",
+  "strength": 0.03,
+  "breaksAfterBlows": 3,
+  "phoneTextureMax": 512,
+  "weapon": null,
+  "machine": {
+    "joltSpin": 240,
+    "slowing": 75,
+    "roadWheelRadius": 0,
+    "walkSpeed": 0,
+    "clock": { "hour": 10, "minute": 6, "second": 7, "pendulum": 0, "hourAt": 300, "minuteAt": 60, "secondAt": 180, "swing": 7.5 },
+    "wheels": [
+      {
+        "part": "wd_grandfather_clock_g1_great",
+        "piece": 35,
+        "centre": {
+          "x": 0.06199999898672104,
+          "y": 1.4275351762771606,
+          "z": 0.014000004157423973
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 26,
+        "drivenBy": -1,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_grandfather_clock_g2_centre",
+        "piece": 33,
+        "centre": {
+          "x": 0,
+          "y": 1.4955058097839355,
+          "z": 0.014000004157423973
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 20,
+        "drivenBy": 0,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_grandfather_clock_g3_strike",
+        "piece": 34,
+        "centre": {
+          "x": -0.06199999898672104,
+          "y": 1.4330557584762573,
+          "z": 0.014000004157423973
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 24,
+        "drivenBy": 1,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_grandfather_clock_g4_escape",
+        "piece": 31,
+        "centre": {
+          "x": -0.0600404366850853,
+          "y": 1.5274298191070557,
+          "z": 0.014000004157423973
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 14,
+        "drivenBy": 1,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_grandfather_clock_g5_rise",
+        "piece": 28,
+        "centre": {
+          "x": 0.041999999433755875,
+          "y": 1.59064781665802,
+          "z": 0.014000004157423973
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 32,
+        "drivenBy": 1,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_grandfather_clock_g6_minute",
+        "piece": 23,
+        "centre": {
+          "x": 0,
+          "y": 1.7200000286102295,
+          "z": 0.014000004157423973
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 36,
+        "drivenBy": 4,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_grandfather_clock_minute_hand",
+        "piece": 13,
+        "centre": {
+          "x": 0,
+          "y": 1.7200000286102295,
+          "z": 0.10475000739097595
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 0,
+        "drivenBy": 5,
+        "sameShaft": true,
+        "onFloor": false
+      },
+      {
+        "part": "wd_grandfather_clock_second_hand",
+        "piece": 24,
+        "centre": {
+          "x": 0,
+          "y": 1.7200000286102295,
+          "z": 0.10950000584125519
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 0,
+        "drivenBy": 6,
+        "sameShaft": true,
+        "onFloor": false
+      },
+      {
+        "part": "wd_grandfather_clock_g7_pinion",
+        "piece": 27,
+        "centre": {
+          "x": 0.041999999433755875,
+          "y": 1.59064781665802,
+          "z": 0.03200000524520874
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 10,
+        "drivenBy": 4,
+        "sameShaft": true,
+        "onFloor": false
+      },
+      {
+        "part": "wd_grandfather_clock_g8_hour",
+        "piece": 22,
+        "centre": {
+          "x": 0,
+          "y": 1.7200000286102295,
+          "z": 0.03200000524520874
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 40,
+        "drivenBy": 8,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_grandfather_clock_hour_hand",
+        "piece": 15,
+        "centre": {
+          "x": 0,
+          "y": 1.7200000286102295,
+          "z": 0.09925000369548798
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 0,
+        "drivenBy": 9,
+        "sameShaft": true,
+        "onFloor": false
+      }
+    ],
+    "swings": [
+      {
+        "part": "wd_grandfather_clock_pendulum",
+        "pieces": [
+          46
+        ],
+        "centre": {
+          "x": 0,
+          "y": 1.5149999856948853,
+          "z": -0.038999997079372406
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "drivenBy": 3,
+        "carriedBy": -1,
+        "angles": [
+          0,
+          2.87,
+          5.303,
+          6.929,
+          7.5,
+          6.929,
+          5.303,
+          2.87,
+          0,
+          -2.87,
+          -5.303,
+          -6.929,
+          -7.5,
+          -6.929,
+          -5.303,
+          -2.87
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "vintage_microwave",
+  "displayName": "Microwave",
+  "source": "polyhaven:vintage_microwave",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Electronics",
+  "realMaterial": "Electronics",
+  "massKg": 18,
+  "massRange": [
+    8,
+    18
+  ],
+  "boundsMin": {
+    "x": -0.26006942987442017,
+    "y": 0,
+    "z": -0.17885276675224304
+  },
+  "boundsMax": {
+    "x": 0.26006942987442017,
+    "y": 0.2523096203804016,
+    "z": 0.17885276675224304
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.135848,
+  "flutters": false,
+  "shell": [
+    "vintage_microwave_Shell"
+  ],
+  "pieces": "vintage_microwave_Fractured.fbx",
+  "graph": "vintage_microwave.break.json",
+  "interior": "electronics",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "wd_plant",
+  "displayName": "Potted Plant",
+  "source": "modelled:wd_plant",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Ceramic",
+  "realMaterial": "Porcelain",
+  "massKg": 13.5,
+  "massRange": [
+    6,
+    13.5
+  ],
+  "boundsMin": {
+    "x": -0.4598957300186157,
+    "y": 0,
+    "z": -0.4146554470062256
+  },
+  "boundsMax": {
+    "x": 0.4598957300186157,
+    "y": 1.471274495124817,
+    "z": 0.4146554470062256
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 1.112068,
+  "flutters": false,
+  "shell": [
+    "wd_plant_Shell_0",
+    "wd_plant_Shell_1",
+    "wd_plant_Shell_2",
+    "wd_plant_Shell_3"
+  ],
+  "pieces": "wd_plant_Fractured.fbx",
+  "graph": "wd_plant.break.json",
+  "interior": "porcelain",
+  "anchor": "none",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

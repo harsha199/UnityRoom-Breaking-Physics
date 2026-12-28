@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "suv_taillight_r",
+  "displayName": "SUV Tail Light (right)",
+  "source": "modelled:suv_taillight_r",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Plastic",
+  "realMaterial": "ABS",
+  "massKg": 1.2,
+  "massRange": [
+    0.53333,
+    1.2
+  ],
+  "boundsMin": {
+    "x": -0.1348542422056198,
+    "y": 0,
+    "z": -0.017354164272546768
+  },
+  "boundsMax": {
+    "x": 0.1348542422056198,
+    "y": 0.2297084778547287,
+    "z": 0.017354164272546768
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.026429,
+  "flutters": false,
+  "shell": [
+    "suv_taillight_r_Shell"
+  ],
+  "pieces": "suv_taillight_r_Fractured.fbx",
+  "graph": "suv_taillight_r.break.json",
+  "interior": "plastic",
+  "anchor": "car",
+  "phoneTextureMax": 256,
+  "weapon": null,
+  "strength": 0.1
+}

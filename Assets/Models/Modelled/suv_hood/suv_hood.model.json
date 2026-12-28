@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "suv_hood",
+  "displayName": "SUV Hood",
+  "source": "modelled:suv_hood",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Sheet_Metal",
+  "realMaterial": "Steel",
+  "massKg": 33,
+  "massRange": [
+    14.66667,
+    33
+  ],
+  "boundsMin": {
+    "x": -0.9300000071525574,
+    "y": 0,
+    "z": -0.7250000238418579
+  },
+  "boundsMax": {
+    "x": 0.9300000071525574,
+    "y": 0.06599998474121094,
+    "z": 0.7250000238418579
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.97182,
+  "flutters": false,
+  "shell": [
+    "suv_hood_Shell"
+  ],
+  "pieces": "suv_hood_Fractured.fbx",
+  "graph": "suv_hood.break.json",
+  "interior": "metal",
+  "anchor": "car",
+  "phoneTextureMax": 512,
+  "weapon": null,
+  "strength": 0.4
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "window_pane",
+  "displayName": "Window Pane",
+  "source": "modelled:window_pane",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Glass",
+  "realMaterial": "Glass",
+  "massKg": 1.5,
+  "massRange": [
+    1,
+    2.25
+  ],
+  "boundsMin": {
+    "x": -0.25,
+    "y": 0,
+    "z": -0.0020000000949949026
+  },
+  "boundsMax": {
+    "x": 0.25,
+    "y": 0.30000001192092896,
+    "z": 0.0020000000949949026
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.051067,
+  "flutters": false,
+  "shell": [
+    "window_pane_Shell"
+  ],
+  "pieces": "window_pane_Fractured.fbx",
+  "graph": "window_pane.break.json",
+  "interior": "glass",
+  "anchor": "none",
+  "phoneTextureMax": 2048,
+  "weapon": null
+}

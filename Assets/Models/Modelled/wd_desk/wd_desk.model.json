@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "wd_desk",
+  "displayName": "Writing Desk",
+  "source": "modelled:wd_desk",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Wood_Heavy",
+  "realMaterial": "Oak",
+  "massKg": 90,
+  "massRange": [
+    40,
+    90
+  ],
+  "boundsMin": {
+    "x": -1.3350000381469727,
+    "y": 0,
+    "z": -0.5100002288818359
+  },
+  "boundsMax": {
+    "x": 1.3350000381469727,
+    "y": 0.8300000429153442,
+    "z": 0.5100002288818359
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 1.928701,
+  "flutters": false,
+  "shell": [
+    "wd_desk_Shell_0",
+    "wd_desk_Shell_1",
+    "wd_desk_Shell_2",
+    "wd_desk_Shell_3"
+  ],
+  "pieces": "wd_desk_Fractured.fbx",
+  "graph": "wd_desk.break.json",
+  "interior": "wood",
+  "anchor": "none",
+  "breaksWholeAt": 40,
+  "phoneTextureMax": 512,
+  "weapon": null
+}

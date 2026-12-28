@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "suv_quarter",
+  "displayName": "SUV Rear Fender",
+  "source": "modelled:suv_quarter",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Sheet_Metal",
+  "realMaterial": "Steel",
+  "massKg": 24,
+  "massRange": [
+    10.66667,
+    24
+  ],
+  "boundsMin": {
+    "x": -0.08300000429153442,
+    "y": 0,
+    "z": -0.6700000166893005
+  },
+  "boundsMax": {
+    "x": 0.08300000429153442,
+    "y": 0.2120000123977661,
+    "z": 0.6700000166893005
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.180571,
+  "flutters": false,
+  "shell": [
+    "suv_quarter_Shell"
+  ],
+  "pieces": "suv_quarter_Fractured.fbx",
+  "graph": "suv_quarter.break.json",
+  "interior": "metal",
+  "anchor": "car",
+  "phoneTextureMax": 256,
+  "weapon": null,
+  "strength": 0.25
+}

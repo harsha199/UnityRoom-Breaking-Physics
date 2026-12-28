@@ -1,0 +1,148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84cf783cf2dc28d49a54a84c4b6a2282, type: 3}
+  m_Name: brass_pan_01_Fractured_Graph
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.BreakGraph
+  material: 12
+  pieces:
+  - name: brass_pan_01_piece_00
+    centroid: {x: 0.00050760625, y: 0.34863782, z: 0.013035718}
+    volume: 0.00003910877
+    massFraction: 0.21031521
+    chunk: 0
+    anchor: 1
+    material: 12
+    hasMaterial: 0
+  - name: brass_pan_01_piece_01
+    centroid: {x: 0.0005078277, y: 0.22894074, z: 0.012674932}
+    volume: 0.0000029928287
+    massFraction: 0.016094534
+    chunk: 1
+    anchor: 0
+    material: 12
+    hasMaterial: 0
+  - name: brass_pan_01_piece_02
+    centroid: {x: 0.047107644, y: 0.15375596, z: -0.0011345001}
+    volume: 0.00002196343
+    massFraction: 0.11811272
+    chunk: 2
+    anchor: 0
+    material: 12
+    hasMaterial: 0
+  - name: brass_pan_01_piece_03
+    centroid: {x: -0.0340916, y: 0.15132308, z: -0.005564433}
+    volume: 0.000033742926
+    massFraction: 0.18145931
+    chunk: 2
+    anchor: 0
+    material: 12
+    hasMaterial: 0
+  - name: brass_pan_01_piece_04
+    centroid: {x: 0.0807725, y: 0.08331692, z: 0.009908883}
+    volume: 0.000012182124
+    massFraction: 0.0655118
+    chunk: 2
+    anchor: 0
+    material: 12
+    hasMaterial: 0
+  - name: brass_pan_01_piece_05
+    centroid: {x: -0.06309768, y: 0.07438419, z: -0.004131584}
+    volume: 0.000028078308
+    massFraction: 0.1509967
+    chunk: 2
+    anchor: 0
+    material: 12
+    hasMaterial: 0
+  - name: brass_pan_01_piece_06
+    centroid: {x: 0.030777112, y: 0.06920502, z: -0.017370788}
+    volume: 0.000030627085
+    massFraction: 0.16470326
+    chunk: 2
+    anchor: 0
+    material: 12
+    hasMaterial: 0
+  - name: brass_pan_01_piece_07
+    centroid: {x: -0.008625481, y: 0.018096061, z: 0.005150508}
+    volume: 0.00001725766
+    massFraction: 0.09280651
+    chunk: 2
+    anchor: 0
+    material: 12
+    hasMaterial: 0
+  bonds:
+  - a: 2
+    b: 3
+    area: 0.0003142799
+    centroid: {x: 0.011650019, y: 0.16649406, z: -0.007385926}
+    normal: {x: -0.98168075, y: 0.034898415, z: -0.18731003}
+    betweenChunks: 0
+  - a: 2
+    b: 4
+    area: 0.0001789161
+    centroid: {x: 0.078833826, y: 0.12133168, z: 0.004380646}
+    normal: {x: 0.4162937, y: -0.8968347, z: 0.14962319}
+    betweenChunks: 0
+  - a: 2
+    b: 6
+    area: 0.00019262549
+    centroid: {x: 0.04071688, y: 0.12125099, z: -0.022580286}
+    normal: {x: -0.24450767, y: -0.90083104, z: -0.35877493}
+    betweenChunks: 0
+  - a: 3
+    b: 5
+    area: 0.00035422845
+    centroid: {x: -0.062150303, y: 0.11427509, z: -0.00815458}
+    normal: {x: -0.32272536, y: -0.94059396, z: 0.105505325}
+    betweenChunks: 0
+  - a: 3
+    b: 6
+    area: 0.00014541148
+    centroid: {x: -0.0033363567, y: 0.1137337, z: -0.022394978}
+    normal: {x: 0.6659541, y: -0.7366635, z: -0.11760916}
+    betweenChunks: 0
+  - a: 4
+    b: 6
+    area: 0.00034479526
+    centroid: {x: 0.06847358, y: 0.06469569, z: -0.00012435732}
+    normal: {x: -0.7437486, y: -0.25193194, z: -0.6191674}
+    betweenChunks: 0
+  - a: 5
+    b: 6
+    area: 0.00017565019
+    centroid: {x: -0.019465953, y: 0.07337774, z: -0.022366513}
+    normal: {x: 0.976195, y: 0.034872614, z: -0.21407303}
+    betweenChunks: 0
+  - a: 5
+    b: 7
+    area: 0.0002604527
+    centroid: {x: -0.04276479, y: 0.033902667, z: -0.0025059304}
+    normal: {x: 0.6543178, y: -0.7196005, z: 0.23247232}
+    betweenChunks: 0
+  - a: 6
+    b: 7
+    area: 0.00033717486
+    centroid: {x: 0.019034611, y: 0.028533423, z: -0.006358086}
+    normal: {x: -0.57259583, y: -0.6793251, z: 0.45896778}
+    betweenChunks: 0
+  - a: 0
+    b: 1
+    area: 0.00011573625
+    centroid: {x: 0.000490539, y: 0.26750955, z: 0.012954619}
+    normal: {x: 0.004186689, y: -0.9996405, z: 0.02648214}
+    betweenChunks: 1
+  - a: 1
+    b: 3
+    area: 0.0001829148
+    centroid: {x: 0.00066545734, y: 0.18702891, z: 0.01085192}
+    normal: {x: 0.04597371, y: -0.81462485, z: 0.57816327}
+    betweenChunks: 1
+  size: {x: 0.19127035, y: 0.44981617, z: 0.052509382}

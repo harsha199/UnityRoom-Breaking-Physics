@@ -1,0 +1,123 @@
+{
+ "version": 1,
+ "sources": [
+  {
+   "id": "made",
+   "name": "Calm sounds: rain, wind, fire, hum, pad, beat; the piano piece",
+   "author": "Made for this kit",
+   "url": "Tools/ContentGen/audio/make_calm_sounds.py",
+   "licence": "CC0-1.0"
+  },
+  {
+   "id": "vcsl",
+   "name": "Piano samples: Grand Piano, Steinway B (Versilian Community Sample Library)",
+   "author": "Versilian Studios LLC",
+   "url": "https://github.com/sgossner/VCSL",
+   "licence": "CC0-1.0"
+  },
+  {
+   "id": "stream",
+   "name": "Stream recording (looped, filtered, mixed with wind)",
+   "author": "gluckose",
+   "url": "https://freesound.org/people/gluckose/sounds/333987/",
+   "licence": "CC0-1.0"
+  },
+  {
+   "id": "birds",
+   "name": "Birds recording (looped, filtered, mixed with a fire)",
+   "author": "kvgarlic",
+   "url": "https://freesound.org/people/kvgarlic/sounds/156826/",
+   "licence": "CC0-1.0"
+  },
+  {
+   "id": "waves",
+   "name": "oceanwavescrushing.wav (looped, levelled)",
+   "author": "Luftrum",
+   "url": "https://freesound.org/people/Luftrum/sounds/48412/",
+   "licence": "CC-BY-4.0"
+  }
+ ],
+ "sounds": [
+  {
+   "id": "rain",
+   "name": "Rain",
+   "file": "calm_rain.ogg",
+   "volume": 0.17,
+   "deepHz": 900,
+   "source": "made",
+   "licence": "CC0-1.0"
+  },
+  {
+   "id": "rumble",
+   "name": "Deep rumble",
+   "file": "calm_rumble.ogg",
+   "volume": 0.17,
+   "deepHz": 220,
+   "source": "made",
+   "licence": "CC0-1.0"
+  },
+  {
+   "id": "wind_stream",
+   "name": "Wind and stream",
+   "file": "calm_wind_stream.ogg",
+   "volume": 0.17,
+   "deepHz": 1000,
+   "source": "stream",
+   "licence": "CC0-1.0"
+  },
+  {
+   "id": "fire_birds",
+   "name": "Fire and birds",
+   "file": "calm_fire_birds.ogg",
+   "volume": 0.17,
+   "deepHz": 700,
+   "source": "birds",
+   "licence": "CC0-1.0"
+  },
+  {
+   "id": "waves",
+   "name": "Ocean waves",
+   "file": "calm_waves.ogg",
+   "volume": 0.17,
+   "deepHz": 1000,
+   "source": "waves",
+   "licence": "CC-BY-4.0"
+  },
+  {
+   "id": "piano",
+   "name": "Piano",
+   "file": "calm_piano.ogg",
+   "volume": 0.17,
+   "deepHz": 420,
+   "source": "vcsl",
+   "licence": "CC0-1.0"
+  },
+  {
+   "id": "hum",
+   "name": "Soft hum",
+   "file": "calm_hum.wav",
+   "volume": 0.17,
+   "deepHz": 180,
+   "source": "made",
+   "licence": "CC0-1.0"
+  },
+  {
+   "id": "pad",
+   "name": "Warm pad",
+   "file": "calm_pad.wav",
+   "volume": 0.17,
+   "deepHz": 260,
+   "source": "made",
+   "licence": "CC0-1.0"
+  },
+  {
+   "id": "beat",
+   "name": "Alpha beat",
+   "file": "calm_beat.wav",
+   "volume": 0.17,
+   "deepHz": 220,
+   "source": "made",
+   "licence": "CC0-1.0"
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a763026a1b8c584da092a55e670cd5c, type: 3}
+  m_Name: antique_katana_01
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.WeaponVoice
+  airBody:
+    clips:
+    - {fileID: 8300000, guid: 64ad05f19831745418092eafb100a994, type: 3}
+    volume: 1
+    pitchRange: {x: 1, y: 1}
+  airBright:
+    clips:
+    - {fileID: 8300000, guid: 6d931b683476885448f5c5db66547441, type: 3}
+    volume: 1
+    pitchRange: {x: 1, y: 1}
+  fullSpeed: 23.83
+  brightShare: 0.6
+  hit:
+    light:
+      clips:
+      - {fileID: 8300000, guid: 7d6803a9241fefe4f861e337df7938af, type: 3}
+      - {fileID: 8300000, guid: 80c311c1bb4709f4783c01fb29f2e231, type: 3}
+      - {fileID: 8300000, guid: 149facaea98eb4d44aeea573db0262e2, type: 3}
+      volume: 0.9
+      pitchRange: {x: 0.98, y: 1.02}
+    medium:
+      clips:
+      - {fileID: 8300000, guid: f6b2fa696eb905149ada4e6b2ef70da3, type: 3}
+      - {fileID: 8300000, guid: 1296b19d55a34cb4ab483c2428189a19, type: 3}
+      - {fileID: 8300000, guid: 9b074606ce938a54fba72c741d0ce291, type: 3}
+      volume: 0.9
+      pitchRange: {x: 0.98, y: 1.02}
+    heavy:
+      clips:
+      - {fileID: 8300000, guid: 5e2631f58527bd64084a3dc666d71e4a, type: 3}
+      - {fileID: 8300000, guid: 93badd44efd99ad42b93513dbb5fb361, type: 3}
+      - {fileID: 8300000, guid: f245c24cd985d4641a1b913be4c045a9, type: 3}
+      volume: 0.9
+      pitchRange: {x: 0.98, y: 1.02}
+    mediumAt: 0.25
+    heavyAt: 1
+    referenceSize: 0.3
+    thud:
+      clips: []
+      volume: 1
+      pitchRange: {x: 0.94, y: 1.06}
+  slice:
+    clips:
+    - {fileID: 8300000, guid: b981983e8c0a0b4439c591f5ba52ed7f, type: 3}
+    - {fileID: 8300000, guid: 9e3faf0bbd020a54d857ac17a784406a, type: 3}
+    - {fileID: 8300000, guid: 67e722162a3b56e48a20d912d69305eb, type: 3}
+    volume: 0.9
+    pitchRange: {x: 0.96, y: 1.04}
+  chop:
+    clips:
+    - {fileID: 8300000, guid: 9e23c61e96538be42a6a6fca855a7a34, type: 3}
+    - {fileID: 8300000, guid: 884e7f180faabea40bf4efd783007650, type: 3}
+    - {fileID: 8300000, guid: 3c0bc8dd8852bdd439223d067cd7c673, type: 3}
+    - {fileID: 8300000, guid: 9b519e2e5973ee64f83145cd9d24d227, type: 3}
+    - {fileID: 8300000, guid: d72c4a17208d53446ab19c9d96340055, type: 3}
+    volume: 1
+    pitchRange: {x: 1.0368, y: 1.1232}
+  release:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  flight:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  flightSpeed: 20
+  land:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  roll:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  rollThump:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  valveOn:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  hiss:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  sputter:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  valveOff:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}

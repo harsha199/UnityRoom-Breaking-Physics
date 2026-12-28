@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a149e2eea81f52448a68b9dca120e594, type: 3}
+  m_Name: Feel
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.FeelProfile
+  referenceImpulse: 45
+  resistanceShare: 0.65
+  breakBonus: 0.1
+  hitStopThreshold: 0.12
+  minHitStop: 0.02
+  maxHitStop: 0.11
+  breakCrunch: 0.015
+  upgradeRatio: 1.5
+  minGapBetweenStops: 0.05
+  traumaPerHit: 0.8
+  traumaPerExtraHit: 0.25
+  kickDegrees: 2.2
+  fovPunch: 3
+  flashMinWeight: 0.15
+  sparkColor: {r: 1, g: 0.62, b: 0.28, a: 1}
+  neutralFlashColor: {r: 1, g: 0.92, b: 0.82, a: 1}
+  sparkEffect: {fileID: 3818084284081900840, guid: 9e7458f042b344a4aa2908ff4db2b983, type: 3}
+  hapticMin: 0.6
+  punchSounds:
+    clips:
+    - {fileID: 8300000, guid: a80d6c81ae6e965499e60b28277a670c, type: 3}
+    - {fileID: 8300000, guid: 585ac075f88d97144a73ca12fb9b7417, type: 3}
+    volume: 0.9
+    pitchRange: {x: 0.94, y: 1.06}
+  punchThreshold: 0.35
+  slowMotion: 1
+  slowMoScale: 0.25
+  slowMoHold: 0.35
+  slowMoEaseOut: 0.3
+  slowMoMinMass: 5
+  slowMoMinBreaks: 3
+  slowMoMinWeight: 0.45
+  slowMoCooldown: 8
+  contentVersion: 2

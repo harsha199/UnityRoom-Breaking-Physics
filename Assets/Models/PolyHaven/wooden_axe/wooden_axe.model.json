@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "wooden_axe",
+  "displayName": "Axe",
+  "source": "polyhaven:wooden_axe",
+  "licence": "CC0",
+  "kind": "weapon",
+  "material": "Metal",
+  "realMaterial": "Steel",
+  "massKg": 1.824,
+  "massRange": [
+    1.40351,
+    1.824
+  ],
+  "boundsMin": {
+    "x": -0.02358247898519039,
+    "y": 0,
+    "z": -0.10717274993658066
+  },
+  "boundsMax": {
+    "x": 0.02358247898519039,
+    "y": 0.630334734916687,
+    "z": 0.10717274993658066
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.058316,
+  "flutters": false,
+  "shell": [
+    "wooden_axe_Shell_0",
+    "wooden_axe_Shell_1",
+    "wooden_axe_Shell_2",
+    "wooden_axe_Shell_3",
+    "wooden_axe_Shell_4"
+  ],
+  "pieces": null,
+  "graph": null,
+  "interior": null,
+  "anchor": "none",
+  "phoneTextureMax": 2048,
+  "weapon": {
+    "group": "blade",
+    "kind": "blade, heavy",
+    "grip": {
+      "x": -0.0004181663680355996,
+      "y": 0.09000000357627869,
+      "z": -0.0715680718421936
+    },
+    "sweetSpot": {
+      "x": -0.00013070930435787886,
+      "y": 0.5601030588150024,
+      "z": -0.04000464826822281
+    },
+    "edgeFrom": {
+      "x": -0.00010187667066929862,
+      "y": 0.492449015378952,
+      "z": 0.08326331526041031
+    },
+    "edgeTo": {
+      "x": -0.00011686452489811927,
+      "y": 0.6027575731277466,
+      "z": 0.10504783689975739
+    },
+    "edgeDirection": {
+      "x": 0,
+      "y": 0,
+      "z": 1
+    },
+    "thumbnail": "wooden_axe_thumb.png"
+  },
+  "massParts": [
+    {
+      "name": "wooden_axe_Mass_head",
+      "material": "Steel",
+      "boundsMin": {
+        "x": -0.02358247898519039,
+        "y": 0.4885094165802002,
+        "z": -0.10717274993658066
+      },
+      "boundsMax": {
+        "x": 0.02358247898519039,
+        "y": 0.630334734916687,
+        "z": 0.10717274993658066
+      }
+    },
+    {
+      "name": "wooden_axe_Mass_handle",
+      "material": "Oak",
+      "boundsMin": {
+        "x": -0.0178520604968071,
+        "y": 0,
+        "z": -0.10162508487701416
+      },
+      "boundsMax": {
+        "x": 0.0175520908087492,
+        "y": 0.4885094165802002,
+        "z": -0.04137469828128815
+      }
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84cf783cf2dc28d49a54a84c4b6a2282, type: 3}
+  m_Name: suv_taillight_Fractured_Graph
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.BreakGraph
+  material: 14
+  pieces:
+  - name: suv_taillight_piece_00
+    centroid: {x: 0.01651945, y: 0.19737436, z: -0.00037712423}
+    volume: 0.00023499597
+    massFraction: 0.115692765
+    chunk: 0
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_taillight_piece_01
+    centroid: {x: -0.06883553, y: 0.19122498, z: 0.00046264523}
+    volume: 0.00019204945
+    massFraction: 0.094549425
+    chunk: 0
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_taillight_piece_02
+    centroid: {x: 0.10483955, y: 0.18015538, z: 0.0002335301}
+    volume: 0.0001852611
+    massFraction: 0.09120739
+    chunk: 0
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_taillight_piece_03
+    centroid: {x: -0.10969371, y: 0.15006019, z: 0.00028580672}
+    volume: 0.00015713103
+    massFraction: 0.07735845
+    chunk: 1
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_taillight_piece_04
+    centroid: {x: 0.033052657, y: 0.1344681, z: 0.000005503239}
+    volume: 0.00022264052
+    massFraction: 0.109609954
+    chunk: 0
+    anchor: 1
+    material: 14
+    hasMaterial: 0
+  - name: suv_taillight_piece_05
+    centroid: {x: -0.05572617, y: 0.09078676, z: -0.00025642692}
+    volume: 0.00030294576
+    massFraction: 0.14914568
+    chunk: 1
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_taillight_piece_06
+    centroid: {x: 0.10462136, y: 0.09352622, z: 0.00055152405}
+    volume: 0.00012567801
+    massFraction: 0.06187356
+    chunk: 2
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_taillight_piece_07
+    centroid: {x: 0.060093943, y: 0.052533634, z: -0.001071346}
+    volume: 0.00022948484
+    massFraction: 0.11297954
+    chunk: 2
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_taillight_piece_08
+    centroid: {x: 0.010609156, y: 0.035973545, z: 0.00093452825}
+    volume: 0.00010155666
+    massFraction: 0.04999818
+    chunk: 2
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_taillight_piece_09
+    centroid: {x: -0.11112634, y: 0.038217608, z: -0.00044720096}
+    volume: 0.000114868526
+    massFraction: 0.05655185
+    chunk: 1
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_taillight_piece_10
+    centroid: {x: 0.11519821, y: 0.023477864, z: 0.0003580935}
+    volume: 0.000056362514
+    massFraction: 0.027748285
+    chunk: 2
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_taillight_piece_11
+    centroid: {x: -0.046860192, y: 0.024787836, z: 0.0009249904}
+    volume: 0.00010823274
+    massFraction: 0.05328494
+    chunk: 1
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  bonds:
+  - a: 0
+    b: 1
+    area: 0.002757498
+    centroid: {x: -0.03337134, y: 0.19087727, z: -0.000097835706}
+    normal: {x: -0.91483456, y: -0.3113106, z: 0.25722256}
+    betweenChunks: 0
+  - a: 0
+    b: 2
+    area: 0.001919585
+    centroid: {x: 0.07310663, y: 0.20057108, z: 0.00008175615}
+    normal: {x: 0.96613413, y: -0.23280795, z: 0.1112894}
+    betweenChunks: 0
+  - a: 0
+    b: 4
+    area: 0.0030582445
+    centroid: {x: 0.022831205, y: 0.16334975, z: -0.00041537336}
+    normal: {x: 0.2159676, y: -0.97627634, z: 0.015573942}
+    betweenChunks: 0
+  - a: 1
+    b: 3
+    area: 0.0030752055
+    centroid: {x: -0.09752778, y: 0.1839971, z: 0.00016705076}
+    normal: {x: -0.6462498, y: -0.7627788, z: -0.023014862}
+    betweenChunks: 1
+  - a: 1
+    b: 4
+    area: 0.00093938253
+    centroid: {x: -0.027306458, y: 0.14206995, z: 0.0009000109}
+    normal: {x: 0.8494447, y: -0.49536178, z: -0.18182527}
+    betweenChunks: 0
+  - a: 1
+    b: 5
+    area: 0.0012725836
+    centroid: {x: -0.04847295, y: 0.14243701, z: 0.00014461698}
+    normal: {x: -0.6462498, y: -0.7627788, z: -0.023014862}
+    betweenChunks: 1
+  - a: 2
+    b: 4
+    area: 0.002159919
+    centroid: {x: 0.08583381, y: 0.14803149, z: 0.00014556246}
+    normal: {x: -0.7862883, y: -0.6099384, z: -0.098619826}
+    betweenChunks: 0
+  - a: 2
+    b: 6
+    area: 0.0009754975
+    centroid: {x: 0.11960864, y: 0.1267571, z: 0.00013686408}
+    normal: {x: 0.2644882, y: -0.9602014, z: -0.08977356}
+    betweenChunks: 1
+  - a: 3
+    b: 5
+    area: 0.0030607497
+    centroid: {x: -0.09351542, y: 0.122102566, z: 0.00007286933}
+    normal: {x: 0.7165335, y: -0.68215024, z: -0.14577672}
+    betweenChunks: 0
+  - a: 3
+    b: 9
+    area: 0.00029761114
+    centroid: {x: -0.12941925, y: 0.089276746, z: 0.0005729304}
+    normal: {x: -0.016472872, y: -0.9889362, z: -0.14742427}
+    betweenChunks: 0
+  - a: 4
+    b: 5
+    area: 0.0018537478
+    centroid: {x: -0.013778805, y: 0.113052815, z: -0.00017880113}
+    normal: {x: -0.6462498, y: -0.7627788, z: -0.023014862}
+    betweenChunks: 1
+  - a: 4
+    b: 6
+    area: 0.0019504399
+    centroid: {x: 0.07753902, y: 0.11514251, z: 0.00042016237}
+    normal: {x: 0.2644882, y: -0.9602014, z: -0.08977356}
+    betweenChunks: 1
+  - a: 4
+    b: 7
+    area: 0.0013430652
+    centroid: {x: 0.031141143, y: 0.102564774, z: -0.0017467719}
+    normal: {x: 0.2644882, y: -0.9602014, z: -0.08977356}
+    betweenChunks: 1
+  - a: 4
+    b: 8
+    area: 0.00020047638
+    centroid: {x: 0.010880197, y: 0.09626835, z: 0.0059064403}
+    normal: {x: 0.2644882, y: -0.9602014, z: -0.08977356}
+    betweenChunks: 1
+  - a: 5
+    b: 8
+    area: 0.001647304
+    centroid: {x: 0.0005568475, y: 0.07249794, z: -0.00059792545}
+    normal: {x: 0.9641745, y: -0.25466955, z: -0.07423554}
+    betweenChunks: 1
+  - a: 5
+    b: 9
+    area: 0.0020619188
+    centroid: {x: -0.10327933, y: 0.066838495, z: -0.0007736509}
+    normal: {x: -0.72200066, y: -0.68930984, z: -0.059724253}
+    betweenChunks: 0
+  - a: 5
+    b: 11
+    area: 0.0026599076
+    centroid: {x: -0.043840658, y: 0.047103465, z: 0.00057913084}
+    normal: {x: 0.058994457, y: -0.9791832, z: 0.19421619}
+    betweenChunks: 0
+  - a: 6
+    b: 7
+    area: 0.0030227632
+    centroid: {x: 0.08241059, y: 0.08004649, z: 0.00004455146}
+    normal: {x: -0.619471, y: -0.728484, z: -0.29251802}
+    betweenChunks: 0
+  - a: 6
+    b: 10
+    area: 0.0006198099
+    centroid: {x: 0.12428556, y: 0.053308204, z: 0.0013760612}
+    normal: {x: 0.1308839, y: -0.98376167, z: -0.122810304}
+    betweenChunks: 0
+  - a: 7
+    b: 8
+    area: 0.003617099
+    centroid: {x: 0.026000492, y: 0.04954795, z: 0.000026146414}
+    normal: {x: -0.9002212, y: -0.25531086, z: 0.35272944}
+    betweenChunks: 0
+  - a: 7
+    b: 10
+    area: 0.0019973835
+    centroid: {x: 0.09930726, y: 0.026731942, z: -0.00022742602}
+    normal: {x: 0.83982736, y: -0.52121836, z: 0.15172817}
+    betweenChunks: 0
+  - a: 8
+    b: 11
+    area: 0.0016664388
+    centroid: {x: -0.011826857, y: 0.025311615, z: 0.00043753925}
+    normal: {x: -0.9641745, y: 0.25466955, z: 0.07423554}
+    betweenChunks: 1
+  - a: 9
+    b: 11
+    area: 0.0014889713
+    centroid: {x: -0.08320252, y: 0.023061404, z: 0.00040227833}
+    normal: {x: 0.9658419, y: -0.040632613, z: 0.2559267}
+    betweenChunks: 0
+  size: {x: 0.26970848, y: 0.22970848, z: 0.03470833}

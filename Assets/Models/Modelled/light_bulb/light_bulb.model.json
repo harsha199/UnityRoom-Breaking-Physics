@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "light_bulb",
+  "displayName": "Light Bulb",
+  "source": "modelled:light_bulb",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Glass",
+  "realMaterial": "Glass",
+  "massKg": 0.045,
+  "massRange": [
+    0.02,
+    0.045
+  ],
+  "boundsMin": {
+    "x": -0.029999990016222,
+    "y": 0,
+    "z": -0.029999982565641403
+  },
+  "boundsMax": {
+    "x": 0.029999990016222,
+    "y": 0.10999999940395355,
+    "z": 0.029999982565641403
+  },
+  "bodyClass": "SmallDebris",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.0056,
+  "flutters": false,
+  "shell": [
+    "light_bulb_Shell_0",
+    "light_bulb_Shell_1"
+  ],
+  "pieces": "light_bulb_Fractured.fbx",
+  "graph": "light_bulb.break.json",
+  "interior": "glass",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

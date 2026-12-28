@@ -1,0 +1,17 @@
+<!-- Stand-in for UnityEditor (asset database, prefabs, menus, dialogs) so the kit's editor tools can run. -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <WarningLevel>4</WarningLevel>
+    <LangVersion>12</LangVersion>
+    <AssemblyName>FakeUnityEditor</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs" />
+    <ProjectReference Include="../Engine/Engine.csproj" />
+  </ItemGroup>
+</Project>

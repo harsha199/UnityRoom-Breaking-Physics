@@ -1,0 +1,678 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84cf783cf2dc28d49a54a84c4b6a2282, type: 3}
+  m_Name: dishwasher_Fractured_Graph
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.BreakGraph
+  material: 10
+  pieces:
+  - name: dishwasher_piece_00
+    centroid: {x: -0.17805128, y: 0.801351, z: -0.13341653}
+    volume: 0.0042976188
+    massFraction: 0.047744192
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_01
+    centroid: {x: 0.20725448, y: 0.79363436, z: 0.13951702}
+    volume: 0.0048747044
+    massFraction: 0.054155294
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_02
+    centroid: {x: -0.21605992, y: 0.75806904, z: 0.11944782}
+    volume: 0.00635444
+    massFraction: 0.07059435
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_03
+    centroid: {x: 0.10297285, y: 0.77950937, z: 0.021604775}
+    volume: 0.003326181
+    massFraction: 0.03695205
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_04
+    centroid: {x: 0.03318191, y: 0.676187, z: -0.23651116}
+    volume: 0.012109121
+    massFraction: 0.1345257
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_05
+    centroid: {x: -0.2846889, y: 0.56164974, z: -0.13776396}
+    volume: 0.00015661065
+    massFraction: 0.0017398584
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_06
+    centroid: {x: -0.27275485, y: 0.55168843, z: -0.049760684}
+    volume: 0.0000017508752
+    massFraction: 0.000019451263
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_07
+    centroid: {x: -0.12370167, y: 0.5057382, z: 0.012587598}
+    volume: 0.000000064113145
+    massFraction: 0.00000071226185
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_08
+    centroid: {x: -0.24240354, y: 0.50544626, z: 0.11187243}
+    volume: 0.00000014091658
+    massFraction: 0.000001565506
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_09
+    centroid: {x: 0.046108466, y: 0.5039626, z: 0.061435707}
+    volume: 0.0000017212908
+    massFraction: 0.000019122597
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_10
+    centroid: {x: 0.018600594, y: 0.5040534, z: -0.038551237}
+    volume: 0.0000023526725
+    massFraction: 0.0000261369
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_11
+    centroid: {x: -0.014863085, y: 0.50402397, z: -0.08852298}
+    volume: 0.0000052459322
+    massFraction: 0.000058279435
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_12
+    centroid: {x: -0.034621164, y: 0.50401217, z: 0.011487887}
+    volume: 0.0000042900724
+    massFraction: 0.000047660353
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_13
+    centroid: {x: -0.0439128, y: 0.5040183, z: 0.11151589}
+    volume: 0.000009540148
+    massFraction: 0.00010598582
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_14
+    centroid: {x: -0.04832527, y: 0.50401545, z: -0.1385148}
+    volume: 0.000008139203
+    massFraction: 0.00009042209
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_15
+    centroid: {x: -0.08435062, y: 0.5040801, z: 0.061542943}
+    volume: 0.0000047693193
+    massFraction: 0.000052984524
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_16
+    centroid: {x: -0.098126784, y: 0.5040126, z: -0.03848624}
+    volume: 0.000003462468
+    massFraction: 0.00003846612
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_17
+    centroid: {x: -0.16658321, y: 0.5040188, z: -0.08847945}
+    volume: 0.0000023191355
+    massFraction: 0.000025764324
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_18
+    centroid: {x: -0.24306868, y: 0.502437, z: -0.14400499}
+    volume: 0.0000019708773
+    massFraction: 0.000021895366
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_19
+    centroid: {x: 0.048729345, y: 0.4998958, z: 0.2614971}
+    volume: 0.000016111413
+    massFraction: 0.00017898896
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_20
+    centroid: {x: -0.22388537, y: 0.4999193, z: 0.26151326}
+    volume: 0.0000034996283
+    massFraction: 0.000038878952
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_21
+    centroid: {x: -0.27064997, y: 0.47849664, z: 0.24396355}
+    volume: 0.000000005855766
+    massFraction: 0.00000006505435
+    chunk: 2
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_22
+    centroid: {x: -0.26804358, y: 0.42940047, z: -0.13565165}
+    volume: 0.0017700293
+    massFraction: 0.019664055
+    chunk: 2
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_23
+    centroid: {x: 0.23083779, y: 0.3342555, z: -0.1458635}
+    volume: 0.010078977
+    massFraction: 0.1119719
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_24
+    centroid: {x: -0.13083816, y: 0.09783935, z: -0.0012157375}
+    volume: 0.03231471
+    massFraction: 0.35899872
+    chunk: 2
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_25
+    centroid: {x: 0.15993445, y: 0.22396484, z: -0.03848732}
+    volume: 0.000002232012
+    massFraction: 0.00002479643
+    chunk: 2
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_26
+    centroid: {x: 0.12793845, y: 0.22394946, z: -0.08848177}
+    volume: 0.0000015527639
+    massFraction: 0.000017250355
+    chunk: 2
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_27
+    centroid: {x: 0.09596177, y: 0.22391015, z: -0.1384676}
+    volume: 0.00000087351583
+    massFraction: 0.000009704282
+    chunk: 2
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_28
+    centroid: {x: 0.06420693, y: 0.22359602, z: -0.18835431}
+    volume: 0.00000019426453
+    massFraction: 0.0000021581725
+    chunk: 2
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_29
+    centroid: {x: 0.120672114, y: 0.21990955, z: 0.2615056}
+    volume: 0.000010931179
+    massFraction: 0.0001214394
+    chunk: 2
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_30
+    centroid: {x: -0.15196407, y: 0.21988797, z: 0.2614929}
+    volume: 0.000008678038
+    massFraction: 0.00009640825
+    chunk: 2
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_31
+    centroid: {x: 0.23879294, y: 0.13043585, z: 0.19878662}
+    volume: 0.0025760327
+    massFraction: 0.028618312
+    chunk: 2
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: dishwasher_piece_32
+    centroid: {x: 0.18130368, y: 0.058432665, z: -0.06900542}
+    volume: 0.012065175
+    massFraction: 0.13403748
+    chunk: 2
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  bonds:
+  - a: 0
+    b: 2
+    area: 0.01841791
+    centroid: {x: -0.23037218, y: 0.76537246, z: -0.0357823}
+    normal: {x: -0.19098873, y: -0.06099741, z: 0.97969514}
+    betweenChunks: 0
+  - a: 0
+    b: 3
+    area: 0.013501656
+    centroid: {x: -0.00027219002, y: 0.82296765, z: -0.07682459}
+    normal: {x: 0.5459698, y: -0.52057946, z: 0.65644044}
+    betweenChunks: 0
+  - a: 0
+    b: 4
+    area: 0.03055781
+    centroid: {x: -0.13594069, y: 0.8016939, z: -0.2157227}
+    normal: {x: 0.28282252, y: -0.5749165, z: -0.7677776}
+    betweenChunks: 1
+  - a: 0
+    b: 5
+    area: 0.002897355
+    centroid: {x: -0.284845, y: 0.5953629, z: -0.11607193}
+    normal: {x: 0.28282252, y: -0.5749165, z: -0.7677776}
+    betweenChunks: 1
+  - a: 0
+    b: 6
+    area: 0.013501656
+    centroid: {x: -0.00027219002, y: 0.82296765, z: -0.07682459}
+    normal: {x: 0.5459698, y: -0.52057946, z: 0.65644044}
+    betweenChunks: 0
+  - a: 0
+    b: 22
+    area: 0.0008212356
+    centroid: {x: -0.28713977, y: 0.5556482, z: -0.07553132}
+    normal: {x: -0.18080223, y: -0.9585573, z: -0.22017826}
+    betweenChunks: 1
+  - a: 1
+    b: 2
+    area: 0.0041951914
+    centroid: {x: -0.012035377, y: 0.8310698, z: 0.22719102}
+    normal: {x: -0.98202974, y: -0.09849084, z: -0.1609881}
+    betweenChunks: 0
+  - a: 1
+    b: 3
+    area: 0.037875667
+    centroid: {x: 0.18552953, y: 0.7604937, z: 0.07028146}
+    normal: {x: -0.5485874, y: -0.62444377, z: -0.5559873}
+    betweenChunks: 0
+  - a: 1
+    b: 4
+    area: 0.0034392967
+    centroid: {x: 0.28723994, y: 0.8038529, z: -0.061454345}
+    normal: {x: 0.28282252, y: -0.5749165, z: -0.7677776}
+    betweenChunks: 1
+  - a: 2
+    b: 3
+    area: 0.012402495
+    centroid: {x: -0.055159066, y: 0.81173533, z: 0.08706513}
+    normal: {x: 0.79657584, y: -0.49814507, z: -0.34251782}
+    betweenChunks: 0
+  - a: 2
+    b: 6
+    area: 0.012402495
+    centroid: {x: -0.055159066, y: 0.81173533, z: 0.08706513}
+    normal: {x: 0.79657584, y: -0.49814507, z: -0.34251782}
+    betweenChunks: 0
+  - a: 2
+    b: 13
+    area: 0.012402495
+    centroid: {x: -0.055159066, y: 0.81173533, z: 0.08706513}
+    normal: {x: 0.79657584, y: -0.49814507, z: -0.34251782}
+    betweenChunks: 0
+  - a: 2
+    b: 19
+    area: 0.012402495
+    centroid: {x: -0.055159066, y: 0.81173533, z: 0.08706513}
+    normal: {x: 0.79657584, y: -0.49814507, z: -0.34251782}
+    betweenChunks: 0
+  - a: 2
+    b: 21
+    area: 0.000007986852
+    centroid: {x: -0.27086645, y: 0.47930434, z: 0.24347256}
+    normal: {x: -0.18080223, y: -0.9585573, z: -0.22017826}
+    betweenChunks: 1
+  - a: 2
+    b: 22
+    area: 0.0068951654
+    centroid: {x: -0.28473106, y: 0.524648, z: 0.057451606}
+    normal: {x: -0.18080223, y: -0.9585573, z: -0.22017826}
+    betweenChunks: 1
+  - a: 2
+    b: 24
+    area: 0.0025340382
+    centroid: {x: -0.28518015, y: 0.49093047, z: 0.20461151}
+    normal: {x: -0.18080223, y: -0.9585573, z: -0.22017826}
+    betweenChunks: 1
+  - a: 3
+    b: 4
+    area: 0.016293854
+    centroid: {x: 0.20826589, y: 0.789585, z: -0.079861715}
+    normal: {x: 0.28282252, y: -0.5749165, z: -0.7677776}
+    betweenChunks: 1
+  - a: 3
+    b: 23
+    area: 0.009788497
+    centroid: {x: 0.28486767, y: 0.5177581, z: 0.15190132}
+    normal: {x: 0.28282252, y: -0.5749165, z: -0.7677776}
+    betweenChunks: 1
+  - a: 4
+    b: 5
+    area: 0.004905501
+    centroid: {x: -0.28463504, y: 0.5629191, z: -0.16274601}
+    normal: {x: -0.46732524, y: -0.23021258, z: 0.85358614}
+    betweenChunks: 0
+  - a: 4
+    b: 16
+    area: 0.004905501
+    centroid: {x: -0.28463504, y: 0.5629191, z: -0.16274601}
+    normal: {x: -0.46732524, y: -0.23021258, z: 0.85358614}
+    betweenChunks: 0
+  - a: 4
+    b: 17
+    area: 0.004905501
+    centroid: {x: -0.28463504, y: 0.5629191, z: -0.16274601}
+    normal: {x: -0.46732524, y: -0.23021258, z: 0.85358614}
+    betweenChunks: 0
+  - a: 4
+    b: 18
+    area: 0.004905501
+    centroid: {x: -0.28463504, y: 0.5629191, z: -0.16274601}
+    normal: {x: -0.46732524, y: -0.23021258, z: 0.85358614}
+    betweenChunks: 0
+  - a: 4
+    b: 22
+    area: 0.009611642
+    centroid: {x: -0.24590984, y: 0.4143959, z: -0.25506762}
+    normal: {x: -0.52707994, y: -0.7008456, z: 0.4806269}
+    betweenChunks: 1
+  - a: 4
+    b: 23
+    area: 0.02677793
+    centroid: {x: 0.16103674, y: 0.5119648, z: -0.20216152}
+    normal: {x: 0.45076552, y: -0.8651056, z: 0.22000612}
+    betweenChunks: 0
+  - a: 5
+    b: 22
+    area: 0.003960137
+    centroid: {x: -0.28484553, y: 0.5262255, z: -0.13469759}
+    normal: {x: -0.52707994, y: -0.7008456, z: 0.4806269}
+    betweenChunks: 1
+  - a: 6
+    b: 22
+    area: 0.0002998598
+    centroid: {x: -0.2736912, y: 0.5467274, z: -0.047737822}
+    normal: {x: -0.18080223, y: -0.9585573, z: -0.22017826}
+    betweenChunks: 1
+  - a: 7
+    b: 12
+    area: 0.000029447701
+    centroid: {x: -0.119703144, y: 0.50541955, z: 0.012110688}
+    normal: {x: 0.28282252, y: -0.5749165, z: -0.7677776}
+    betweenChunks: 1
+  - a: 7
+    b: 22
+    area: 0.000046977813
+    centroid: {x: -0.12737486, y: 0.5053755, z: 0.012140319}
+    normal: {x: -0.18080223, y: -0.9585573, z: -0.22017826}
+    betweenChunks: 1
+  - a: 8
+    b: 13
+    area: 0.000019192308
+    centroid: {x: -0.2364707, y: 0.50489503, z: 0.11165517}
+    normal: {x: 0.79657584, y: -0.49814507, z: -0.34251782}
+    betweenChunks: 0
+  - a: 8
+    b: 22
+    area: 0.000083979896
+    centroid: {x: -0.24579462, y: 0.5048464, z: 0.11168572}
+    normal: {x: -0.18080223, y: -0.9585573, z: -0.22017826}
+    betweenChunks: 1
+  - a: 9
+    b: 15
+    area: 0.00008371031
+    centroid: {x: 0.011488232, y: 0.504, z: 0.061499994}
+    normal: {x: -0.28282252, y: 0.5749165, z: 0.7677776}
+    betweenChunks: 1
+  - a: 9
+    b: 23
+    area: 0.000035191315
+    centroid: {x: 0.08076454, y: 0.5039435, z: 0.061458092}
+    normal: {x: 0.7104012, y: -0.5654045, z: -0.41910374}
+    betweenChunks: 0
+  - a: 10
+    b: 16
+    area: 0.000053495893
+    centroid: {x: -0.028503438, y: 0.503977, z: -0.03841463}
+    normal: {x: -0.46732524, y: -0.23021258, z: 0.85358614}
+    betweenChunks: 0
+  - a: 10
+    b: 23
+    area: 0.000055461143
+    centroid: {x: 0.06569537, y: 0.5039135, z: -0.038478002}
+    normal: {x: 0.45076552, y: -0.8651056, z: 0.22000612}
+    betweenChunks: 0
+  - a: 11
+    b: 17
+    area: 0.000053495896
+    centroid: {x: -0.11983021, y: 0.503977, z: -0.08841463}
+    normal: {x: -0.46732524, y: -0.23021258, z: 0.85358614}
+    betweenChunks: 0
+  - a: 11
+    b: 23
+    area: 0.000055461172
+    centroid: {x: 0.09009897, y: 0.5039135, z: -0.088478}
+    normal: {x: 0.45076552, y: -0.8651056, z: 0.22000612}
+    betweenChunks: 0
+  - a: 12
+    b: 22
+    area: 0.00002801391
+    centroid: {x: -0.12120341, y: 0.50317127, z: 0.011143168}
+    normal: {x: -0.52707994, y: -0.7008456, z: 0.4806269}
+    betweenChunks: 1
+  - a: 12
+    b: 23
+    area: 0.00003519135
+    centroid: {x: 0.05126686, y: 0.5039435, z: 0.011458097}
+    normal: {x: 0.7104012, y: -0.5654045, z: -0.41910374}
+    betweenChunks: 0
+  - a: 13
+    b: 22
+    area: 0.000046657115
+    centroid: {x: -0.23268645, y: 0.50249344, z: 0.111165695}
+    normal: {x: -0.18080223, y: -0.9585573, z: -0.22017826}
+    betweenChunks: 1
+  - a: 13
+    b: 23
+    area: 0.0000837103
+    centroid: {x: 0.14722314, y: 0.504, z: 0.1115}
+    normal: {x: 0.28282252, y: -0.5749165, z: -0.7677776}
+    betweenChunks: 1
+  - a: 14
+    b: 18
+    area: 0.000053496
+    centroid: {x: -0.21115698, y: 0.503977, z: -0.13841462}
+    normal: {x: -0.46732524, y: -0.23021258, z: 0.85358614}
+    betweenChunks: 0
+  - a: 14
+    b: 23
+    area: 0.000055461238
+    centroid: {x: 0.11450258, y: 0.5039135, z: -0.138478}
+    normal: {x: 0.45076552, y: -0.8651056, z: 0.22000612}
+    betweenChunks: 0
+  - a: 15
+    b: 22
+    area: 0.00013179793
+    centroid: {x: -0.18019167, y: 0.504, z: 0.061499994}
+    normal: {x: -0.18080223, y: -0.9585573, z: -0.22017826}
+    betweenChunks: 1
+  - a: 16
+    b: 22
+    area: 0.000045215103
+    centroid: {x: -0.16757333, y: 0.504, z: -0.038499977}
+    normal: {x: -0.52707994, y: -0.7008456, z: 0.4806269}
+    betweenChunks: 1
+  - a: 17
+    b: 22
+    area: 0.000045215093
+    centroid: {x: -0.21316668, y: 0.504, z: -0.08849998}
+    normal: {x: -0.52707994, y: -0.7008456, z: 0.4806269}
+    betweenChunks: 1
+  - a: 18
+    b: 22
+    area: 0.00010653831
+    centroid: {x: -0.25649378, y: 0.50148034, z: -0.1396888}
+    normal: {x: -0.52707994, y: -0.7008456, z: 0.4806269}
+    betweenChunks: 1
+  - a: 19
+    b: 20
+    area: 0.000045193618
+    centroid: {x: -0.17511709, y: 0.4999498, z: 0.26153424}
+    normal: {x: -0.79657584, y: 0.49814507, z: 0.34251782}
+    betweenChunks: 0
+  - a: 21
+    b: 24
+    area: 0.000012415625
+    centroid: {x: -0.27093318, y: 0.47840756, z: 0.24341361}
+    normal: {x: -0.66560626, y: -0.6434739, z: -0.37803394}
+    betweenChunks: 0
+  - a: 22
+    b: 23
+    area: 0.0041648024
+    centroid: {x: -0.10265362, y: 0.29414076, z: -0.27332044}
+    normal: {x: 0.52707994, y: 0.7008456, z: -0.4806269}
+    betweenChunks: 1
+  - a: 22
+    b: 24
+    area: 0.022356197
+    centroid: {x: -0.24523452, y: 0.36825362, z: -0.13053006}
+    normal: {x: -0.24526691, y: -0.896663, z: 0.3685643}
+    betweenChunks: 0
+  - a: 23
+    b: 24
+    area: 0.0033727505
+    centroid: {x: -0.013950987, y: 0.22768308, z: -0.27295256}
+    normal: {x: -0.52707994, y: -0.7008456, z: 0.4806269}
+    betweenChunks: 1
+  - a: 23
+    b: 25
+    area: 0.000045215107
+    centroid: {x: 0.20473595, y: 0.22399999, z: -0.03849999}
+    normal: {x: -0.52707994, y: -0.7008456, z: 0.4806269}
+    betweenChunks: 1
+  - a: 23
+    b: 26
+    area: 0.00004521513
+    centroid: {x: 0.15914258, y: 0.22399999, z: -0.08849999}
+    normal: {x: -0.52707994, y: -0.7008456, z: 0.4806269}
+    betweenChunks: 1
+  - a: 23
+    b: 27
+    area: 0.000045215234
+    centroid: {x: 0.11354923, y: 0.22399999, z: -0.13849999}
+    normal: {x: -0.52707994, y: -0.7008456, z: 0.4806269}
+    betweenChunks: 1
+  - a: 23
+    b: 28
+    area: 0.000045215133
+    centroid: {x: 0.06795586, y: 0.22399999, z: -0.18849999}
+    normal: {x: -0.52707994, y: -0.7008456, z: 0.4806269}
+    betweenChunks: 1
+  - a: 23
+    b: 31
+    area: 0.009593839
+    centroid: {x: 0.28446344, y: 0.28153098, z: 0.13282433}
+    normal: {x: -0.52707994, y: -0.7008456, z: 0.4806269}
+    betweenChunks: 1
+  - a: 23
+    b: 32
+    area: 0.036000486
+    centroid: {x: 0.22444983, y: 0.098587975, z: -0.19975534}
+    normal: {x: -0.52707994, y: -0.7008456, z: 0.4806269}
+    betweenChunks: 1
+  - a: 24
+    b: 25
+    area: 0.063797526
+    centroid: {x: 0.078476176, y: 0.061253473, z: -0.059819467}
+    normal: {x: 0.9256316, y: -0.16395056, z: -0.34106648}
+    betweenChunks: 0
+  - a: 24
+    b: 26
+    area: 0.063797526
+    centroid: {x: 0.078476176, y: 0.061253473, z: -0.059819467}
+    normal: {x: 0.9256316, y: -0.16395056, z: -0.34106648}
+    betweenChunks: 0
+  - a: 24
+    b: 27
+    area: 0.063797526
+    centroid: {x: 0.078476176, y: 0.061253473, z: -0.059819467}
+    normal: {x: 0.9256316, y: -0.16395056, z: -0.34106648}
+    betweenChunks: 0
+  - a: 24
+    b: 28
+    area: 0.063797526
+    centroid: {x: 0.078476176, y: 0.061253473, z: -0.059819467}
+    normal: {x: 0.9256316, y: -0.16395056, z: -0.34106648}
+    betweenChunks: 0
+  - a: 24
+    b: 29
+    area: 0.015868472
+    centroid: {x: 0.13372941, y: 0.07602367, z: 0.2158436}
+    normal: {x: 0.66560626, y: 0.6434739, z: 0.37803394}
+    betweenChunks: 0
+  - a: 24
+    b: 31
+    area: 0.015868472
+    centroid: {x: 0.13372941, y: 0.07602367, z: 0.2158436}
+    normal: {x: 0.66560626, y: 0.6434739, z: 0.37803394}
+    betweenChunks: 0
+  - a: 24
+    b: 32
+    area: 0.063797526
+    centroid: {x: 0.078476176, y: 0.061253473, z: -0.059819467}
+    normal: {x: 0.9256316, y: -0.16395056, z: -0.34106648}
+    betweenChunks: 0
+  - a: 29
+    b: 30
+    area: 0.0000540861
+    centroid: {x: -0.031209914, y: 0.21983567, z: 0.26146218}
+    normal: {x: -0.66560626, y: -0.6434739, z: -0.37803394}
+    betweenChunks: 0
+  - a: 31
+    b: 32
+    area: 0.028703535
+    centroid: {x: 0.24065635, y: 0.076504536, z: 0.17177938}
+    normal: {x: 0.07280102, y: -0.7636932, z: -0.6414614}
+    betweenChunks: 0
+  size: {x: 0.6, y: 0.85, z: 0.577}

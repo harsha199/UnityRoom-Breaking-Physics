@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "monitor",
+  "displayName": "Monitor",
+  "source": "modelled:monitor",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Electronics",
+  "realMaterial": "Electronics",
+  "massKg": 6,
+  "massRange": [
+    2.66667,
+    6
+  ],
+  "boundsMin": {
+    "x": -0.27000001072883606,
+    "y": 0,
+    "z": -0.08999999612569809
+  },
+  "boundsMax": {
+    "x": 0.27000001072883606,
+    "y": 0.46000000834465027,
+    "z": 0.08999999612569809
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.1428,
+  "flutters": false,
+  "shell": [
+    "monitor_Shell_0",
+    "monitor_Shell_1"
+  ],
+  "pieces": "monitor_Fractured.fbx",
+  "graph": "monitor.break.json",
+  "interior": "electronics",
+  "anchor": "none",
+  "phoneTextureMax": 2048,
+  "weapon": null
+}

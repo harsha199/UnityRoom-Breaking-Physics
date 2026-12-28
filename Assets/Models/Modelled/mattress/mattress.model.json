@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "id": "mattress",
+  "displayName": "Mattress",
+  "source": "modelled:mattress",
+  "licence": "CC0",
+  "kind": "fixture",
+  "material": "Rubber_Mat",
+  "realMaterial": "Foam",
+  "massKg": 19.98309,
+  "massRange": [
+    16.66667,
+    37.5
+  ],
+  "boundsMin": {
+    "x": -0.699999988079071,
+    "y": 0,
+    "z": -1
+  },
+  "boundsMax": {
+    "x": 0.699999988079071,
+    "y": 0.22000019252300262,
+    "z": 1
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 1.182667,
+  "flutters": false,
+  "shell": [
+    "mattress_Shell"
+  ],
+  "pieces": null,
+  "graph": null,
+  "interior": null,
+  "anchor": "none",
+  "phoneTextureMax": 2048,
+  "weapon": null,
+  "soft": {
+    "kind": "surface",
+    "size": {
+      "x": 1.4,
+      "y": 0.22,
+      "z": 2
+    },
+    "kgPerSquareMetre": 0.3,
+    "fabric": "cotton",
+    "stuffing": "cotton",
+    "hangPoint": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "surfaceMesh": "mattress"
+  }
+}

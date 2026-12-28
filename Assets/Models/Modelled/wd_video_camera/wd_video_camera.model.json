@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "wd_video_camera",
+  "displayName": "Cine Camera",
+  "source": "modelled:wd_video_camera",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Electronics",
+  "realMaterial": "Electronics",
+  "massKg": 3,
+  "massRange": [
+    1.33333,
+    3
+  ],
+  "boundsMin": {
+    "x": -0.1269747018814087,
+    "y": 0,
+    "z": -0.10405373573303223
+  },
+  "boundsMax": {
+    "x": 0.1269747018814087,
+    "y": 0.2638835906982422,
+    "z": 0.10405373573303223
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.058259,
+  "flutters": false,
+  "shell": [
+    "wd_video_camera_Shell"
+  ],
+  "pieces": "wd_video_camera_Fractured.fbx",
+  "graph": "wd_video_camera.break.json",
+  "interior": "electronics",
+  "anchor": "none",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

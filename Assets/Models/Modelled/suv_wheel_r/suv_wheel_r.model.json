@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "suv_wheel_r",
+  "displayName": "SUV Wheel (right)",
+  "source": "modelled:suv_wheel_r",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Sheet_Metal",
+  "realMaterial": "Steel",
+  "massKg": 45,
+  "massRange": [
+    20,
+    45
+  ],
+  "boundsMin": {
+    "x": -0.10000002384185791,
+    "y": 0,
+    "z": -0.5
+  },
+  "boundsMax": {
+    "x": 0.10000002384185791,
+    "y": 1,
+    "z": 0.5
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.466667,
+  "flutters": false,
+  "shell": [
+    "suv_wheel_r_Shell"
+  ],
+  "pieces": "suv_wheel_r_Fractured.fbx",
+  "graph": "suv_wheel_r.break.json",
+  "interior": "metal",
+  "anchor": "car",
+  "phoneTextureMax": 256,
+  "weapon": null,
+  "strength": 0.3
+}

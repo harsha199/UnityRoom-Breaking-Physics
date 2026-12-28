@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "water_cooler",
+  "displayName": "Water Cooler",
+  "source": "modelled:water_cooler",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Plastic",
+  "realMaterial": "ABS",
+  "massKg": 18,
+  "massRange": [
+    8,
+    18
+  ],
+  "boundsMin": {
+    "x": -0.1599999964237213,
+    "y": 0,
+    "z": -0.16249999403953552
+  },
+  "boundsMax": {
+    "x": 0.1599999964237213,
+    "y": 1,
+    "z": 0.16249999403953552
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.249667,
+  "flutters": false,
+  "shell": [
+    "water_cooler_Shell"
+  ],
+  "pieces": "water_cooler_Fractured.fbx",
+  "graph": "water_cooler.break.json",
+  "interior": "plastic",
+  "anchor": "none",
+  "phoneTextureMax": 2048,
+  "weapon": null
+}

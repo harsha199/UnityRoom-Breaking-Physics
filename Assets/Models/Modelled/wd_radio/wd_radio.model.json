@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "wd_radio",
+  "displayName": "Valve Radio",
+  "source": "modelled:wd_radio",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Electronics",
+  "realMaterial": "Electronics",
+  "massKg": 7.23148,
+  "massRange": [
+    4.66667,
+    10.5
+  ],
+  "boundsMin": {
+    "x": -0.1669520139694214,
+    "y": 0,
+    "z": -0.2084970474243164
+  },
+  "boundsMax": {
+    "x": 0.1669520139694214,
+    "y": 0.3386960029602051,
+    "z": 0.2084970474243164
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.131187,
+  "flutters": false,
+  "shell": [
+    "wd_radio_Shell_0",
+    "wd_radio_Shell_1",
+    "wd_radio_Shell_2"
+  ],
+  "pieces": "wd_radio_Fractured.fbx",
+  "graph": "wd_radio.break.json",
+  "interior": "electronics",
+  "anchor": "none",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

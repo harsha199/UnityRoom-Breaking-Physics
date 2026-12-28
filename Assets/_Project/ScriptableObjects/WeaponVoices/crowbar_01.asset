@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a763026a1b8c584da092a55e670cd5c, type: 3}
+  m_Name: crowbar_01
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.WeaponVoice
+  airBody:
+    clips:
+    - {fileID: 8300000, guid: 3e3cf330293e0fc43b6e22f2baea7e38, type: 3}
+    volume: 1
+    pitchRange: {x: 1, y: 1}
+  airBright:
+    clips:
+    - {fileID: 8300000, guid: e14a5839604599045b5457922e1435dc, type: 3}
+    volume: 1
+    pitchRange: {x: 1, y: 1}
+  fullSpeed: 24.32
+  brightShare: 0.45
+  hit:
+    light:
+      clips:
+      - {fileID: 8300000, guid: d35f8a8f878012f45a59e36b03fdafd5, type: 3}
+      - {fileID: 8300000, guid: 4a76018905035034bb01ea275ed4d7fc, type: 3}
+      - {fileID: 8300000, guid: bad2620995d58b34388c801550c2f61e, type: 3}
+      volume: 0.9
+      pitchRange: {x: 0.98, y: 1.02}
+    medium:
+      clips:
+      - {fileID: 8300000, guid: 0a4f472c33afe1d48863269802433649, type: 3}
+      - {fileID: 8300000, guid: e36a876807e91c74ebadbdb711c6820a, type: 3}
+      - {fileID: 8300000, guid: 77eede554279f104381a7483256ed9b2, type: 3}
+      volume: 0.9
+      pitchRange: {x: 0.98, y: 1.02}
+    heavy:
+      clips:
+      - {fileID: 8300000, guid: b45ff0f3e119f4d4cbe568772d8d3df7, type: 3}
+      - {fileID: 8300000, guid: f227819e324b99d49beb0a28d5bbf513, type: 3}
+      - {fileID: 8300000, guid: 8b05e0442acd9ef428bfdd0b499fd491, type: 3}
+      volume: 0.9
+      pitchRange: {x: 0.98, y: 1.02}
+    mediumAt: 0.25
+    heavyAt: 1
+    referenceSize: 0.3
+    thud:
+      clips: []
+      volume: 1
+      pitchRange: {x: 0.94, y: 1.06}
+  slice:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  chop:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  release:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  flight:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  flightSpeed: 20
+  land:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  roll:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  rollThump:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  valveOn:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  hiss:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  sputter:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  valveOff:
+    clips: []
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}

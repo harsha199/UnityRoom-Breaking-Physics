@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "mouse",
+  "displayName": "Mouse",
+  "source": "modelled:mouse",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Electronics",
+  "realMaterial": "Electronics",
+  "massKg": 0.14828,
+  "massRange": [
+    0.06667,
+    0.15
+  ],
+  "boundsMin": {
+    "x": -0.029751485213637352,
+    "y": 0,
+    "z": -0.05454437434673309
+  },
+  "boundsMax": {
+    "x": 0.029751485213637352,
+    "y": 0.03399999812245369,
+    "z": 0.05454437434673309
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.004074,
+  "flutters": false,
+  "shell": [
+    "mouse_Shell"
+  ],
+  "pieces": "mouse_Fractured.fbx",
+  "graph": "mouse.break.json",
+  "interior": "plastic",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

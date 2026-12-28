@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "stationery_supplies_pen_fancy",
+  "displayName": "Fountain Pen",
+  "source": "polyhaven:stationery_supplies",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Plastic",
+  "realMaterial": "ABS",
+  "massKg": 0.01333,
+  "massRange": [
+    0.01333,
+    0.03
+  ],
+  "boundsMin": {
+    "x": -0.06563591212034225,
+    "y": 0,
+    "z": -0.005004962906241417
+  },
+  "boundsMax": {
+    "x": 0.06563591957092285,
+    "y": 0.014187086373567581,
+    "z": 0.005004962906241417
+  },
+  "bodyClass": "SmallDebris",
+  "rolls": true,
+  "rollRadius": 0.00605,
+  "dragCd": 1.05,
+  "dragArea": 0.001106,
+  "flutters": false,
+  "shell": [
+    "stationery_supplies_pen_fancy_Shell_0",
+    "stationery_supplies_pen_fancy_Shell_1",
+    "stationery_supplies_pen_fancy_Shell_2"
+  ],
+  "pieces": "stationery_supplies_pen_fancy_Fractured.fbx",
+  "graph": "stationery_supplies_pen_fancy.break.json",
+  "interior": "plastic",
+  "anchor": "none",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

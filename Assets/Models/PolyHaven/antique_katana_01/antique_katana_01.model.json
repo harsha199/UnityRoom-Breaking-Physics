@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "id": "antique_katana_01",
+  "displayName": "Katana",
+  "source": "polyhaven:antique_katana_01",
+  "licence": "CC0",
+  "kind": "weapon",
+  "material": "Metal",
+  "realMaterial": "Steel",
+  "massKg": 0.96491,
+  "massRange": [
+    0.96491,
+    1.254
+  ],
+  "boundsMin": {
+    "x": -0.04562341794371605,
+    "y": 0,
+    "z": -0.04636364430189133
+  },
+  "boundsMax": {
+    "x": 0.04562341794371605,
+    "y": 1.003082275390625,
+    "z": 0.04636364430189133
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.064334,
+  "flutters": false,
+  "shell": [
+    "antique_katana_01_Shell_0",
+    "antique_katana_01_Shell_1",
+    "antique_katana_01_Shell_2"
+  ],
+  "pieces": null,
+  "graph": null,
+  "interior": null,
+  "anchor": "none",
+  "phoneTextureMax": 2048,
+  "weapon": {
+    "group": "blade",
+    "kind": "blade",
+    "grip": {
+      "x": -0.0005895867943763733,
+      "y": 0.09000000357627869,
+      "z": -0.011776017025113106
+    },
+    "sweetSpot": {
+      "x": 0.0002552419900894165,
+      "y": 0.6524723768234253,
+      "z": -0.007430698722600937
+    },
+    "edgeFrom": {
+      "x": -0.000041155144572257996,
+      "y": 0.49527186155319214,
+      "z": 0.01694493740797043
+    },
+    "edgeTo": {
+      "x": 0.0003531426191329956,
+      "y": 0.8212736248970032,
+      "z": 0.0028656627982854843
+    },
+    "edgeDirection": {
+      "x": 0,
+      "y": 0,
+      "z": 1
+    },
+    "thumbnail": "antique_katana_01_thumb.png"
+  },
+  "massParts": [
+    {
+      "name": "antique_katana_01_Mass_head",
+      "material": "Steel",
+      "boundsMin": {
+        "x": -0.0024353917688131332,
+        "y": 0.338540256023407,
+        "z": -0.041381724178791046
+      },
+      "boundsMax": {
+        "x": 0.002877781167626381,
+        "y": 1.003082275390625,
+        "z": 0.01722962036728859
+      }
+    },
+    {
+      "name": "antique_katana_01_Mass_handle",
+      "material": "Oak",
+      "boundsMin": {
+        "x": -0.04562341794371605,
+        "y": 0,
+        "z": -0.04636364430189133
+      },
+      "boundsMax": {
+        "x": 0.04562341794371605,
+        "y": 0.338540256023407,
+        "z": 0.04636364430189133
+      }
+    }
+  ]
+}

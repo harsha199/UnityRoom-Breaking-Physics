@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "suv_bumper",
+  "displayName": "SUV Bumper",
+  "source": "modelled:suv_bumper",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Plastic",
+  "realMaterial": "ABS",
+  "massKg": 12,
+  "massRange": [
+    5.33333,
+    12
+  ],
+  "boundsMin": {
+    "x": -1.0199999809265137,
+    "y": 0,
+    "z": -0.11800003051757812
+  },
+  "boundsMax": {
+    "x": 1.0199999809265137,
+    "y": 0.41999995708465576,
+    "z": 0.11800003051757812
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.47912,
+  "flutters": false,
+  "shell": [
+    "suv_bumper_Shell"
+  ],
+  "pieces": "suv_bumper_Fractured.fbx",
+  "graph": "suv_bumper.break.json",
+  "interior": "plastic",
+  "anchor": "car",
+  "phoneTextureMax": 512,
+  "weapon": null,
+  "strength": 0.015
+}

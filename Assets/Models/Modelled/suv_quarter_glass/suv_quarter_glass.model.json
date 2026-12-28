@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "suv_quarter_glass",
+  "displayName": "SUV Side Panel",
+  "source": "modelled:suv_quarter_glass",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Sheet_Metal",
+  "realMaterial": "Steel",
+  "massKg": 27,
+  "massRange": [
+    12,
+    27
+  ],
+  "boundsMin": {
+    "x": -0.015500009059906006,
+    "y": 0,
+    "z": -0.6550000309944153
+  },
+  "boundsMax": {
+    "x": 0.015500009059906006,
+    "y": 0.5890001058578491,
+    "z": 0.6550000309944153
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.27682,
+  "flutters": false,
+  "shell": [
+    "suv_quarter_glass_Shell"
+  ],
+  "pieces": "suv_quarter_glass_Fractured.fbx",
+  "graph": "suv_quarter_glass.break.json",
+  "interior": "metal",
+  "anchor": "car",
+  "phoneTextureMax": 256,
+  "weapon": null,
+  "strength": 0.25
+}

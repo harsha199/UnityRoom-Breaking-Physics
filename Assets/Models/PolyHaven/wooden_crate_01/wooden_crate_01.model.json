@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "wooden_crate_01",
+  "displayName": "Pine Crate",
+  "source": "polyhaven:wooden_crate_01",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Wood_Light",
+  "realMaterial": "Pine",
+  "massKg": 6,
+  "massRange": [
+    2.66667,
+    6
+  ],
+  "boundsMin": {
+    "x": -0.4126364588737488,
+    "y": 0,
+    "z": -0.20447686314582825
+  },
+  "boundsMax": {
+    "x": 0.4126364588737488,
+    "y": 0.3496182858943939,
+    "z": 0.20447686314582825
+  },
+  "bodyClass": "Stacked",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.256336,
+  "flutters": false,
+  "shell": [
+    "wooden_crate_01_Shell_0",
+    "wooden_crate_01_Shell_1",
+    "wooden_crate_01_Shell_2",
+    "wooden_crate_01_Shell_3",
+    "wooden_crate_01_Shell_4",
+    "wooden_crate_01_Shell_5"
+  ],
+  "pieces": "wooden_crate_01_Fractured.fbx",
+  "graph": "wooden_crate_01.break.json",
+  "interior": "wood",
+  "anchor": "none",
+  "phoneTextureMax": 2048,
+  "weapon": null
+}

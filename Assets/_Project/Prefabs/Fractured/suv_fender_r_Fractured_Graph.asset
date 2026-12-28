@@ -1,0 +1,156 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84cf783cf2dc28d49a54a84c4b6a2282, type: 3}
+  m_Name: suv_fender_r_Fractured_Graph
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.BreakGraph
+  material: 10
+  pieces:
+  - name: suv_fender_r_piece_00
+    centroid: {x: -0.050253943, y: 0.15340066, z: 0.57592326}
+    volume: 0.0014180755
+    massFraction: 0.054108802
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_fender_r_piece_01
+    centroid: {x: -0.05023147, y: 0.11320298, z: 0.7054614}
+    volume: 0.0012931571
+    massFraction: 0.049342353
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_fender_r_piece_02
+    centroid: {x: -0.044169765, y: 0.107101135, z: 0.4071901}
+    volume: 0.0020745422
+    massFraction: 0.07915728
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_fender_r_piece_03
+    centroid: {x: -0.039073683, y: 0.10544208, z: 0.26735315}
+    volume: 0.0024423774
+    massFraction: 0.09319258
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_fender_r_piece_04
+    centroid: {x: -0.018252358, y: 0.058135554, z: 0.07667615}
+    volume: 0.004860187
+    massFraction: 0.18544772
+    chunk: 1
+    anchor: 1
+    material: 10
+    hasMaterial: 0
+  - name: suv_fender_r_piece_05
+    centroid: {x: -0.03956263, y: 0.11640828, z: -0.12957118}
+    volume: 0.003189519
+    massFraction: 0.1217009
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_fender_r_piece_06
+    centroid: {x: -0.031265315, y: 0.087362975, z: -0.3724347}
+    volume: 0.005362698
+    massFraction: 0.2046218
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_fender_r_piece_07
+    centroid: {x: -0.02962011, y: 0.08256749, z: -0.6292966}
+    volume: 0.0041405484
+    massFraction: 0.15798885
+    chunk: 1
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_fender_r_piece_08
+    centroid: {x: -0.012082309, y: 0.03622716, z: 0.5039205}
+    volume: 0.0014267466
+    massFraction: 0.05443966
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  bonds:
+  - a: 0
+    b: 1
+    area: 0.010017261
+    centroid: {x: -0.050578877, y: 0.13907373, z: 0.655823}
+    normal: {x: -0.025280358, y: -0.30409762, z: 0.9523054}
+    betweenChunks: 0
+  - a: 0
+    b: 2
+    area: 0.007912199
+    centroid: {x: -0.0511273, y: 0.15668206, z: 0.4861078}
+    normal: {x: -0.108110055, y: -0.40080053, z: -0.90976435}
+    betweenChunks: 0
+  - a: 0
+    b: 8
+    area: 0.008683771
+    centroid: {x: -0.04889158, y: 0.08484403, z: 0.5712309}
+    normal: {x: 0.24087456, y: -0.9323564, z: -0.26961267}
+    betweenChunks: 0
+  - a: 1
+    b: 8
+    area: 0.003057549
+    centroid: {x: -0.04790926, y: 0.04684018, z: 0.6437262}
+    normal: {x: 0.1917576, y: -0.4580133, z: -0.8680166}
+    betweenChunks: 0
+  - a: 2
+    b: 3
+    area: 0.018587891
+    centroid: {x: -0.02992485, y: 0.08592122, z: 0.34360388}
+    normal: {x: 0.006710347, y: -0.15154377, z: -0.98842776}
+    betweenChunks: 1
+  - a: 2
+    b: 8
+    area: 0.0160055
+    centroid: {x: -0.016220683, y: 0.040241815, z: 0.4377117}
+    normal: {x: 0.38797513, y: -0.6016414, z: 0.6982141}
+    betweenChunks: 0
+  - a: 3
+    b: 4
+    area: 0.023217198
+    centroid: {x: -0.029571015, y: 0.085609645, z: 0.21097077}
+    normal: {x: 0.26861945, y: -0.545389, z: -0.7939738}
+    betweenChunks: 0
+  - a: 3
+    b: 8
+    area: 0.000051575502
+    centroid: {x: 0.07559921, y: 0.003455334, z: 0.35696375}
+    normal: {x: -0.006710347, y: 0.15154377, z: 0.98842776}
+    betweenChunks: 1
+  - a: 4
+    b: 5
+    area: 0.025170501
+    centroid: {x: -0.029613564, y: 0.08573044, z: -0.05293054}
+    normal: {x: -0.15688361, y: 0.66259915, z: -0.7323592}
+    betweenChunks: 0
+  - a: 5
+    b: 6
+    area: 0.01988781
+    centroid: {x: -0.029612847, y: 0.08562976, z: -0.22624822}
+    normal: {x: -0.14970583, y: -0.34417984, z: -0.9268918}
+    betweenChunks: 0
+  - a: 6
+    b: 7
+    area: 0.020015813
+    centroid: {x: -0.029589785, y: 0.085626066, z: -0.5173792}
+    normal: {x: 0.08088548, y: -0.3811594, z: -0.9209642}
+    betweenChunks: 0
+  size: {x: 0.16600001, y: 0.21200001, z: 1.52}

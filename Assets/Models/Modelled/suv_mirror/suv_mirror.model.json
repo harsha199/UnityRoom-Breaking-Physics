@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "suv_mirror",
+  "displayName": "SUV Mirror",
+  "source": "modelled:suv_mirror",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Plastic",
+  "realMaterial": "ABS",
+  "massKg": 1.8,
+  "massRange": [
+    0.8,
+    1.8
+  ],
+  "boundsMin": {
+    "x": -0.08768539130687714,
+    "y": 0,
+    "z": -0.08382461965084076
+  },
+  "boundsMax": {
+    "x": 0.08768539130687714,
+    "y": 0.1393709033727646,
+    "z": 0.08382461965084076
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.025736,
+  "flutters": false,
+  "shell": [
+    "mirror_Shell"
+  ],
+  "pieces": "suv_mirror_Fractured.fbx",
+  "graph": "suv_mirror.break.json",
+  "interior": "plastic",
+  "anchor": "car",
+  "phoneTextureMax": 256,
+  "weapon": null,
+  "strength": 0.12
+}

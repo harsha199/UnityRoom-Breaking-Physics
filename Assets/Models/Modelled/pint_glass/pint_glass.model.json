@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "pint_glass",
+  "displayName": "Pint Glass",
+  "source": "modelled:pint_glass",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Glass",
+  "realMaterial": "Glass",
+  "massKg": 0.38552,
+  "massRange": [
+    0.26667,
+    0.6
+  ],
+  "boundsMin": {
+    "x": -0.04250001907348633,
+    "y": 0,
+    "z": -0.04250003397464752
+  },
+  "boundsMax": {
+    "x": 0.04250001907348633,
+    "y": 0.15000000596046448,
+    "z": 0.04250003397464752
+  },
+  "bodyClass": "Default",
+  "rolls": true,
+  "rollRadius": 0.0425,
+  "dragCd": 1.05,
+  "dragArea": 0.010908,
+  "flutters": false,
+  "shell": [
+    "pint_glass_Shell"
+  ],
+  "pieces": "pint_glass_Fractured.fbx",
+  "graph": "pint_glass.break.json",
+  "interior": "glass",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

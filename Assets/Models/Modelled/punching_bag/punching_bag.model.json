@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "id": "punching_bag",
+  "displayName": "Punching Bag",
+  "source": "modelled:punching_bag",
+  "licence": "CC0",
+  "kind": "fixture",
+  "material": "Rubber_Mat",
+  "realMaterial": "Leather",
+  "massKg": 45,
+  "massRange": [
+    20,
+    45
+  ],
+  "boundsMin": {
+    "x": -0.17500004172325134,
+    "y": 0,
+    "z": -0.17500008642673492
+  },
+  "boundsMax": {
+    "x": 0.17500004172325134,
+    "y": 1.2000000476837158,
+    "z": 0.17500008642673492
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.320833,
+  "flutters": false,
+  "shell": [
+    "punching_bag_Shell"
+  ],
+  "pieces": null,
+  "graph": null,
+  "interior": null,
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null,
+  "soft": {
+    "kind": "hang",
+    "size": {
+      "x": 0.35,
+      "y": 1.2,
+      "z": 0.35
+    },
+    "kgPerSquareMetre": 1.2,
+    "fabric": "leather",
+    "stuffing": "sand",
+    "hangPoint": {
+      "x": 0,
+      "y": 1.2,
+      "z": 0
+    },
+    "surfaceMesh": ""
+  }
+}

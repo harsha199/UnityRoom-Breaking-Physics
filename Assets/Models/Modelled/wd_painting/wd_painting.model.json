@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "wd_painting",
+  "displayName": "Oil Painting",
+  "source": "modelled:wd_painting",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Wood_Light",
+  "realMaterial": "Pine",
+  "massKg": 6.54465,
+  "massRange": [
+    3.33333,
+    7.5
+  ],
+  "boundsMin": {
+    "x": -0.5286729335784912,
+    "y": 0,
+    "z": -0.07046985626220703
+  },
+  "boundsMax": {
+    "x": 0.5286729335784912,
+    "y": 1.2329320907592773,
+    "z": 0.07046985626220703
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.542142,
+  "flutters": false,
+  "shell": [
+    "wd_painting_Shell_0",
+    "wd_painting_Shell_1",
+    "wd_painting_Shell_2",
+    "wd_painting_Shell_3",
+    "wd_painting_Shell_4",
+    "wd_painting_Shell_5"
+  ],
+  "pieces": "wd_painting_Fractured.fbx",
+  "graph": "wd_painting.break.json",
+  "interior": "wood",
+  "anchor": "wall",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "id": "wd_music_box",
+  "displayName": "Music Box",
+  "source": "modelled:wd_music_box",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Wood_Light",
+  "realMaterial": "Oak",
+  "massKg": 2.7,
+  "massRange": [
+    1.2,
+    2.7
+  ],
+  "boundsMin": {
+    "x": -0.16374999284744263,
+    "y": 0,
+    "z": -0.11853274703025818
+  },
+  "boundsMax": {
+    "x": 0.16374999284744263,
+    "y": 0.28616225719451904,
+    "z": 0.11853274703025818
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.079732,
+  "flutters": false,
+  "shell": [
+    "wd_music_box_Shell_0",
+    "wd_music_box_Shell_1",
+    "wd_music_box_Shell_2"
+  ],
+  "pieces": "wd_music_box_Fractured.fbx",
+  "graph": "wd_music_box.break.json",
+  "interior": "wood",
+  "anchor": "none",
+  "phoneTextureMax": 512,
+  "weapon": null,
+  "strength": 0.0065,
+  "machine": {
+    "joltSpin": 360,
+    "slowing": 110,
+    "roadWheelRadius": 0,
+    "walkSpeed": 0,
+    "wheels": [
+      {
+        "part": "wd_music_box_crank_drive",
+        "piece": 18,
+        "centre": {
+          "x": -0.015449997037649155,
+          "y": 0.04851517826318741,
+          "z": 0.04474606364965439
+        },
+        "axis": {
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 12,
+        "drivenBy": -1,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_music_box_brass_drum",
+        "piece": 19,
+        "centre": {
+          "x": -0.015449997037649155,
+          "y": 0.0560000017285347,
+          "z": 0.0095327477902174
+        },
+        "axis": {
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 24,
+        "drivenBy": 0,
+        "sameShaft": false,
+        "onFloor": false
+      }
+    ],
+    "swings": []
+  },
+  "breaksAfterBlows": 2
+}

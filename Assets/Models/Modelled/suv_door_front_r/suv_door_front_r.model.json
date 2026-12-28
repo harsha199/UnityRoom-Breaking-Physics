@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "suv_door_front_r",
+  "displayName": "SUV Front Door (right)",
+  "source": "modelled:suv_door_front_r",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Sheet_Metal",
+  "realMaterial": "Steel",
+  "massKg": 42,
+  "massRange": [
+    18.66667,
+    42
+  ],
+  "boundsMin": {
+    "x": -0.03999999165534973,
+    "y": 0,
+    "z": -0.5550000071525574
+  },
+  "boundsMax": {
+    "x": 0.03999999165534973,
+    "y": 0.6600000262260437,
+    "z": 0.5550000071525574
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.2914,
+  "flutters": false,
+  "shell": [
+    "suv_door_front_r_Shell"
+  ],
+  "pieces": "suv_door_front_r_Fractured.fbx",
+  "graph": "suv_door_front_r.break.json",
+  "interior": "metal",
+  "anchor": "car",
+  "phoneTextureMax": 512,
+  "weapon": null,
+  "strength": 0.4
+}

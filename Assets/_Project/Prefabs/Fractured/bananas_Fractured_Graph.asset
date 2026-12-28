@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84cf783cf2dc28d49a54a84c4b6a2282, type: 3}
+  m_Name: bananas_Fractured_Graph
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.BreakGraph
+  material: 17
+  pieces:
+  - name: bananas_piece_00
+    centroid: {x: 0.031156339, y: 0.027860286, z: -0.0037526356}
+    volume: 0.000002226661
+    massFraction: 0.011058332
+    chunk: 0
+    anchor: 0
+    material: 17
+    hasMaterial: 0
+  - name: bananas_piece_01
+    centroid: {x: 0.045040708, y: 0.020116538, z: -0.028435813}
+    volume: 0.000029705
+    massFraction: 0.14752482
+    chunk: 1
+    anchor: 0
+    material: 17
+    hasMaterial: 0
+  - name: bananas_piece_02
+    centroid: {x: 0.048671644, y: 0.019395208, z: 0.00521151}
+    volume: 0.000039452043
+    massFraction: 0.19593184
+    chunk: 0
+    anchor: 0
+    material: 17
+    hasMaterial: 0
+  - name: bananas_piece_03
+    centroid: {x: 0.045674387, y: 0.022203058, z: 0.038648468}
+    volume: 0.000034083536
+    massFraction: 0.16927007
+    chunk: 0
+    anchor: 0
+    material: 17
+    hasMaterial: 0
+  - name: bananas_piece_04
+    centroid: {x: 0.022795396, y: 0.018466584, z: -0.037872553}
+    volume: 0.000024047762
+    massFraction: 0.119429104
+    chunk: 1
+    anchor: 0
+    material: 17
+    hasMaterial: 0
+  - name: bananas_piece_05
+    centroid: {x: 0.013689168, y: 0.017394347, z: -0.06121666}
+    volume: 0.000027581953
+    massFraction: 0.13698107
+    chunk: 1
+    anchor: 0
+    material: 17
+    hasMaterial: 0
+  - name: bananas_piece_06
+    centroid: {x: 0.022355815, y: 0.01597106, z: 0.06253753}
+    volume: 0.000038388433
+    massFraction: 0.1906496
+    chunk: 0
+    anchor: 0
+    material: 17
+    hasMaterial: 0
+  - name: bananas_piece_07
+    centroid: {x: -0.035540577, y: 0.015359075, z: -0.07151918}
+    volume: 0.000005870571
+    massFraction: 0.02915519
+    chunk: 1
+    anchor: 0
+    material: 17
+    hasMaterial: 0
+  bonds:
+  - a: 0
+    b: 1
+    area: 0.00014877408
+    centroid: {x: 0.03277111, y: 0.029820649, z: -0.013388118}
+    normal: {x: -0.12737034, y: -0.24807979, z: -0.9603298}
+    betweenChunks: 1
+  - a: 0
+    b: 2
+    area: 0.00068178575
+    centroid: {x: 0.032709915, y: 0.026991732, z: 0.0009877092}
+    normal: {x: 0.8805457, y: -0.44364583, z: 0.16678637}
+    betweenChunks: 0
+  - a: 0
+    b: 3
+    area: 0.000013713479
+    centroid: {x: 0.029862452, y: 0.02847087, z: 0.01804862}
+    normal: {x: 0.6924099, y: -0.080625094, z: 0.71698546}
+    betweenChunks: 0
+  - a: 0
+    b: 4
+    area: 0.000054240278
+    centroid: {x: 0.026322264, y: 0.020655448, z: -0.01016517}
+    normal: {x: -0.12737034, y: -0.24807979, z: -0.9603298}
+    betweenChunks: 1
+  - a: 1
+    b: 2
+    area: 0.0010366129
+    centroid: {x: 0.04823973, y: 0.019429259, z: -0.012755366}
+    normal: {x: 0.12737034, y: 0.24807979, z: 0.9603298}
+    betweenChunks: 1
+  - a: 1
+    b: 4
+    area: 0.0014056865
+    centroid: {x: 0.03377897, y: 0.019287702, z: -0.03163666}
+    normal: {x: -0.9498938, y: -0.21405794, z: -0.22777402}
+    betweenChunks: 0
+  - a: 1
+    b: 5
+    area: 0.00017073807
+    centroid: {x: 0.04093688, y: 0.019468386, z: -0.053760394}
+    normal: {x: -0.6732714, y: -0.21790472, z: -0.7065572}
+    betweenChunks: 0
+  - a: 2
+    b: 3
+    area: 0.0012961945
+    centroid: {x: 0.04732783, y: 0.020147756, z: 0.022009265}
+    normal: {x: -0.023750149, y: 0.42774537, z: 0.9035872}
+    betweenChunks: 0
+  - a: 2
+    b: 4
+    area: 0.000010560752
+    centroid: {x: 0.028873611, y: 0.012090581, z: -0.008291017}
+    normal: {x: -0.12737034, y: -0.24807979, z: -0.9603298}
+    betweenChunks: 1
+  - a: 2
+    b: 6
+    area: 0.000034059445
+    centroid: {x: 0.030897805, y: 0.009416237, z: 0.025758209}
+    normal: {x: -0.57280284, y: -0.04492402, z: 0.81846124}
+    betweenChunks: 0
+  - a: 3
+    b: 6
+    area: 0.0014851514
+    centroid: {x: 0.035505753, y: 0.017706808, z: 0.04822391}
+    normal: {x: -0.8163485, y: -0.48643106, z: 0.31138396}
+    betweenChunks: 0
+  - a: 4
+    b: 5
+    area: 0.0013005884
+    centroid: {x: 0.018590968, y: 0.017975433, z: -0.050819054}
+    normal: {x: -0.020705326, y: -0.12450427, z: -0.992003}
+    betweenChunks: 0
+  - a: 5
+    b: 7
+    area: 0.00021482976
+    centroid: {x: -0.01249102, y: 0.01726699, z: -0.064745754}
+    normal: {x: -0.9877623, y: 0.14864221, z: -0.047236037}
+    betweenChunks: 0
+  size: {x: 0.13752507, y: 0.03943349, z: 0.1775373}

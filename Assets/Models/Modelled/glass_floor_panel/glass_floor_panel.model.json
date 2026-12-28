@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "id": "glass_floor_panel",
+ "displayName": "Glass Floor",
+ "source": "modelled:glass_floor_panel",
+ "licence": "CC0",
+ "kind": "breakable",
+ "material": "Glass",
+ "realMaterial": "Glass",
+ "massKg": 25,
+ "massRange": [
+  16.66667,
+  37.5
+ ],
+ "boundsMin": {
+  "x": -0.5,
+  "y": 0,
+  "z": -0.5
+ },
+ "boundsMax": {
+  "x": 0.5,
+  "y": 0.009999999776482582,
+  "z": 0.5
+ },
+ "bodyClass": "Default",
+ "rolls": false,
+ "rollRadius": 0,
+ "dragCd": 1.05,
+ "dragArea": 0.34,
+ "flutters": false,
+ "shell": [
+  "glass_floor_panel_Shell"
+ ],
+ "pieces": "glass_floor_panel_Fractured.fbx",
+ "graph": "glass_floor_panel.break.json",
+ "interior": "glass",
+ "anchor": "none",
+ "phoneTextureMax": 512,
+ "weapon": null,
+ "strength": 0.4,
+ "crackArrest": 1.0
+}

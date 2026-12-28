@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "coffee_mug",
+  "displayName": "Coffee Mug",
+  "source": "modelled:coffee_mug",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Ceramic",
+  "realMaterial": "Porcelain",
+  "massKg": 0.36034,
+  "massRange": [
+    0.23333,
+    0.525
+  ],
+  "boundsMin": {
+    "x": -0.06025001406669617,
+    "y": 0,
+    "z": -0.040000032633543015
+  },
+  "boundsMax": {
+    "x": 0.06025001406669617,
+    "y": 0.0949999988079071,
+    "z": 0.040000032633543015
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.009563,
+  "flutters": false,
+  "shell": [
+    "coffee_mug_Shell"
+  ],
+  "pieces": "coffee_mug_Fractured.fbx",
+  "graph": "coffee_mug.break.json",
+  "interior": "porcelain",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

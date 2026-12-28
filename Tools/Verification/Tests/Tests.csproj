@@ -1,0 +1,23 @@
+<!-- The behaviour tests: build the kit's test room with the kit's own editor tool, press Play in the stand-in
+     engine, and check what happens. Runs on any .NET SDK 8 or newer (RollForward lets it use a newer runtime). -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RollForward>Major</RollForward>
+    <UseAppHost>false</UseAppHost>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>12</LangVersion>
+    <AssemblyName>Tests</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <!-- As the game's scripts (see KitRuntime): the tests call the sound log too. -->
+    <DefineConstants Condition="'$(ReleaseGame)' == ''">$(DefineConstants);DEVELOPMENT_BUILD</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Engine/Engine.csproj" />
+    <ProjectReference Include="../EditorLib/EditorLib.csproj" />
+    <ProjectReference Include="../KitRuntime/KitRuntime.csproj" />
+    <ProjectReference Include="../KitEditor/KitEditor.csproj" />
+  </ItemGroup>
+</Project>

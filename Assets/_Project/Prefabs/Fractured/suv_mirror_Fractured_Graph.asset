@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84cf783cf2dc28d49a54a84c4b6a2282, type: 3}
+  m_Name: suv_mirror_Fractured_Graph
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.BreakGraph
+  material: 14
+  pieces:
+  - name: suv_mirror_piece_00
+    centroid: {x: -0.05218499, y: 0.11151184, z: -0.029468346}
+    volume: 0.00036178762
+    massFraction: 0.0938246
+    chunk: 0
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_mirror_piece_01
+    centroid: {x: 0.043061454, y: 0.08644259, z: -0.019439377}
+    volume: 0.0011042875
+    massFraction: 0.28638163
+    chunk: 0
+    anchor: 1
+    material: 14
+    hasMaterial: 0
+  - name: suv_mirror_piece_02
+    centroid: {x: -0.0029993088, y: 0.06968505, z: -0.08036072}
+    volume: 0.00008549048
+    massFraction: 0.052787546
+    chunk: 1
+    anchor: 0
+    material: 5
+    hasMaterial: 1
+  - name: suv_mirror_piece_03
+    centroid: {x: -0.0306155, y: 0.06869795, z: 0.047139615}
+    volume: 0.0010524403
+    massFraction: 0.27293578
+    chunk: 0
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_mirror_piece_04
+    centroid: {x: 0.056166787, y: 0.046536613, z: 0.046333745}
+    volume: 0.00044506651
+    massFraction: 0.11542183
+    chunk: 0
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  - name: suv_mirror_piece_05
+    centroid: {x: -0.031149747, y: 0.037320994, z: -0.03337339}
+    volume: 0.00068886887
+    massFraction: 0.17864859
+    chunk: 0
+    anchor: 0
+    material: 14
+    hasMaterial: 0
+  bonds:
+  - a: 0
+    b: 1
+    area: 0.0038575144
+    centroid: {x: -0.011524328, y: 0.11718624, z: -0.032564297}
+    normal: {x: 0.95120215, y: -0.26659253, z: 0.15537977}
+    betweenChunks: 0
+  - a: 0
+    b: 3
+    area: 0.00460228
+    centroid: {x: -0.054552533, y: 0.11049046, z: 0.01587451}
+    normal: {x: 0.2679082, y: -0.526425, z: 0.80690885}
+    betweenChunks: 0
+  - a: 0
+    b: 5
+    area: 0.005332111
+    centroid: {x: -0.052167118, y: 0.0813764, z: -0.039028797}
+    normal: {x: 0.3280592, y: -0.9427425, z: 0.060114313}
+    betweenChunks: 0
+  - a: 1
+    b: 3
+    area: 0.006337676
+    centroid: {x: 0.010494769, y: 0.09849501, z: 0.027976114}
+    normal: {x: -0.663985, y: -0.28652775, z: 0.6906705}
+    betweenChunks: 0
+  - a: 1
+    b: 4
+    area: 0.009082443
+    centroid: {x: 0.058758162, y: 0.06579006, z: 0.02416564}
+    normal: {x: 0.1808624, y: -0.56215364, z: 0.8070143}
+    betweenChunks: 0
+  - a: 1
+    b: 5
+    area: 0.008415623
+    centroid: {x: 0.014462188, y: 0.048180256, z: -0.037183974}
+    normal: {x: -0.81222963, y: -0.56944215, z: -0.12656492}
+    betweenChunks: 0
+  - a: 3
+    b: 4
+    area: 0.0064657964
+    centroid: {x: 0.025596473, y: 0.05125347, z: 0.054255184}
+    normal: {x: 0.977246, y: -0.20901246, z: -0.036111545}
+    betweenChunks: 0
+  - a: 3
+    b: 5
+    area: 0.007985378
+    centroid: {x: -0.03778164, y: 0.039999522, z: 0.007857405}
+    normal: {x: -0.025883265, y: -0.23616447, z: -0.9713683}
+    betweenChunks: 0
+  - a: 4
+    b: 5
+    area: 0.00070948625
+    centroid: {x: 0.025885131, y: 0.010475504, z: 0.0022051872}
+    normal: {x: -0.7354595, y: -0.017827857, z: -0.6773341}
+    betweenChunks: 0
+  - a: 0
+    b: 2
+    area: 0.0003220351
+    centroid: {x: -0.023566168, y: 0.09353652, z: -0.07609761}
+    normal: {x: -0.0036343327, y: 0.0037476295, z: -0.99998635}
+    betweenChunks: 1
+  - a: 1
+    b: 2
+    area: 0.0022422562
+    centroid: {x: 0.020860752, y: 0.07707033, z: -0.07610574}
+    normal: {x: 0.00059531524, y: -0.0001488057, z: -0.9999998}
+    betweenChunks: 1
+  - a: 2
+    b: 5
+    area: 0.0028347056
+    centroid: {x: -0.015513087, y: 0.060881775, z: -0.076058745}
+    normal: {x: 0.0005471375, y: 0.000609783, z: 0.99999964}
+    betweenChunks: 1
+  size: {x: 0.17537078, y: 0.1393709, z: 0.16764924}

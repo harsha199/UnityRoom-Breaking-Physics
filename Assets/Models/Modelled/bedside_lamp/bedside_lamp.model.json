@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "bedside_lamp",
+  "displayName": "Bedside Lamp",
+  "source": "modelled:bedside_lamp",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Ceramic",
+  "realMaterial": "Porcelain",
+  "massKg": 3,
+  "massRange": [
+    1.33333,
+    3
+  ],
+  "boundsMin": {
+    "x": -0.15000005066394806,
+    "y": 0,
+    "z": -0.15000009536743164
+  },
+  "boundsMax": {
+    "x": 0.15000005066394806,
+    "y": 0.5,
+    "z": 0.15000009536743164
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.13,
+  "flutters": false,
+  "shell": [
+    "bedside_lamp_Shell_0",
+    "bedside_lamp_Shell_1"
+  ],
+  "pieces": "bedside_lamp_Fractured.fbx",
+  "graph": "bedside_lamp.break.json",
+  "interior": "porcelain",
+  "anchor": "none",
+  "phoneTextureMax": 2048,
+  "weapon": null
+}

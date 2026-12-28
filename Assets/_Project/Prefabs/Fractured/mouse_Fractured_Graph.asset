@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84cf783cf2dc28d49a54a84c4b6a2282, type: 3}
+  m_Name: mouse_Fractured_Graph
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.BreakGraph
+  material: 28
+  pieces:
+  - name: mouse_piece_00
+    centroid: {x: 0.010496692, y: 0.014890695, z: 0.007920999}
+    volume: 0.00002869875
+    massFraction: 0.2736505
+    chunk: 0
+    anchor: 0
+    material: 28
+    hasMaterial: 0
+  - name: mouse_piece_01
+    centroid: {x: 0.002623883, y: 0.016464228, z: -0.019067008}
+    volume: 0.000026804957
+    massFraction: 0.25559264
+    chunk: 0
+    anchor: 0
+    material: 28
+    hasMaterial: 0
+  - name: mouse_piece_02
+    centroid: {x: -0.0004093511, y: 0.010970063, z: 0.03507852}
+    volume: 0.000015723968
+    massFraction: 0.14993238
+    chunk: 0
+    anchor: 0
+    material: 28
+    hasMaterial: 0
+  - name: mouse_piece_03
+    centroid: {x: -0.014394972, y: 0.009706182, z: 0.010897331}
+    volume: 0.00001547451
+    massFraction: 0.14755373
+    chunk: 0
+    anchor: 0
+    material: 28
+    hasMaterial: 0
+  - name: mouse_piece_04
+    centroid: {x: -0.016730241, y: 0.007009251, z: -0.017889243}
+    volume: 0.000008740975
+    massFraction: 0.08334761
+    chunk: 0
+    anchor: 0
+    material: 28
+    hasMaterial: 0
+  - name: mouse_piece_05
+    centroid: {x: 0.0006416953, y: 0.006753681, z: -0.04018591}
+    volume: 0.000009430571
+    massFraction: 0.08992309
+    chunk: 0
+    anchor: 0
+    material: 28
+    hasMaterial: 0
+  bonds:
+  - a: 0
+    b: 1
+    area: 0.0010439868
+    centroid: {x: 0.007945287, y: 0.016236618, z: -0.007158901}
+    normal: {x: -0.42124036, y: 0.02616972, z: -0.9065714}
+    betweenChunks: 0
+  - a: 0
+    b: 2
+    area: 0.00068867125
+    centroid: {x: 0.005902411, y: 0.014767488, z: 0.025336616}
+    normal: {x: -0.49268082, y: -0.15307872, z: 0.8566403}
+    betweenChunks: 0
+  - a: 0
+    b: 3
+    area: 0.00067320315
+    centroid: {x: -0.004192195, y: 0.01306081, z: 0.009283683}
+    normal: {x: -0.8743303, y: -0.47859645, z: 0.08057313}
+    betweenChunks: 0
+  - a: 1
+    b: 3
+    area: 0.00021867282
+    centroid: {x: -0.011371101, y: 0.017538078, z: -0.0021861289}
+    normal: {x: -0.44785044, y: -0.44461176, z: 0.7757257}
+    betweenChunks: 0
+  - a: 1
+    b: 4
+    area: 0.00073360384
+    centroid: {x: -0.010207943, y: 0.010730974, z: -0.017119946}
+    normal: {x: -0.69377804, y: -0.7188316, z: 0.044194642}
+    betweenChunks: 0
+  - a: 1
+    b: 5
+    area: 0.00073299446
+    centroid: {x: 0.004658052, y: 0.009905251, z: -0.03330335}
+    normal: {x: -0.12648766, y: -0.6372864, z: -0.7601755}
+    betweenChunks: 0
+  - a: 2
+    b: 3
+    area: 0.0005103357
+    centroid: {x: -0.01020789, y: 0.0102793, z: 0.02580345}
+    normal: {x: -0.505308, y: -0.39367226, z: -0.7679102}
+    betweenChunks: 0
+  - a: 3
+    b: 4
+    area: 0.00037444232
+    centroid: {x: -0.017138071, y: 0.007685938, z: -0.0045958594}
+    normal: {x: -0.027039895, y: -0.053992584, z: -0.99817514}
+    betweenChunks: 0
+  - a: 4
+    b: 5
+    area: 0.00021730503
+    centroid: {x: -0.012642859, y: 0.005462683, z: -0.033132788}
+    normal: {x: 0.58466, y: 0.0997774, z: -0.8051194}
+    betweenChunks: 0
+  size: {x: 0.05950297, y: 0.033999998, z: 0.10908875}

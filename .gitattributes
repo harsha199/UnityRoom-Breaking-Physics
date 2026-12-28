@@ -1,0 +1,63 @@
+# Commit this file BEFORE adding any art or audio, so those files go to Git LFS from day one.
+# Requires Git LFS: run `git lfs install` once per machine (Git for Windows includes it).
+# GitHub Free includes 10 GiB of LFS storage and 10 GiB/month of bandwidth. Commit only the
+# assets you actually use (not whole sound libraries) to stay well inside that.
+
+# Let git detect text vs. binary from each file's content.
+* text=auto
+
+# Unity YAML files: keep LF line endings (what Unity writes), so Windows checkouts don't churn.
+# "unityyamlmerge" uses Unity's Smart Merge if you configure it in git (optional); without it git
+# falls back to a normal text merge.
+# *.asset is left out ON PURPOSE: some .asset files (baked LightingData.asset, NavMesh data) are binary,
+# and forcing line-ending conversion on them would corrupt them.
+*.unity          text eol=lf merge=unityyamlmerge
+*.prefab         text eol=lf merge=unityyamlmerge
+*.mat            text eol=lf merge=unityyamlmerge
+*.anim           text eol=lf merge=unityyamlmerge
+*.controller     text eol=lf merge=unityyamlmerge
+*.physicMaterial text eol=lf merge=unityyamlmerge
+*.meta           text eol=lf
+*.asmdef         text eol=lf
+*.cs             text diff=csharp
+
+# Baked lighting data is large and binary.
+LightingData.asset filter=lfs diff=lfs merge=lfs -text
+
+# 3D models and source art
+*.fbx   filter=lfs diff=lfs merge=lfs -text
+*.obj   filter=lfs diff=lfs merge=lfs -text
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.glb   filter=lfs diff=lfs merge=lfs -text
+*.gltf  filter=lfs diff=lfs merge=lfs -text
+*.stl   filter=lfs diff=lfs merge=lfs -text
+*.3mf   filter=lfs diff=lfs merge=lfs -text
+
+# Textures and images (including baked lightmaps)
+*.png   filter=lfs diff=lfs merge=lfs -text
+*.jpg   filter=lfs diff=lfs merge=lfs -text
+*.jpeg  filter=lfs diff=lfs merge=lfs -text
+*.tga   filter=lfs diff=lfs merge=lfs -text
+*.tif   filter=lfs diff=lfs merge=lfs -text
+*.tiff  filter=lfs diff=lfs merge=lfs -text
+*.psd   filter=lfs diff=lfs merge=lfs -text
+*.exr   filter=lfs diff=lfs merge=lfs -text
+*.hdr   filter=lfs diff=lfs merge=lfs -text
+
+# Audio and video
+*.wav   filter=lfs diff=lfs merge=lfs -text
+*.mp3   filter=lfs diff=lfs merge=lfs -text
+*.ogg   filter=lfs diff=lfs merge=lfs -text
+*.aif   filter=lfs diff=lfs merge=lfs -text
+*.aiff  filter=lfs diff=lfs merge=lfs -text
+*.flac  filter=lfs diff=lfs merge=lfs -text
+*.mp4   filter=lfs diff=lfs merge=lfs -text
+*.mov   filter=lfs diff=lfs merge=lfs -text
+
+# Fonts, native plugins, archives
+*.ttf   filter=lfs diff=lfs merge=lfs -text
+*.otf   filter=lfs diff=lfs merge=lfs -text
+*.dll   filter=lfs diff=lfs merge=lfs -text
+*.so    filter=lfs diff=lfs merge=lfs -text
+*.a     filter=lfs diff=lfs merge=lfs -text
+*.zip   filter=lfs diff=lfs merge=lfs -text

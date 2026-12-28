@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "wd_candelabra",
+  "displayName": "Candelabra",
+  "source": "modelled:wd_candelabra",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Metal",
+  "realMaterial": "Steel",
+  "massKg": 3.75,
+  "massRange": [
+    1.66667,
+    3.75
+  ],
+  "boundsMin": {
+    "x": -0.16455984115600586,
+    "y": 0,
+    "z": -0.1613781452178955
+  },
+  "boundsMax": {
+    "x": 0.16455984115600586,
+    "y": 0.6849128007888794,
+    "z": 0.1613781452178955
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.184235,
+  "flutters": false,
+  "shell": [
+    "wd_candelabra_Shell_0",
+    "wd_candelabra_Shell_1",
+    "wd_candelabra_Shell_2",
+    "wd_candelabra_Shell_3",
+    "wd_candelabra_Shell_4"
+  ],
+  "pieces": "wd_candelabra_Fractured.fbx",
+  "graph": "wd_candelabra.break.json",
+  "interior": "metal",
+  "anchor": "none",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

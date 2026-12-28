@@ -1,0 +1,25 @@
+<!-- The kit's own editor tools, straight from Assets/, compiled at Unity's C# level (9.0) under their asmdef name. -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <WarningLevel>4</WarningLevel>
+    <LangVersion>9.0</LangVersion>
+    <AssemblyName>RageRoom.Editor</AssemblyName>
+    <!-- As in a URP project: the asmdef's versionDefines turns this on when com.unity.render-pipelines.universal is installed. -->
+    <DefineConstants>$(DefineConstants);RAGEROOM_URP</DefineConstants>
+    <KitScripts>$(MSBuildThisFileDirectory)../../../Assets/_Project/Scripts</KitScripts>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(KitScripts)/Editor/**/*.cs" />
+    <Compile Include="TestAccess.cs" />
+    <!-- Room builders that live outside Scripts/: compiled here so a mistake shows in the sandbox, not as Unity Safe Mode. -->
+    <Compile Include="$(KitScripts)/../Rooms/*/Editor/**/*.cs" />
+    <ProjectReference Include="../Engine/Engine.csproj" />
+    <ProjectReference Include="../EditorLib/EditorLib.csproj" />
+    <ProjectReference Include="../KitRuntime/KitRuntime.csproj" />
+  </ItemGroup>
+</Project>

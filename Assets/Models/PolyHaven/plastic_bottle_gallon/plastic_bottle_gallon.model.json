@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "plastic_bottle_gallon",
+  "displayName": "Plastic Bottle",
+  "source": "polyhaven:plastic_bottle_gallon",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Plastic",
+  "realMaterial": "HDPE",
+  "massKg": 0.18,
+  "massRange": [
+    0.08,
+    0.18
+  ],
+  "boundsMin": {
+    "x": -0.08341051638126373,
+    "y": 0,
+    "z": -0.06346479058265686
+  },
+  "boundsMax": {
+    "x": 0.08341051638126373,
+    "y": 0.27423447370529175,
+    "z": 0.06346479058265686
+  },
+  "bodyClass": "Default",
+  "rolls": true,
+  "rollRadius": 0.07344,
+  "dragCd": 1.05,
+  "dragArea": 0.03391,
+  "flutters": false,
+  "shell": [
+    "plastic_bottle_gallon_Shell"
+  ],
+  "pieces": "plastic_bottle_gallon_Fractured.fbx",
+  "graph": "plastic_bottle_gallon.break.json",
+  "interior": "plastic",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

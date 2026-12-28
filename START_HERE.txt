@@ -1,0 +1,104 @@
+RAGE ROOM 4.0 "REAL" - START HERE
+=================================
+
+What this is
+------------
+Part 1 of four. Things weigh what they weigh, break where they are glued, and sound like what happened. 18 weapons, a
+14 x 10 m room with 108 items to smash, recorded sound, a safety visor, blade cuts, throwing and picking things up.
+Parts 2 to 4 (soft things, the game, the dragon) come later and copy over this one.
+
+This was built and tested without Unity (a stand-in engine, a second physics engine for the numbers, and an API check
+against Unity's own source). It has NOT been run in Unity yet. You are the first test. Section 3 lists what to look at.
+
+
+1. Install: the clean replace (do not copy over the top of 3.2)
+----------------------------------------------------------------
+ 1. Close Unity.
+ 2. In your project folder, delete  Assets\_Project  and  Assets\Models.
+    (Commit to Git first if you use it, so you can go back.)
+ 3. The download comes in three zip files (part1of3, part2of3, part3of3) because it is over 500 MB. Unzip all three into
+    the SAME folder (say yes if Windows asks to merge folders); you get one RageRoom_v4.0_Real folder with a Project
+    folder inside. Copy everything in that Project folder into your project folder and choose Replace for everything:
+    Assets, Tools, Docs, .github, README.md, CLAUDE.md, CHANGELOG.md, .gitignore, .gitattributes.
+    (Three names start with a dot: .github, .gitignore, .gitattributes. Don't miss them.)
+ 4. Open the project and wait for the import (several minutes: about 100 models and their textures).
+ 5. When Unity asks to build the room, click "Build it". The first time it builds about 100 item prefabs and lets the
+    stacks settle, so allow a few minutes. If you clicked "Not now": Tools > Rage Room > 2. Create Test Room Scene.
+ 6. Press Play and click in the Game view.
+
+The settings players chose in 3.2 (shake, flash, vibration, hit-stop, slow motion) go back to their defaults once.
+If you changed Feel.asset or the material presets, the kit's values replace yours.
+If the Console shows red errors on the first import, copy them to Claude Code (with MCP for Unity) and ask it to fix them.
+
+
+2. Controls
+-----------
+ Move: WASD.  Look: mouse.  Wind up and swing / throw / spray: hold the left button, release.
+ Weapons: 1 bat, 2 iron rod, 3 katana, 4 chef's knife, 5 stones, 6 balls, 7 sledgehammer, 8 axe, 9 frying pan,
+          0 bowling ball. The wheel, the wall rack and Tab (the menu) reach all 18.
+ E: pick up something loose (up to 8 kg); hold the button and let go to throw, or press E again to put it down.
+    E also opens the dishwasher door. Tab: weapon menu (it has the Credits). F1: the fps / debris / voices readout.
+ On a phone: drag the left half to move, the right thumb to look, hold-and-release the pink button to swing or throw,
+ the weapons button for the menu. Test touch in the Editor with the Game view set to Simulator.
+
+
+3. Play-test checklist for Part 1 (please look at each and tell me what is wrong)
+---------------------------------------------------------------------------------
+Open the Console (Window > General > Console) first. There should be no red errors and no yellow warnings from the kit.
+
+Each weapon
+ [ ] All 18 are in the Tab menu with sensible bars; the rack by your start holds all 18; every number key works.
+ [ ] The sledgehammer feels slower and heavier than the bat; the chef's knife is the fastest.
+ [ ] Stones and balls fly where you look; the bowling ball rolls when you look down and is heaved when you don't.
+ [ ] The fire extinguisher sprays for about 10 s, pushes paper and light things, never hurts glass; throw it afterwards.
+ [ ] E picks things up and they feel held by a spring, not glued; letting go throws them.
+
+Each material (smash one of each; tell me anything that is too easy, too hard or breaks the wrong way)
+ [ ] glass (wine glasses, bottles, the mirror, the aquarium)   [ ] ceramic (plates, mugs, vases)   [ ] wood (chairs, table, crate)
+ [ ] metal (trash can, pans)   [ ] electronics (monitors, printer)   [ ] stone (the bust)   [ ] food (watermelon, pumpkin)
+ [ ] plastic and cardboard (the gallon jug, the box)
+
+A fall, a roll, a throw and a cut
+ [ ] A plate dropped 1 m onto concrete breaks; onto a rubber mat it usually does not.
+ [ ] A stone thrown hard at a wine glass or the aquarium glass breaks it; a soft throw only knocks things over or cracks them.
+ [ ] The bowling ball rolls a long way and slows down like a real one; it knocks things over.
+ [ ] The katana cuts the watermelon in two; the bat only cracks it. Each half is solid and falls.
+
+Near versus far sound
+ [ ] Break a glass close to you, then one across the room: the far one is duller and has more room in it.
+ [ ] Rolling things make a rolling sound that follows their speed. Nothing sounds clipped or far too loud or quiet:
+     tell me which sounds need turning up or down. (The recordings were measured, never listened to.)
+
+The visor
+ [ ] Smash glass right in front of you: shards stick to the visor and fade; the middle of the view stays clear.
+ [ ] The drops BEND the view where they sit (this is the VisorDrop shader). If they look like flat grey blobs, check
+     that URP's Opaque Texture is on (Edit > Project Settings > Graphics > the URP asset), then tell me.
+
+The room
+ [ ] The champagne tower (party table) stands still after Play starts; one hit with a bat brings it down.
+ [ ] The editor settle: shelves, plate piles and stock on the racks are at rest when you press Play, not collapsing.
+ [ ] Dishwasher: its door opens with E or a hard hit. Which way does it swing? (It should fold DOWN, hinged at the bottom.)
+     The plates, glasses and mugs on the racks stay put until you open it or hit it.
+ [ ] Printer: a hard hit throws 2 to 5 sheets that flutter down like paper.
+ [ ] Water cooler: a cracked bottle leaks faster with each crack and leaves a puddle that makes the floor slippery.
+ [ ] Monitors: a hard hit hisses, flickers and goes dark.
+ [ ] The wall by the start says HERE; no text in the game says "rage".
+
+The weapon menu
+ [ ] Tab opens it and slows time; every card works; the Balls toggle switches baseball and football; Credits lists
+     every model and the Meta sound line.
+
+Profiler and Console
+ [ ] Window > Analysis > Profiler: with the champagne tower and a shelf of glass breaking at once, physics stays low.
+ [ ] The F1 readout's debris count never goes over its cap (200). Note the fps on your PC.
+ [ ] Draw calls and frame time in the Game view's Stats: tell me the numbers.
+ [ ] Anything that floats, sinks into the floor, jitters, or looks wrong: take a screenshot and tell me where it is.
+
+
+4. If something is wrong
+------------------------
+ - Read README.md (Troubleshooting) first. CHANGELOG.md says what is new and what is not verified.
+ - Docs\DESTRUCTION_SYSTEM.md explains the glue and how to tune a material. Docs\BREAKABLE_MODELS.md shows how to add an item.
+ - Ask local Claude Code (with MCP for Unity connected) to read the Console and fix errors.
+ - To run the offline tests on your PC: install the .NET SDK, then   dotnet run --project Tools/Verification/Tests
+   (about 4 minutes; all 296 should pass).

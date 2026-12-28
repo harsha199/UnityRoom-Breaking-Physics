@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "wd_basket",
+  "displayName": "Wire Basket",
+  "source": "modelled:wd_basket",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Metal",
+  "realMaterial": "Steel",
+  "massKg": 1.8,
+  "massRange": [
+    0.8,
+    1.8
+  ],
+  "boundsMin": {
+    "x": -0.25263720750808716,
+    "y": 0,
+    "z": -0.2280580997467041
+  },
+  "boundsMax": {
+    "x": 0.25263720750808716,
+    "y": 0.3516152501106262,
+    "z": 0.2280580997467041
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.189501,
+  "flutters": false,
+  "shell": [
+    "wd_basket_Shell_0",
+    "wd_basket_Shell_1",
+    "wd_basket_Shell_2",
+    "wd_basket_Shell_3",
+    "wd_basket_Shell_4",
+    "wd_basket_Shell_5"
+  ],
+  "pieces": "wd_basket_Fractured.fbx",
+  "graph": "wd_basket.break.json",
+  "interior": "metal",
+  "anchor": "none",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

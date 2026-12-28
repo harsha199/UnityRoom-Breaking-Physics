@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "aquarium",
+  "displayName": "Aquarium",
+  "source": "modelled:aquarium",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Glass",
+  "realMaterial": "Glass",
+  "massKg": 18,
+  "massRange": [
+    8,
+    18
+  ],
+  "boundsMin": {
+    "x": -0.3009999990463257,
+    "y": 0,
+    "z": -0.1509999930858612
+  },
+  "boundsMax": {
+    "x": 0.3009999990463257,
+    "y": 0.36000001430511475,
+    "z": 0.1509999930858612
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.169081,
+  "flutters": false,
+  "strength": 0.15,
+  "shell": [
+    "aquarium_Shell"
+  ],
+  "pieces": "aquarium_Fractured.fbx",
+  "graph": "aquarium.break.json",
+  "interior": "glass",
+  "anchor": "none",
+  "phoneTextureMax": 2048,
+  "weapon": null
+}

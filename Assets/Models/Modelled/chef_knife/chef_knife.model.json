@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "chef_knife",
+  "displayName": "Chef's Knife",
+  "source": "modelled:chef_knife",
+  "licence": "CC0",
+  "kind": "weapon",
+  "material": "Metal",
+  "realMaterial": "Steel",
+  "massKg": 0.17544,
+  "massRange": [
+    0.17544,
+    0.228
+  ],
+  "boundsMin": {
+    "x": -0.009502244181931019,
+    "y": 0,
+    "z": -0.02250053361058235
+  },
+  "boundsMax": {
+    "x": 0.009502244181931019,
+    "y": 0.3199999928474426,
+    "z": 0.02250053361058235
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.007112,
+  "flutters": false,
+  "shell": [
+    "chef_knife_Shell_0",
+    "chef_knife_Shell_1"
+  ],
+  "pieces": null,
+  "graph": null,
+  "interior": null,
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": {
+    "group": "blade",
+    "kind": "blade, short reach",
+    "grip": {
+      "x": -0.0004372445400804281,
+      "y": 0.03720000013709068,
+      "z": -0.00031766752363182604
+    },
+    "sweetSpot": {
+      "x": 0.000004695591542258626,
+      "y": 0.21058057248592377,
+      "z": -0.005850683897733688
+    },
+    "edgeFrom": {
+      "x": 0.00013193830091040581,
+      "y": 0.15399999916553497,
+      "z": 0.02250053361058235
+    },
+    "edgeTo": {
+      "x": 0.00028847786597907543,
+      "y": 0.27399998903274536,
+      "z": 0.01601495034992695
+    },
+    "edgeDirection": {
+      "x": 0,
+      "y": 0,
+      "z": 1
+    },
+    "thumbnail": "chef_knife_thumb.png"
+  },
+  "massParts": [
+    {
+      "name": "chef_knife_Mass_head",
+      "material": "Steel",
+      "boundsMin": {
+        "x": -0.005599028430879116,
+        "y": 0.12399999797344208,
+        "z": -0.02250053361058235
+      },
+      "boundsMax": {
+        "x": 0.005596621427685022,
+        "y": 0.3199999928474426,
+        "z": 0.02250053361058235
+      }
+    },
+    {
+      "name": "chef_knife_Mass_handle",
+      "material": "ABS",
+      "boundsMin": {
+        "x": -0.009502244181931019,
+        "y": 0,
+        "z": -0.02250053361058235
+      },
+      "boundsMax": {
+        "x": 0.009502244181931019,
+        "y": 0.12399999797344208,
+        "z": 0.02250053361058235
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "suv_headlight_r",
+  "displayName": "SUV Headlight (right)",
+  "source": "modelled:suv_headlight_r",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Glass",
+  "realMaterial": "Glass",
+  "massKg": 2.25,
+  "massRange": [
+    1,
+    2.25
+  ],
+  "boundsMin": {
+    "x": -0.12980598211288452,
+    "y": 0,
+    "z": -0.022805992513895035
+  },
+  "boundsMax": {
+    "x": 0.12980598211288452,
+    "y": 0.16961202025413513,
+    "z": 0.022805992513895035
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.021204,
+  "flutters": false,
+  "shell": [
+    "suv_headlight_r_Shell"
+  ],
+  "pieces": "suv_headlight_r_Fractured.fbx",
+  "graph": "suv_headlight_r.break.json",
+  "interior": "glass",
+  "anchor": "car",
+  "phoneTextureMax": 256,
+  "weapon": null
+}

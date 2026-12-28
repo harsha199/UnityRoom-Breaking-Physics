@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "wd_ladder",
+  "displayName": "Library Ladder",
+  "source": "modelled:wd_ladder",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Wood_Heavy",
+  "realMaterial": "Oak",
+  "massKg": 27,
+  "massRange": [
+    12,
+    27
+  ],
+  "boundsMin": {
+    "x": -0.5439029932022095,
+    "y": 0,
+    "z": -0.33500027656555176
+  },
+  "boundsMax": {
+    "x": 0.5439029932022095,
+    "y": 3.6123063564300537,
+    "z": 0.33500027656555176
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 2.359522,
+  "flutters": false,
+  "shell": [
+    "wd_ladder_Shell_0",
+    "wd_ladder_Shell_1"
+  ],
+  "pieces": "wd_ladder_Fractured.fbx",
+  "graph": "wd_ladder.break.json",
+  "interior": "wood",
+  "anchor": "none",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

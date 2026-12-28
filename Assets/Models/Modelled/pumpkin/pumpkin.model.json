@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "pumpkin",
+  "displayName": "Pumpkin",
+  "source": "modelled:pumpkin",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Food",
+  "realMaterial": "Pumpkin",
+  "massKg": 7.5,
+  "massRange": [
+    3.33333,
+    7.5
+  ],
+  "boundsMin": {
+    "x": -0.14991478621959686,
+    "y": 0,
+    "z": -0.15029343962669373
+  },
+  "boundsMax": {
+    "x": 0.14991478621959686,
+    "y": 0.22005301713943481,
+    "z": 0.15029343962669373
+  },
+  "bodyClass": "Default",
+  "rolls": true,
+  "rollRadius": 0.12997,
+  "dragCd": 1.05,
+  "dragArea": 0.074083,
+  "flutters": false,
+  "shell": [
+    "pumpkin_Shell"
+  ],
+  "pieces": "pumpkin_Fractured.fbx",
+  "graph": "pumpkin.break.json",
+  "interior": "pumpkin_flesh",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

@@ -1,0 +1,786 @@
+{
+  "version": 1,
+  "id": "wd_unicorn",
+  "displayName": "Winged Unicorn",
+  "source": "modelled:wd_unicorn",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Wood_Light",
+  "realMaterial": "Oak",
+  "massKg": 33.5326,
+  "massRange": [
+    16.66667,
+    37.5
+  ],
+  "boundsMin": {
+    "x": -0.5355844497680664,
+    "y": 0,
+    "z": -0.608015775680542
+  },
+  "boundsMax": {
+    "x": 0.5355844497680664,
+    "y": 1.171881914138794,
+    "z": 0.608015775680542
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 1.327635,
+  "flutters": false,
+  "shell": [
+    "wd_unicorn_Shell_0",
+    "wd_unicorn_Shell_1",
+    "wd_unicorn_Shell_2",
+    "wd_unicorn_Shell_3",
+    "wd_unicorn_Shell_4",
+    "wd_unicorn_Shell_5"
+  ],
+  "pieces": "wd_unicorn_Fractured.fbx",
+  "graph": "wd_unicorn.break.json",
+  "interior": "wood",
+  "anchor": "none",
+  "strength": 0.03,
+  "breaksAfterBlows": 4,
+  "phoneTextureMax": 512,
+  "weapon": null,
+  "wheeledSpeed": 1.2,
+  "machine": {
+    "joltSpin": 0,
+    "slowing": 120,
+    "roadWheelRadius": 0.0576,
+    "walkSpeed": 0.35,
+    "wheels": [
+      {
+        "part": "wd_unicorn_wheel_gear",
+        "piece": 70,
+        "centre": {
+          "x": 0,
+          "y": 0.0575999990105629,
+          "z": -0.13310424983501434
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 10,
+        "drivenBy": -1,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_unicorn_idler_1",
+        "piece": 63,
+        "centre": {
+          "x": 0,
+          "y": 0.1994123011827469,
+          "z": -0.10809890925884247
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 20,
+        "drivenBy": 0,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_unicorn_idler_2",
+        "piece": 59,
+        "centre": {
+          "x": 0,
+          "y": 0.3663557767868042,
+          "z": -0.02340110018849373
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 19,
+        "drivenBy": 1,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_unicorn_main_gear",
+        "piece": 47,
+        "centre": {
+          "x": 0,
+          "y": 0.5615999698638916,
+          "z": 0.0012957435101270676
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 22,
+        "drivenBy": 2,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_unicorn_front_gear",
+        "piece": 46,
+        "centre": {
+          "x": 0,
+          "y": 0.5615999698638916,
+          "z": 0.1836957335472107
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 16,
+        "drivenBy": 3,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_unicorn_rear_gear",
+        "piece": 48,
+        "centre": {
+          "x": 0,
+          "y": 0.5615999698638916,
+          "z": -0.18110424280166626
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 16,
+        "drivenBy": 3,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_unicorn_wing_gear",
+        "piece": 38,
+        "centre": {
+          "x": 0,
+          "y": 0.7076822519302368,
+          "z": 0.04876074939966202
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 10,
+        "drivenBy": 3,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_unicorn_neck_1",
+        "piece": 40,
+        "centre": {
+          "x": 0,
+          "y": 0.6592951416969299,
+          "z": 0.24474242329597473
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 8,
+        "drivenBy": 4,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_unicorn_neck_2",
+        "piece": 35,
+        "centre": {
+          "x": 0,
+          "y": 0.7294554114341736,
+          "z": 0.27597981691360474
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 8,
+        "drivenBy": 7,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_unicorn_neck_3",
+        "piece": 26,
+        "centre": {
+          "x": 0,
+          "y": 0.799615740776062,
+          "z": 0.30721718072891235
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 8,
+        "drivenBy": 8,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_unicorn_tail_gear",
+        "piece": 42,
+        "centre": {
+          "x": 0,
+          "y": 0.6523788571357727,
+          "z": -0.2520284354686737
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 8,
+        "drivenBy": 5,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_unicorn_front_axle",
+        "piece": 69,
+        "centre": {
+          "x": 0,
+          "y": 0.0575999990105629,
+          "z": 0.15489573776721954
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 0,
+        "drivenBy": -1,
+        "sameShaft": false,
+        "onFloor": false
+      },
+      {
+        "part": "wd_unicorn_road_rear_l",
+        "piece": 72,
+        "centre": {
+          "x": 0,
+          "y": 0.0575999990105629,
+          "z": -0.13310424983501434
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 0,
+        "drivenBy": 0,
+        "sameShaft": true,
+        "onFloor": true
+      },
+      {
+        "part": "wd_unicorn_road_rear_r",
+        "piece": 68,
+        "centre": {
+          "x": 0,
+          "y": 0.0575999990105629,
+          "z": -0.13310424983501434
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 0,
+        "drivenBy": 0,
+        "sameShaft": true,
+        "onFloor": true
+      },
+      {
+        "part": "wd_unicorn_road_front_l",
+        "piece": 71,
+        "centre": {
+          "x": 0,
+          "y": 0.0575999990105629,
+          "z": 0.15489573776721954
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 0,
+        "drivenBy": 11,
+        "sameShaft": true,
+        "onFloor": true
+      },
+      {
+        "part": "wd_unicorn_road_front_r",
+        "piece": 67,
+        "centre": {
+          "x": 0,
+          "y": 0.0575999990105629,
+          "z": 0.15489573776721954
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "teeth": 0,
+        "drivenBy": 11,
+        "sameShaft": true,
+        "onFloor": true
+      }
+    ],
+    "swings": [
+      {
+        "part": "wd_unicorn_thigh_front_r",
+        "pieces": [
+          57
+        ],
+        "centre": {
+          "x": 0,
+          "y": 0.5760000348091125,
+          "z": 0.2720157206058502
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "drivenBy": 4,
+        "carriedBy": -1,
+        "angles": [
+          0,
+          1.61,
+          3.757,
+          6.335,
+          9.1,
+          11.441,
+          14.328,
+          17.692,
+          21.522,
+          25.882,
+          26.017,
+          20.053,
+          14.117,
+          7.832,
+          1.349,
+          -4.859,
+          -10.058,
+          -13.405,
+          -14.17,
+          -13.543,
+          -10.913,
+          -5.396,
+          -0.47,
+          -0.868
+        ]
+      },
+      {
+        "part": "wd_unicorn_shin_front_r",
+        "pieces": [
+          66
+        ],
+        "centre": {
+          "x": 0,
+          "y": 0.31863313913345337,
+          "z": 0.4012686312198639
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "drivenBy": 4,
+        "carriedBy": 0,
+        "angles": [
+          0,
+          2.594,
+          4.07,
+          4.62,
+          4.757,
+          5.898,
+          5.808,
+          4.593,
+          2.23,
+          -1.466,
+          2.354,
+          15.259,
+          25.318,
+          33.287,
+          38.978,
+          41.913,
+          41.576,
+          37.609,
+          29.821,
+          21.349,
+          11.16,
+          -2.575,
+          -10.829,
+          -4.112
+        ]
+      },
+      {
+        "part": "wd_unicorn_thigh_front_l",
+        "pieces": [
+          58
+        ],
+        "centre": {
+          "x": 0,
+          "y": 0.5760000348091125,
+          "z": 0.2720157206058502
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "drivenBy": 4,
+        "carriedBy": -1,
+        "angles": [
+          0,
+          -6.285,
+          -12.768,
+          -18.976,
+          -24.175,
+          -27.522,
+          -28.287,
+          -27.66,
+          -25.03,
+          -19.513,
+          -14.587,
+          -14.985,
+          -14.117,
+          -12.507,
+          -10.36,
+          -7.782,
+          -5.017,
+          -2.676,
+          0.211,
+          3.575,
+          7.405,
+          11.765,
+          11.9,
+          5.936
+        ]
+      },
+      {
+        "part": "wd_unicorn_shin_front_l",
+        "pieces": [
+          64
+        ],
+        "centre": {
+          "x": 0,
+          "y": 0.2948807179927826,
+          "z": 0.3345932960510254
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "drivenBy": 4,
+        "carriedBy": 2,
+        "angles": [
+          0,
+          7.969,
+          13.661,
+          16.595,
+          16.258,
+          12.292,
+          4.503,
+          -3.969,
+          -14.158,
+          -27.893,
+          -36.147,
+          -29.429,
+          -25.318,
+          -22.724,
+          -21.248,
+          -20.698,
+          -20.56,
+          -19.42,
+          -19.509,
+          -20.724,
+          -23.088,
+          -26.784,
+          -22.963,
+          -10.059
+        ]
+      },
+      {
+        "part": "wd_unicorn_thigh_hind_r",
+        "pieces": [
+          54
+        ],
+        "centre": {
+          "x": 0,
+          "y": 0.5856000185012817,
+          "z": -0.2675042748451233
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "drivenBy": 5,
+        "carriedBy": -1,
+        "angles": [
+          0,
+          -6.315,
+          -12.331,
+          -18.016,
+          -22.13,
+          -17.64,
+          -13.625,
+          -9.998,
+          -6.731,
+          -3.834,
+          -1.04,
+          1.932,
+          4.616,
+          6.973,
+          8.942,
+          10.43,
+          12.135,
+          16.803,
+          19.398,
+          19.864,
+          19.214,
+          16.587,
+          12.059,
+          6.303
+        ]
+      },
+      {
+        "part": "wd_unicorn_shin_hind_r",
+        "pieces": [
+          62
+        ],
+        "centre": {
+          "x": 0,
+          "y": 0.3135356903076172,
+          "z": -0.3757301867008209
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "drivenBy": 5,
+        "carriedBy": 4,
+        "angles": [
+          0,
+          6.855,
+          15.606,
+          26.224,
+          36.52,
+          32.364,
+          29.379,
+          27.354,
+          26.205,
+          25.918,
+          25.867,
+          25.443,
+          25.675,
+          26.621,
+          28.382,
+          31.131,
+          32.492,
+          21.659,
+          12.727,
+          5.771,
+          -0.991,
+          -5.36,
+          -6.507,
+          -4.601
+        ]
+      },
+      {
+        "part": "wd_unicorn_thigh_hind_l",
+        "pieces": [
+          53
+        ],
+        "centre": {
+          "x": 0,
+          "y": 0.5856000185012817,
+          "z": -0.2675042748451233
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "drivenBy": 5,
+        "carriedBy": -1,
+        "angles": [
+          0,
+          2.357,
+          4.326,
+          5.814,
+          7.519,
+          12.186,
+          14.782,
+          15.247,
+          14.598,
+          11.97,
+          7.442,
+          1.686,
+          -4.616,
+          -10.931,
+          -16.947,
+          -22.632,
+          -26.746,
+          -22.257,
+          -18.241,
+          -14.614,
+          -11.348,
+          -8.45,
+          -5.656,
+          -2.684
+        ]
+      },
+      {
+        "part": "wd_unicorn_shin_hind_l",
+        "pieces": [
+          65
+        ],
+        "centre": {
+          "x": 0,
+          "y": 0.3231286108493805,
+          "z": -0.3972756266593933
+        },
+        "axis": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "drivenBy": 5,
+        "carriedBy": 6,
+        "angles": [
+          0,
+          0.946,
+          2.708,
+          5.456,
+          6.817,
+          -4.016,
+          -12.948,
+          -19.904,
+          -26.666,
+          -31.035,
+          -32.182,
+          -30.276,
+          -25.675,
+          -18.82,
+          -10.069,
+          0.549,
+          10.845,
+          6.69,
+          3.704,
+          1.679,
+          0.53,
+          0.243,
+          0.192,
+          -0.232
+        ]
+      },
+      {
+        "part": "wd_unicorn_wing_l",
+        "pieces": [
+          6,
+          9,
+          14,
+          17,
+          19,
+          22,
+          24,
+          28,
+          31
+        ],
+        "centre": {
+          "x": -0.04415999725461006,
+          "y": 0.7612799406051636,
+          "z": 0.020495742559432983
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "drivenBy": 6,
+        "carriedBy": -1,
+        "angles": [
+          0,
+          13.777,
+          25.456,
+          33.26,
+          36,
+          33.26,
+          25.456,
+          13.777,
+          0,
+          -13.777,
+          -25.456,
+          -33.26,
+          -36,
+          -33.26,
+          -25.456,
+          -13.777
+        ]
+      },
+      {
+        "part": "wd_unicorn_wing_r",
+        "pieces": [
+          5,
+          8,
+          13,
+          16,
+          18,
+          21,
+          23,
+          27,
+          30
+        ],
+        "centre": {
+          "x": 0.04415999725461006,
+          "y": 0.7612799406051636,
+          "z": 0.020495742559432983
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "drivenBy": 6,
+        "carriedBy": -1,
+        "angles": [
+          0,
+          13.777,
+          25.456,
+          33.26,
+          36,
+          33.26,
+          25.456,
+          13.777,
+          0,
+          -13.777,
+          -25.456,
+          -33.26,
+          -36,
+          -33.26,
+          -25.456,
+          -13.777
+        ]
+      }
+    ]
+  }
+}

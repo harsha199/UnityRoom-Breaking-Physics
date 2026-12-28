@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "metal_trash_can_rust",
+  "displayName": "Rusty Trash Can",
+  "source": "polyhaven:metal_trash_can",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Metal",
+  "realMaterial": "Steel",
+  "massKg": 9,
+  "massRange": [
+    4,
+    9
+  ],
+  "boundsMin": {
+    "x": -0.32267865538597107,
+    "y": 0,
+    "z": -0.274303138256073
+  },
+  "boundsMax": {
+    "x": 0.32267868518829346,
+    "y": 0.906157374382019,
+    "z": 0.274303138256073
+  },
+  "bodyClass": "Default",
+  "rolls": true,
+  "rollRadius": 0.29849,
+  "dragCd": 1.05,
+  "dragArea": 0.478655,
+  "flutters": false,
+  "shell": [
+    "metal_trash_can_rust_Shell_0",
+    "metal_trash_can_rust_Shell_1",
+    "metal_trash_can_rust_Shell_2",
+    "metal_trash_can_rust_Shell_3"
+  ],
+  "pieces": "metal_trash_can_rust_Fractured.fbx",
+  "graph": "metal_trash_can_rust.break.json",
+  "interior": "metal",
+  "anchor": "none",
+  "phoneTextureMax": 2048,
+  "weapon": null
+}

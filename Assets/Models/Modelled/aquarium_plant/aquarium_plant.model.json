@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "aquarium_plant",
+  "displayName": "Plastic Plant",
+  "source": "modelled:aquarium_plant",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Plastic",
+  "realMaterial": "HDPE",
+  "massKg": 0.05804,
+  "massRange": [
+    0.03333,
+    0.075
+  ],
+  "boundsMin": {
+    "x": -0.032911017537117004,
+    "y": 0,
+    "z": -0.03200991824269295
+  },
+  "boundsMax": {
+    "x": 0.032911017537117004,
+    "y": 0.18044625222682953,
+    "z": 0.03200991824269295
+  },
+  "bodyClass": "SmallDebris",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.009214,
+  "flutters": false,
+  "shell": [
+    "aquarium_plant_Shell"
+  ],
+  "pieces": "aquarium_plant_Fractured.fbx",
+  "graph": "aquarium_plant.break.json",
+  "interior": "plastic",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "id": "wd_gear_model",
+  "displayName": "Gear Model",
+  "source": "modelled:wd_gear_model",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Wood_Light",
+  "realMaterial": "Oak",
+  "massKg": 3.08541,
+  "massRange": [
+    2.26667,
+    5.1
+  ],
+  "boundsMin": {
+    "x": -0.18000000715255737,
+    "y": 0,
+    "z": -0.07000000029802322
+  },
+  "boundsMax": {
+    "x": 0.18000000715255737,
+    "y": 0.2939999997615814,
+    "z": 0.07000000029802322
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.0658,
+  "flutters": false,
+  "shell": [
+    "wd_gear_model_Shell_0",
+    "wd_gear_model_Shell_1",
+    "wd_gear_model_Shell_2",
+    "wd_gear_model_Shell_3",
+    "wd_gear_model_Shell_4"
+  ],
+  "pieces": "wd_gear_model_Fractured.fbx",
+  "graph": "wd_gear_model.break.json",
+  "interior": "wood",
+  "anchor": "none",
+  "phoneTextureMax": 512,
+  "weapon": null,
+  "machine": {
+    "joltSpin": 420,
+    "slowing": 140,
+    "roadWheelRadius": 0,
+    "wheels": [
+      {
+        "part": "wd_gear_model_g1",
+        "piece": 14,
+        "centre": {
+          "x": 0.11800000071525574,
+          "y": 0.07999999821186066,
+          "z": -0.020500000566244125
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 16,
+        "drivenBy": -1,
+        "sameShaft": false
+      },
+      {
+        "part": "wd_gear_model_g2",
+        "piece": 4,
+        "centre": {
+          "x": 0.0851660668849945,
+          "y": 0.17021049559116364,
+          "z": -0.020500000566244125
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 32,
+        "drivenBy": 0,
+        "sameShaft": false
+      },
+      {
+        "part": "wd_gear_model_g3",
+        "piece": 9,
+        "centre": {
+          "x": 0.02602960541844368,
+          "y": 0.09973440319299698,
+          "z": -0.020500000566244125
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 14,
+        "drivenBy": 1,
+        "sameShaft": false
+      },
+      {
+        "part": "wd_gear_model_g4",
+        "piece": 10,
+        "centre": {
+          "x": 0.02602960541844368,
+          "y": 0.09973440319299698,
+          "z": -0.009499999694526196
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 26,
+        "drivenBy": 2,
+        "sameShaft": true
+      },
+      {
+        "part": "wd_gear_model_g5",
+        "piece": 12,
+        "centre": {
+          "x": -0.05275501310825348,
+          "y": 0.0858425498008728,
+          "z": -0.009499999694526196
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 14,
+        "drivenBy": 3,
+        "sameShaft": false
+      },
+      {
+        "part": "wd_gear_model_g6",
+        "piece": 16,
+        "centre": {
+          "x": -0.11972194164991379,
+          "y": 0.07403447479009628,
+          "z": -0.009499999694526196
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 20,
+        "drivenBy": 4,
+        "sameShaft": false
+      },
+      {
+        "part": "wd_gear_model_crank",
+        "piece": 8,
+        "centre": {
+          "x": 0.11800000071525574,
+          "y": 0.07999999821186066,
+          "z": 0.0019000000320374966
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 0,
+        "drivenBy": 0,
+        "sameShaft": true
+      },
+      {
+        "part": "wd_gear_model_knob",
+        "piece": 7,
+        "centre": {
+          "x": 0.11800000071525574,
+          "y": 0.07999999821186066,
+          "z": 0.005799999926239252
+        },
+        "axis": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "teeth": 0,
+        "drivenBy": 6,
+        "sameShaft": true
+      }
+    ]
+  }
+}

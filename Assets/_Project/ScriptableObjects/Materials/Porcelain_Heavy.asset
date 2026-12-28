@@ -1,0 +1,168 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c14769fb772cec042996feb5965eeb3b, type: 3}
+  m_Name: Porcelain_Heavy
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.BreakableMaterialProfile
+  damageThreshold: 36
+  integrity: 45
+  hardness: 0.95
+  restitution: 0.05
+  breakMode: 0
+  bondStrength: 6000
+  loadFalloff: 0.3
+  crackShare: 0.6
+  crackArrest: 0
+  betweenChunkFactor: 0.6
+  noEffectFraction: 0.3
+  dustVolume: 0.000002
+  glassBondFactor: 0.3
+  wearImpulse: 6
+  wearBreakImpulse: 0
+  wearInner: 0.75
+  burstImpulse: 0
+  givesWayAfter: 0
+  heavyBlow: 25
+  holeRadius: 0.2
+  cutResistance: Infinity
+  cutEffect: {fileID: 0}
+  impulseTransfer: 0.6
+  impulseSpread: 0.5
+  scatterSpeed: 0.8
+  tumble: 4
+  impactSplash: 0.2
+  breakMomentumAbsorption: 0.7
+  smallFragmentFraction: 0.002
+  fragmentPhysicsMaterial: {fileID: 13400000, guid: ab38ea55f1e835c479e7fc58608096d1, type: 2}
+  fragmentLinearDamping: 0.05
+  fragmentAngularDamping: 0.2
+  minFragmentMass: 0.002
+  freezeAfterSleep: 2
+  maxLifetime: 0
+  breakSounds:
+    clips:
+    - {fileID: 8300000, guid: fca0f433f1bb07c44823b4658ba56bc1, type: 3}
+    - {fileID: 8300000, guid: eb0c6cec3dd53cb4b85d9a99bf7b86b9, type: 3}
+    volume: 1
+    pitchRange: {x: 0.94, y: 1.06}
+  hitSounds:
+    clips:
+    - {fileID: 8300000, guid: c7b4d282455e2cd4cbfd74995eb08326, type: 3}
+    - {fileID: 8300000, guid: 1587a39757065ae49bcc845c907a46c2, type: 3}
+    volume: 0.8
+    pitchRange: {x: 0.94, y: 1.06}
+  debrisSounds:
+    clips:
+    - {fileID: 8300000, guid: fa3994649667af549bde6018b7a0a59b, type: 3}
+    - {fileID: 8300000, guid: 3a0fc5a2f616ba147b6ab7f986395852, type: 3}
+    - {fileID: 8300000, guid: 60806389f176cf1499571bab2caa20c4, type: 3}
+    - {fileID: 8300000, guid: 34edc6903a799c84f88db1fb874eb271, type: 3}
+    volume: 0.6
+    pitchRange: {x: 0.792, y: 0.9856}
+  hitLayers:
+    light:
+      clips:
+      - {fileID: 8300000, guid: 8a352bf5863f73841a26637f1a1ff631, type: 3}
+      - {fileID: 8300000, guid: 314635dfc8f78f04e89d20ed10deb1cc, type: 3}
+      - {fileID: 8300000, guid: 441d45269f054c743b3d73fb5b74a372, type: 3}
+      - {fileID: 8300000, guid: 9bba43a3f60620f4baa863d0e779809d, type: 3}
+      - {fileID: 8300000, guid: 89e8eec429fc0c74981eb22fc43901c4, type: 3}
+      volume: 1
+      pitchRange: {x: 0.97, y: 1.03}
+    medium:
+      clips:
+      - {fileID: 8300000, guid: a49abcb437d6d0c4b987e35681ebb42e, type: 3}
+      - {fileID: 8300000, guid: c3187122bcb3f4a4fbaa9d581b1be82e, type: 3}
+      - {fileID: 8300000, guid: 4acef595c9270a246acb7c63bb3c5beb, type: 3}
+      - {fileID: 8300000, guid: 8c67bb67d59ea5545b5f07a35c404db6, type: 3}
+      - {fileID: 8300000, guid: 2dfa07fc93835364d94a8ceb1b0cafa8, type: 3}
+      volume: 1
+      pitchRange: {x: 0.97, y: 1.03}
+    heavy:
+      clips:
+      - {fileID: 8300000, guid: 1081a5eaaab4f6642bff58705383c25d, type: 3}
+      - {fileID: 8300000, guid: 5a639274d5a196448b0d73438106d219, type: 3}
+      - {fileID: 8300000, guid: eccc7e252d0df0641ac3d265a8c24966, type: 3}
+      - {fileID: 8300000, guid: e4d486fa1f600e745adb2f4de5e5e399, type: 3}
+      - {fileID: 8300000, guid: a112040af51ec3145a5dbdded16d2e63, type: 3}
+      volume: 1
+      pitchRange: {x: 0.97, y: 1.03}
+    mediumAt: 15
+    heavyAt: 60
+    referenceSize: 0.3
+    thud:
+      clips:
+      - {fileID: 8300000, guid: 8a5be72914f4ef14d8e9d716ac428f60, type: 3}
+      - {fileID: 8300000, guid: 9c8d5cd5aaa6f06438939672b947d6f9, type: 3}
+      - {fileID: 8300000, guid: 172b93e98cae4b045b746b8ca5ec1a84, type: 3}
+      - {fileID: 8300000, guid: bf8ca20df35d2bd4688d95828833bdf1, type: 3}
+      volume: 1
+      pitchRange: {x: 0.97, y: 1.03}
+  breakLayers:
+    light:
+      clips:
+      - {fileID: 8300000, guid: 76f67626389501a4e9851a021880d2a9, type: 3}
+      - {fileID: 8300000, guid: 9230b65d45bd5fd46a77cbcde475c595, type: 3}
+      - {fileID: 8300000, guid: 4028a945da28cf046bcf2297bb34751b, type: 3}
+      - {fileID: 8300000, guid: 3e3a8d16fc5332a4facc14f2e909935f, type: 3}
+      volume: 1
+      pitchRange: {x: 0.97, y: 1.03}
+    medium:
+      clips:
+      - {fileID: 8300000, guid: 5c2e9b7c8c456984eae5b8da10bb19cf, type: 3}
+      - {fileID: 8300000, guid: 727376c06a8b7944486d80ec6a23fc00, type: 3}
+      - {fileID: 8300000, guid: b588abad20d49644e9317cb5e80d954c, type: 3}
+      - {fileID: 8300000, guid: 395813b2f68af454a87dce52c2483983, type: 3}
+      volume: 1
+      pitchRange: {x: 0.97, y: 1.03}
+    heavy:
+      clips:
+      - {fileID: 8300000, guid: 6b3156169159d6049b0605c4543327c3, type: 3}
+      - {fileID: 8300000, guid: c4056d0fdd2d4ff4e9f96e381ed4d980, type: 3}
+      - {fileID: 8300000, guid: f6542be9501e370489ffaf29552c3cde, type: 3}
+      - {fileID: 8300000, guid: 64817026395b6214c96d700b551928fa, type: 3}
+      volume: 1
+      pitchRange: {x: 0.97, y: 1.03}
+    mediumAt: 15
+    heavyAt: 60
+    referenceSize: 0.3
+    thud:
+      clips: []
+      volume: 1
+      pitchRange: {x: 0.94, y: 1.06}
+  landingSounds:
+    clips:
+    - {fileID: 8300000, guid: 8cd88fb4095156040ba994a22df91e31, type: 3}
+    - {fileID: 8300000, guid: 26b3da711e3b96543ba1f2f4cc0e2df2, type: 3}
+    - {fileID: 8300000, guid: dfbdd760ea17986449d0d3fd8476af35, type: 3}
+    - {fileID: 8300000, guid: 0dd1f95b4c9711d43ae51bc841cff1aa, type: 3}
+    - {fileID: 8300000, guid: 3412c139d15995f41b3ff757540cbb2c, type: 3}
+    volume: 0.7
+    pitchRange: {x: 0.9, y: 1.1}
+  cutSounds:
+    clips:
+    - {fileID: 8300000, guid: ce98e4afc09ddf44dbd6a1ecbd130557, type: 3}
+    - {fileID: 8300000, guid: 6456ad1b672cf8441ad2f3858ae07620, type: 3}
+    - {fileID: 8300000, guid: 58c4a71087f6541408c1863e84f52953, type: 3}
+    volume: 0.8
+    pitchRange: {x: 0.7755, y: 0.8744999}
+  loudImpulse: 60
+  debrisLoudImpulse: 3
+  breakEffect: {fileID: 1707867573723845647, guid: c635176e996f9a94dbcb48f0ce98e4ae, type: 3}
+  hitEffect: {fileID: 3455657484607158110, guid: cfcd69a147633fd4882c0dd0b2284ce3, type: 3}
+  smallDebrisEffect: {fileID: 9147281833986311506, guid: 41bab5368f17c7148998d0548de4417b, type: 3}
+  crackDecalPrefab: {fileID: 0}
+  maxCracks: 12
+  markPrefab: {fileID: 4924316416822752131, guid: da4cc55e37e27be44b54e852d51295c5, type: 3}
+  impactFlashColor: {r: 0.92, g: 0.96, b: 1, a: 1}
+  contentVersion: 2
+  soundVersion: 1
+  glueVersion: 4

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "suv_door_rear",
+  "displayName": "SUV Rear Door",
+  "source": "modelled:suv_door_rear",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Sheet_Metal",
+  "realMaterial": "Steel",
+  "massKg": 36,
+  "massRange": [
+    16,
+    36
+  ],
+  "boundsMin": {
+    "x": -0.03999999165534973,
+    "y": 0,
+    "z": -0.42500001192092896
+  },
+  "boundsMax": {
+    "x": 0.03999999165534973,
+    "y": 0.6600000262260437,
+    "z": 0.42500001192092896
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.227267,
+  "flutters": false,
+  "shell": [
+    "suv_door_rear_Shell"
+  ],
+  "pieces": "suv_door_rear_Fractured.fbx",
+  "graph": "suv_door_rear.break.json",
+  "interior": "metal",
+  "anchor": "car",
+  "phoneTextureMax": 512,
+  "weapon": null,
+  "strength": 0.4
+}

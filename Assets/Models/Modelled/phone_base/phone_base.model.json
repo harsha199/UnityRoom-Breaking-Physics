@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "phone_base",
+  "displayName": "Phone Base",
+  "source": "modelled:phone_base",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Electronics",
+  "realMaterial": "Electronics",
+  "massKg": 0.45,
+  "massRange": [
+    0.2,
+    0.45
+  ],
+  "boundsMin": {
+    "x": -0.05000000074505806,
+    "y": 0,
+    "z": -0.05999999865889549
+  },
+  "boundsMax": {
+    "x": 0.05000000074505806,
+    "y": 0.05000000074505806,
+    "z": 0.05999999865889549
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.007667,
+  "flutters": false,
+  "shell": [
+    "phone_base_Shell"
+  ],
+  "pieces": "phone_base_Fractured.fbx",
+  "graph": "phone_base.break.json",
+  "interior": "electronics",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

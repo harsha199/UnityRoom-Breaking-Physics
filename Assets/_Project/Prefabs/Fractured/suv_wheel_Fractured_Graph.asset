@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84cf783cf2dc28d49a54a84c4b6a2282, type: 3}
+  m_Name: suv_wheel_Fractured_Graph
+  m_EditorClassIdentifier: RageRoom.Runtime::RageRoom.BreakGraph
+  material: 10
+  pieces:
+  - name: suv_wheel_piece_00
+    centroid: {x: 0.005167842, y: 0.68801284, z: 0.30361024}
+    volume: 0.02100817
+    massFraction: 0.1435949
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_wheel_piece_01
+    centroid: {x: 0.0069562034, y: 0.688167, z: -0.34082156}
+    volume: 0.015157888
+    massFraction: 0.1036071
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_wheel_piece_02
+    centroid: {x: 0.008499821, y: 0.71631026, z: -0.0127443625}
+    volume: 0.038196027
+    massFraction: 0.26107726
+    chunk: 0
+    anchor: 1
+    material: 10
+    hasMaterial: 0
+  - name: suv_wheel_piece_03
+    centroid: {x: 0.0018107115, y: 0.34217054, z: -0.23219624}
+    volume: 0.03250712
+    massFraction: 0.22219248
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_wheel_piece_04
+    centroid: {x: 0.0027758337, y: 0.33897814, z: 0.3001788}
+    volume: 0.019941445
+    massFraction: 0.13630365
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  - name: suv_wheel_piece_05
+    centroid: {x: 0.012770226, y: 0.1551254, z: 0.042865176}
+    volume: 0.019490976
+    massFraction: 0.1332246
+    chunk: 0
+    anchor: 0
+    material: 10
+    hasMaterial: 0
+  bonds:
+  - a: 0
+    b: 2
+    area: 0.09475401
+    centroid: {x: 0.004106208, y: 0.72780764, z: 0.16927129}
+    normal: {x: 0.23031232, y: -0.06537295, z: -0.9709184}
+    betweenChunks: 0
+  - a: 0
+    b: 4
+    area: 0.05919731
+    centroid: {x: 0.0033479866, y: 0.4954272, z: 0.33774722}
+    normal: {x: -0.048052683, y: -0.99872863, z: 0.015231613}
+    betweenChunks: 0
+  - a: 1
+    b: 2
+    area: 0.07089565
+    centroid: {x: 0.0067161475, y: 0.76134676, z: -0.2190269}
+    normal: {x: 0.20443784, y: -0.031546477, z: 0.9783711}
+    betweenChunks: 0
+  - a: 1
+    b: 3
+    area: 0.05523077
+    centroid: {x: 0.004341693, y: 0.52325654, z: -0.3571205}
+    normal: {x: -0.04796198, y: -0.9171702, z: 0.3955988}
+    betweenChunks: 0
+  - a: 2
+    b: 3
+    area: 0.070253
+    centroid: {x: -0.00013428493, y: 0.48959702, z: -0.07897193}
+    normal: {x: -0.23002258, y: -0.82192373, z: -0.5210864}
+    betweenChunks: 0
+  - a: 2
+    b: 4
+    area: 0.026600223
+    centroid: {x: 0.0009031041, y: 0.44750357, z: 0.1375356}
+    normal: {x: -0.19579996, y: -0.70140237, z: 0.6853445}
+    betweenChunks: 0
+  - a: 2
+    b: 5
+    area: 0.005126636
+    centroid: {x: 0.057623114, y: 0.39508626, z: 0.07777689}
+    normal: {x: -0.026885316, y: -0.9875655, z: 0.15489186}
+    betweenChunks: 0
+  - a: 3
+    b: 4
+    area: 0.0018120795
+    centroid: {x: -0.075799346, y: 0.3944747, z: 0.07634842}
+    normal: {x: -0.03252905, y: -0.11789976, z: 0.99249256}
+    betweenChunks: 0
+  - a: 3
+    b: 5
+    area: 0.085369796
+    centroid: {x: 0.0044353316, y: 0.224734, z: -0.07376955}
+    normal: {x: 0.19222543, y: -0.62833416, z: 0.75382066}
+    betweenChunks: 0
+  - a: 4
+    b: 5
+    area: 0.07059367
+    centroid: {x: 0.005210499, y: 0.24285588, z: 0.18043679}
+    normal: {x: 0.26498687, y: -0.49213675, z: -0.82920647}
+    betweenChunks: 0
+  size: {x: 0.20000005, y: 1, z: 1}

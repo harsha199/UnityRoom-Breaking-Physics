@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "boombox",
+  "displayName": "Boombox",
+  "source": "polyhaven:boombox",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Electronics",
+  "realMaterial": "Electronics",
+  "massKg": 4.5,
+  "massRange": [
+    2,
+    4.5
+  ],
+  "boundsMin": {
+    "x": -0.36188992857933044,
+    "y": 0,
+    "z": -0.09258759766817093
+  },
+  "boundsMax": {
+    "x": 0.36188992857933044,
+    "y": 0.47042956948280334,
+    "z": 0.09258759766817093
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.187208,
+  "flutters": false,
+  "shell": [
+    "boombox_Shell"
+  ],
+  "pieces": "boombox_Fractured.fbx",
+  "graph": "boombox.break.json",
+  "interior": "electronics",
+  "anchor": "none",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

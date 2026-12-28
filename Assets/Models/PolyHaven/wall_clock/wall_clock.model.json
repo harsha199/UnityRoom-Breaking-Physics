@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "wall_clock",
+  "displayName": "Wall Clock",
+  "source": "polyhaven:wall_clock",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Electronics",
+  "realMaterial": "ABS",
+  "massKg": 0.79956,
+  "massRange": [
+    0.66667,
+    1.5
+  ],
+  "boundsMin": {
+    "x": -0.16023705899715424,
+    "y": 0,
+    "z": -0.02361110784113407
+  },
+  "boundsMax": {
+    "x": 0.16023705899715424,
+    "y": 0.32040539383888245,
+    "z": 0.02361110784113407
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.044315,
+  "flutters": false,
+  "shell": [
+    "wall_clock_Shell"
+  ],
+  "pieces": "wall_clock_Fractured.fbx",
+  "graph": "wall_clock.break.json",
+  "interior": "plastic",
+  "anchor": "wall",
+  "phoneTextureMax": 1024,
+  "weapon": null
+}

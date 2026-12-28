@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "wd_tv",
+  "displayName": "Old Television",
+  "source": "modelled:wd_tv",
+  "licence": "CC0",
+  "kind": "breakable",
+  "material": "Electronics",
+  "realMaterial": "Electronics",
+  "massKg": 21,
+  "massRange": [
+    9.33333,
+    21
+  ],
+  "boundsMin": {
+    "x": -0.2499943971633911,
+    "y": 0,
+    "z": -0.3101367950439453
+  },
+  "boundsMax": {
+    "x": 0.2499943971633911,
+    "y": 0.43400657176971436,
+    "z": 0.3101367950439453
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.265444,
+  "flutters": false,
+  "shell": [
+    "wd_tv_Shell_0",
+    "wd_tv_Shell_1",
+    "wd_tv_Shell_2",
+    "wd_tv_Shell_3",
+    "wd_tv_Shell_4",
+    "wd_tv_Shell_5"
+  ],
+  "pieces": "wd_tv_Fractured.fbx",
+  "graph": "wd_tv.break.json",
+  "interior": "electronics",
+  "anchor": "none",
+  "phoneTextureMax": 512,
+  "weapon": null
+}

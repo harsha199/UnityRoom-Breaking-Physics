@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "id": "wooden_handle_saber",
+  "displayName": "Saber",
+  "source": "polyhaven:wooden_handle_saber",
+  "licence": "CC0",
+  "kind": "weapon",
+  "material": "Metal",
+  "realMaterial": "Steel",
+  "massKg": 0.78947,
+  "massRange": [
+    0.78947,
+    1.026
+  ],
+  "boundsMin": {
+    "x": -0.012868974357843399,
+    "y": 0,
+    "z": -0.06139358878135681
+  },
+  "boundsMax": {
+    "x": 0.012868974357843399,
+    "y": 0.9354556798934937,
+    "z": 0.06139358878135681
+  },
+  "bodyClass": "Default",
+  "rolls": false,
+  "rollRadius": 0,
+  "dragCd": 1.05,
+  "dragArea": 0.047366,
+  "flutters": false,
+  "shell": [
+    "wooden_handle_saber_Shell_0",
+    "wooden_handle_saber_Shell_1",
+    "wooden_handle_saber_Shell_2",
+    "wooden_handle_saber_Shell_3",
+    "wooden_handle_saber_Shell_4",
+    "wooden_handle_saber_Shell_5"
+  ],
+  "pieces": null,
+  "graph": null,
+  "interior": null,
+  "anchor": "none",
+  "phoneTextureMax": 2048,
+  "weapon": {
+    "group": "blade",
+    "kind": "blade",
+    "grip": {
+      "x": -0.00012693682219833136,
+      "y": 0.09000000357627869,
+      "z": 0.002314728917554021
+    },
+    "sweetSpot": {
+      "x": 0.00015633719158358872,
+      "y": 0.9180417060852051,
+      "z": -0.012374825775623322
+    },
+    "edgeFrom": null,
+    "edgeTo": null,
+    "edgeDirection": null,
+    "thumbnail": "wooden_handle_saber_thumb.png"
+  },
+  "massParts": [
+    {
+      "name": "wooden_handle_saber_Mass_head",
+      "material": "Steel",
+      "boundsMin": {
+        "x": -0.0037701271940022707,
+        "y": 0.9120692610740662,
+        "z": -0.021157843992114067
+      },
+      "boundsMax": {
+        "x": 0.004000906366854906,
+        "y": 0.9354556798934937,
+        "z": -0.00024122869945131242
+      }
+    },
+    {
+      "name": "wooden_handle_saber_Mass_handle",
+      "material": "Oak",
+      "boundsMin": {
+        "x": -0.012868974357843399,
+        "y": 0,
+        "z": -0.06139358878135681
+      },
+      "boundsMax": {
+        "x": 0.012868974357843399,
+        "y": 0.9120692610740662,
+        "z": 0.06139358878135681
+      }
+    }
+  ]
+}
